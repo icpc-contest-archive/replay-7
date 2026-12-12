@@ -1,0 +1,49 @@
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/plugin/ace.css");
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/print/print.css");
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/problem.css");
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/kattis_font.css");
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/jquery-ui/tooltip.css");
+
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/contest/header.css");
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/contest/standings.css");
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/contest/shadow.css");
+
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/general/base.css"); /* Base */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/general/layout.css"); /* Layout */
+
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/general/util.css"); /* Util */
+
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/ui/menus.css"); /* Menus */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/ui/button.css"); /* Buttons */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/ui/table.css"); /* Tables */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/ui/pill.css"); /* Pills */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/ui/badge.css"); /* Badges */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/ui/modal.css"); /* Modals */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/ui/tooltip.css"); /* Tooltips */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/ui/datetime.css"); /* Datetime Input */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/ui/banner.css"); /* Page Banners */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/ui/alert.css"); /* Alerts */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/ui/submission_comments.css"); /* Comments on Submissions */
+
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/view/onboarding.css"); /* Onboarding layout */
+
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/modules.css"); /* Modules */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/general/states.css"); /* Global states */
+
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/assets/image_info.css"); /* Image with info design element */
+
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/tutorial.css"); /* Programming Test Tutorial */
+
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/plugin/select2.css"); /* Plugin-styles */
+
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/print/printable.css"); /* Printable report */
+
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/pages/diff.css"); /* Diff support (from old CSS) */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/pages/profile.css"); /* Profile settings */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/pages/billing.css"); /* Billing Plans */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/pages/challenge.css"); /* Challenge */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/pages/clar.css"); /* Challenge */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/pages/editor.css"); /* Code Editor */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/pages/submission.css"); /* Testgroup Judgements List */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/pages/statistics.css"); /* Problem Statistics view */
+@import url("https://web.archive.org/web/20240101074712im_/https://vietnam-national19.kattis.com/css/pages/problem.css"); /* Problem view */

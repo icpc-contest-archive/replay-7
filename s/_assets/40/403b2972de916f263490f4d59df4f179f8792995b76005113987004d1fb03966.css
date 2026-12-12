@@ -1,0 +1,58 @@
+
+
+/********************************************/
+/*			Foto							*/
+/********************************************/
+.Foto
+{
+	text-align: center;
+	border-right: 1px solid silver;
+	border-bottom: 1px solid silver;
+	margin-right: 10px;
+	padding-bottom: 10px;
+	background-color: #f3f4f7;
+}
+
+.FotoTitle
+{
+	background: transparent url(https://web.archive.org/web/20200325193312im_/http://fpmi.bsu.by/ImgFpmi/video.png) no-repeat 0px 0px;
+	width: 205px;
+	height: 28px;
+	display: inline-block;
+	padding: 6px 0px 0px 0px;
+	font-size: 14px;
+	color: White;
+}
+
+.FotoTitle span
+{
+	background: transparent url(https://web.archive.org/web/20200325193312im_/http://fpmi.bsu.by/ImgFpmi/video-foto.png) no-repeat 0px 0px;
+	height: 22px;
+	display: inline-block;
+	padding: 1px 0px 0px 38px;
+}
+
+.FotoTitle a
+{
+	background: transparent url(https://web.archive.org/web/20200325193312im_/http://fpmi.bsu.by/ImgFpmi/go.png) no-repeat 0px 0px;
+	width: 13px;
+	height: 11px;
+	display: inline-block;
+	margin: 0px 0px 0px 12px;
+}
+
+/********************************************/
+/*			RSS BSU							*/
+/********************************************/
+.rss .title {
+	background-color: #ffffff;
+	color: #000000;
+	font-family: Tahoma, Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	text-align: justify;
+	
+}
+.rss .date{
+	font-weight: bold;
+	color: #003399;
+}

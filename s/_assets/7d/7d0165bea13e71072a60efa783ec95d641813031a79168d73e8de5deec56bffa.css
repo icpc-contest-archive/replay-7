@@ -1,0 +1,408 @@
+/* Common elements */
+body {
+	background-color: #ffffff;
+	color: #000000;
+	margin: 0px 10px;
+}
+body,
+td {
+	font-family: Tahoma, Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	vertical-align: top;
+}
+form {
+	margin: 0px;
+	padding: 0px;
+}
+
+#pageBody
+{
+	width: 100%;
+}
+#mainContent
+{
+	width: 100%;
+	vertical-align: top;
+}
+a,
+a:link,
+a:visited,
+a:active,
+a:hover {
+	color: #003366;
+	text-decoration: underline;
+}
+a:hover {
+	color: #003399;
+    text-decoration: none;
+}
+
+
+h1, h2 {
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/h2.png) no-repeat;
+	color: #0033cc;
+	font-size: 12px;
+    font-weight: normal;
+    padding: 8px 10px 8px 50px;
+    text-transform: uppercase;
+}
+h1 {
+    font-weight: bold;
+}
+h2 {
+	margin: 20px 0px 20px 10px;
+}
+h2 a,
+h2 a:link,
+h2 a:visited,
+h2 a:active,
+h2 a:hover {
+	color: #0033cc;
+}
+h2 a:hover {
+	text-decoration: none;
+}
+
+
+
+/********************************/
+/*								*/
+/*			BSU Header			*/
+/*								*/
+/********************************/
+#bsuHeader_ru,
+#bsuHeader_en{
+    font-family: Tahoma;
+    font-size: 10px;
+	height: 40px;
+    width: auto;
+}
+#bsuHeader_ru
+{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/bsu-header-ru.png) no-repeat;
+}
+#bsuHeader_en
+{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/bsu-header-en.png) no-repeat;
+}
+
+
+
+#language {
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/bsu-header-left.png) no-repeat left;
+	float: left;
+    height: 40px;
+    padding-left: 10px;
+}
+
+#bsuUrl {
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/bsu-header-right.png) no-repeat right;
+	float: right;
+    height: 40px;
+    padding-right: 15px;
+    z-index: 2;
+}
+.bsuHeader a,
+.bsuHeader a:link,
+.bsuHeader a:visited,
+.bsuHeader a:active,
+.bsuHeader a:hover {
+	color: #003366;
+}
+
+/********************************/
+/*								*/
+/*			Page header			*/
+/*								*/
+/********************************/
+#pageHeader_ru {
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/page-header-ru.png) no-repeat left;
+	height: 116px;
+    width: auto;
+}
+#pageHeader_en {
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/page-header-en.png) no-repeat left;
+	height: 116px;
+    width: auto;
+}
+
+.ShortLink{
+	float: right;
+	z-index: 1;
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/page-header-right.png) no-repeat;
+	width: 188px;
+	height: 22px; 
+	text-align: right;
+	padding: 94px 14px 0px 0px;
+}
+.ShortLink .Map
+{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/ico/map.png) no-repeat;
+	display: inline-block;
+	width: 14px;
+	height: 14px;
+}
+.ShortLink .Rss
+{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/ico/rss.png) no-repeat;
+	display: inline-block;
+	width: 16px;
+	height: 16px;
+}
+.ShortLink .Feed
+{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/ico/feed.png) no-repeat;
+	display: inline-block;
+	width: 14px;
+	height: 14px;
+}
+
+.ShortLink .Search
+{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/ico/search.png) no-repeat;
+	display: inline-block;
+	width: 14px;
+	height: 14px;
+}
+.ShortLink .Home
+{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/ico/home.png) no-repeat;
+	display: inline-block;
+	width: 14px;
+	height: 14px;
+}
+
+#H1
+{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/skin/skin1/main.png) no-repeat;
+	width: 211px;
+	height: 100px;
+	display: inline-block;
+}
+
+#H2
+{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/skin/skin1/aux-1.png) no-repeat;
+	width: 62px;
+	height: 100px;
+	display: inline-block;
+}
+
+#H3
+{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/skin/skin1/aux-2.png) no-repeat;
+	width: 167px;
+	height: 100px;
+	display: inline-block;
+}
+
+
+/********************************/
+/*								*/
+/*			Left menu 			*/
+/*								*/
+/********************************/
+#leftMenu {
+	width: 186px;
+	vertical-align: top;
+}
+#leftMenu div#header {
+	height: 15px;
+}
+#leftMenuHead{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/menu-header.png) no-repeat;
+	height: 15px;
+	width: 205px;
+}
+
+#leftMenu .footer {
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/menu-footer.png) no-repeat;
+	height: 56px;
+	width: 177px;
+}
+
+#MenuHome{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/main-off.png) no-repeat !important;
+}
+#MenuHome:hover{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/main-on.png) no-repeat !important;
+}
+
+
+#leftMenu .Main a,
+#leftMenu .Main a:link,
+#leftMenu .Main a.item:visited,
+#leftMenu .Main a.item:active,
+#leftMenu .Main a.item:hover{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/menuitem-off.png) no-repeat;
+    color: #424952;
+    display: block;
+    font-weight: bold;
+    letter-spacing: 0.2em;
+    padding: 7px 10px 7px 15px;
+    text-decoration: none;
+    text-transform: uppercase;
+    width: auto;
+}
+#leftMenu .Main a:hover {
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/menuitem-on.png) no-repeat;
+}
+
+.subItem {
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/submenu.png) no-repeat;
+    padding: 5px 0px 5px 10px;
+}
+
+.subItem b ,
+.subItem a ,
+.subItem a:link,
+.subItem a:visited,
+.subItem a:active,
+.subItem a:hover {
+    color: #003366;
+	display: block;
+    background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/submenu-marker.png)  no-repeat 0px 6px;
+    padding: 6px 0px 0px 6px;
+    width: 160px;
+}
+.subItem a:hover {
+	text-decoration: none;
+}
+
+
+
+
+
+/********************************/
+/*								*/
+/*			������ ���� 		*/
+/*								*/
+/********************************/
+.DownMenu{
+	margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.DownMenu a,
+.DownMenu a:link,
+.DownMenu a:visited,
+.DownMenu a:active,
+.DownMenu a:hover {
+    border-color: #003366;
+	border-style: none solid none none;
+    border-width: 1px;
+	color: #003366;
+    padding-right: 5px;
+    margin-left: 5px;
+}
+.DownMenu a.last {
+	border-style: none;
+}
+
+/********************************/
+/*								*/
+/*		banners					*/
+/*								*/
+/********************************/
+.banners {
+	text-align: center;
+    width: auto;
+}
+
+.banners img
+{
+	height: 64px;
+	border: 0px;
+}
+
+.banners a
+{
+	border: 0px;
+	display: inline-block;
+	margin: 0px 4px 0px 4px;
+}
+
+/********************************/
+/*								*/
+/*			CopyRight			*/
+/*								*/
+/********************************/
+div#pageFooter {
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/page-footer.png) no-repeat right;
+    color: #000;
+    font-family: Tahoma;
+    font-size: 10px;
+	height: 44px;
+    margin-bottom: 30px;
+    margin-left: -1;
+    padding-top: 0px;
+    width: auto;
+}
+div#pageFooter div#pageFooterLeft {
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/page-footer-left.png) no-repeat left;
+    float: left;
+    height: 44px;
+    width: 171px;
+}
+div#pageFooter div#pageFooterLabel {
+	float: right;
+    padding-right: 15px;
+    padding-top: 10px;
+}
+
+
+
+
+/********************************************/
+/*			�������*/
+/********************************************/
+.News
+{
+	text-align: left;
+}
+
+.NewsTitle
+{
+}
+
+.NewsContent
+{
+	margin: 0px 0px 0px 0px;
+	padding: 7px 0px 0px 0px;
+	text-align: justify;
+}
+
+
+.NewsContent .date
+{
+	font-weight: bold;
+	color: #003399;
+	margin: 2px 0px 2px 0px;
+	display: inline-block;
+	margin-right: 10px;
+}
+
+.NewsContent a,
+.NewsContent a:link,
+.NewsContent a:visited,
+.NewsContent a:active,
+.NewsContent a:hover 
+{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/icon-more.png) no-repeat right;
+    display: inline-block;
+    font-weight: bold;
+	padding: 0px 15px 0px 4px;
+}
+.NewsContent .listItem
+{
+	background: url(https://web.archive.org/web/20200906040609im_/http://fpmi.bsu.by/ImgFpmi/newsitem-separator.png) no-repeat center bottom;
+    margin-bottom: 15px;
+	padding-bottom: 20px;
+
+}
+
+.line50
+{
+	width: 50%;
+	border-top: 1px solid silver;
+}

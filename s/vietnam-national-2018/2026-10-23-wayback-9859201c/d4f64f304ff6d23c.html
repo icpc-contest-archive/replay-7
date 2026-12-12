@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vietnam-national18.kattis.com/problems/likenooneeverwas">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Like No One Ever Was &ndash; Kattis, 2018 ICPC Vietnam National Programming Contest</title>
+
+    <link href="https://web.archive.org/web/20191021112642/https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/base/jquery-ui.min.css" rel="stylesheet">
+
+    
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://web.archive.org/web/20191021112642/https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <link href="https://web.archive.org/web/20191021112642/https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,800,700italic,800italic%7CMerriweather:400,400italic,700" rel="stylesheet" type="text/css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://web.archive.org/web/20191021112642/https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap datetimepicker CSS-->
+    <link href="https://web.archive.org/web/20191021112642/https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datetimepicker/4.17.47/css/bootstrap-datetimepicker.min.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://web.archive.org/web/20191021112642/https://cdnjs.cloudflare.com/ajax/libs/select2/3.5.4/select2.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="../../_assets/ca/cab195e4614fb17b85996f5e9772a024270facd29fed48d56676a2dc984d9721.ico" />
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="https://web.archive.org/web/20191021112642/https://vietnam-national18.kattis.com/css/system.css?a0c38f">
+    <style type="text/css">
+          .header {
+         background-color: #9a9a9a;
+     }
+     .header .main-nav > ul > li.current:before {
+         border-bottom-color: #9a9a9a;
+     }
+
+         </style>
+
+    
+
+    
+    
+
+    
+    <meta name="robots" content="noindex">
+    
+
+
+
+
+
+    
+
+    
+    <style type="text/css">
+        .header { margin-bottom: 0; }
+        .page-content.single { padding: 0; }
+        .problem-headline h1 { margin-top: 0; }
+    </style>
+
+</head>
+
+<body class="page-master-layout page-problem page-problem-layout">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://vietnam-national18.kattis.com/problems/likenooneeverwas">https://vietnam-national18.kattis.com/problems/likenooneeverwas (2019-10-21 11:26)</a> (Wayback snapshot 2019-10-21 11:26; website copy, 143 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/vietnam-national-2018.html">vietnam-national-2018</a> &middot; <a href="https://web.archive.org/web/20191021112642/https://vietnam-national18.kattis.com/problems/likenooneeverwas">wayback</a> &middot; <a href="https://vietnam-national18.kattis.com/problems/likenooneeverwas">live</a></div>
+
+
+
+<div id="wrapper">
+    <header class="header">
+    <div class="background">
+        
+        <div class="wrap">
+            <div class="fl">
+                                    <a href="f0bf591711732b41.html"><img class="logo" src="../../_assets/67/67ad70d4e26732c522c22808e1eb0c774dfbc51cd74ffd21f8edb57550e0a958.png" alt="" /></a>
+                                <div class="title-wrapper">
+                    <div class="header-title">2018 ICPC Vietnam National Programming Contest</div>
+                    <nav class="main-nav">
+                        <ul>
+                                                                                            
+                                <li class=""><a href="706916df454cf716.html">Standings</a></li>
+                                                                                            
+                                <li class=""><a href="e2807848419e4334.html">Problems</a></li>
+                                                                                            
+                                <li class=""><a href="2826a9dc2eaab92b.html">Documentation</a></li>
+                            
+                                                    </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="user-side fr">
+
+                <nav class="user-nav">
+                    <ul class="user-nav-ul">
+                        
+                                                                                    <li><a class="btn dark-bg" href="5cbd1b76011dfca6.html">Log in</a></li>
+                                                                        </ul>
+
+                </nav>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!--[if IE]>    <div class="alert alert-warning" role="alert">
+        <strong>You are using an outdated browser!</strong> Some features might not look or work like expected. Kattis supports the last two versions of major browsers. Please consider upgrading to a recent version!    </div>
+    <![endif]-->
+
+    
+    
+    
+            <div class="wrap">
+                
+
+
+
+                </div>
+    
+        
+
+        
+
+
+    
+
+    <div class="container" style="width: 1170px!important">
+        
+    
+    
+
+
+        
+                            <div class="page-content boxed clearfix contest-header">
+                    <section class="box clearfix main-content">
+                        
+
+
+
+<div id="contest_time">
+    <div class="contest-progress session-finished">
+            <div class="info upper">
+                <div class="col-md-3 text-left no-pad">
+                    <h4>Start</h4>
+                    2018-11-04 01:00 UTC
+                </div>
+                <div class="col-md-6 text-center">
+                    <h2 class="title">2018 ICPC Vietnam National Programming Contest</h2>
+                </div>
+                <div class="col-md-3 text-right no-pad">
+                    <h4>End</h4>
+                    2018-11-04 06:00 UTC
+                </div>
+            </div>
+            <div class="progress">
+                                                                    <div class="progress-bar" style="width: 100.00%">
+                <div class="nearend">
+                    The end is near!                </div>
+
+                <div class="finished">
+                    Contest is over.                </div>
+
+                <div class="nostart">
+                    Not yet started.                </div>
+
+                <div class="notstarted">
+                    Contest                    is starting in                    <span class="countdown">-351 days 10:26:42</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="info only_in_contest">
+            <div class="fl">
+                <h4>Time elapsed</h4>
+                <span class="count_elapsed">5:00:00</span>
+            </div>
+
+            <div class="fr">
+                <h4>Time remaining</h4>
+                <span class="count_remaining">0:00:00</span>
+            </div>
+        </div>
+    </div>
+
+    
+    
+</div>
+                    </section>
+                </div>
+                    
+
+        
+        <div class="col-xs-9" style="padding: 0">
+            <div class="page-content single clearfix">
+                <section class="box clearfix main-content">
+                    
+                    
+
+<div class="problem-wrapper" data-copied-to-clipboard-text="Copied!">
+
+    <div class="problem-headline clearfix">
+        <div class="headline-wrapper"><h1>Problem L<br/>Like No One Ever Was</h1></div>
+    </div>
+
+            
+  <div class="problembody">
+    <p>Years have passed since Bash dropped out of university to
+    become a Pokenom trainer. The adventure was full of
+    difficulties and hardship, but Bash overcame all obstacles and
+    became the best Pokenom trainer, like no one ever was!</p>
+    <p>Today Bash is celebrating his <span class=
+    "tex2jax_process">$13$</span>th anniversary of dropping out of
+    university and becoming a Pokenom trainer.</p>
+    <p>For the celebration party, Bash decided to prepare cakes for
+    his <span class="tex2jax_process">$N$</span> Pokenoms. Bash’s
+    Pokenoms are numbered from <span class=
+    "tex2jax_process">$1$</span> to <span class=
+    "tex2jax_process">$N$</span>, inclusive. There are <span class=
+    "tex2jax_process">$N$</span> different cakes. The <span class=
+    "tex2jax_process">$i$</span>-th Pokenom wants to eat the
+    <span class="tex2jax_process">$i$</span>-th cake.</p>
+    <p>The cakes are made using some ingredients. Each ingredient
+    is uniquely marked by a prime number between <span class=
+    "tex2jax_process">$1$</span> and <span class=
+    "tex2jax_process">$N$</span>, inclusive.</p>
+    <p>The recipe of the <span class=
+    "tex2jax_process">$X$</span>-th cake contains <span class=
+    "tex2jax_process">$k$</span> grams of ingredient <span class=
+    "tex2jax_process">$p$</span> iff <span class=
+    "tex2jax_process">$p^{k}$</span> divides <span class=
+    "tex2jax_process">$X$</span>, and <span class=
+    "tex2jax_process">$p^{k+1}$</span> does not. In other words,
+    let the prime factorization of <span class=
+    "tex2jax_process">$X$</span> be <span class=
+    "tex2jax_process">$X = p_{1}^{k_{1}} \times p_{2}^{k_{2}}
+    \times \cdots \times p_{m}^{k_{m}}$</span>, the recipe of the
+    <span class="tex2jax_process">$X$</span>-th cake contains
+    <span class="tex2jax_process">$k_{1}$</span> grams of
+    ingredient <span class="tex2jax_process">$p_{1}$</span>,
+    <span class="tex2jax_process">$k_{2}$</span> grams of
+    ingredient <span class="tex2jax_process">$p_{2}$</span>, …,
+    <span class="tex2jax_process">$k_{m}$</span> grams of
+    ingredient <span class="tex2jax_process">$p_{m}$</span>.</p>
+    <p>Bash goes to a supermarket to buy ingredients. There, Bash
+    realizes that the ingredients are very expensive. If Bash buys
+    <span class="tex2jax_process">$k$</span> grams of ingredient
+    <span class="tex2jax_process">$q$</span>, Bash’s happiness
+    decreases by <span class="tex2jax_process">$k^{2} \times
+    C_{q}$</span>.</p>
+    <p>If the <span class="tex2jax_process">$i$</span>-th Pokenom
+    sees that Bash buys enough ingredient for the <span class=
+    "tex2jax_process">$i$</span>-th cake, the Pokenom’s happiness
+    increases by <span class="tex2jax_process">$V_{i}$</span>.</p>
+    <p>Please help Bash buy ingredients so that the total happiness
+    of Bash and his <span class="tex2jax_process">$N$</span>
+    Pokenoms is maximized!</p>
+    <p>Note that the <span class="tex2jax_process">$i$</span>-th
+    Pokenom just needs to see that Bash has enough ingredients for
+    the <span class="tex2jax_process">$i$</span>-th cake. So even
+    if the amount of ingredients Bash buys is enough to make either
+    the <span class="tex2jax_process">$x$</span>-th cake or the
+    <span class="tex2jax_process">$y$</span>-th cake, but not both,
+    the total happiness still increases by <span class=
+    "tex2jax_process">$V_{x} + V_{y}$</span>.</p>
+    <p>For example, consider <span class="tex2jax_process">$N =
+    100$</span> and Bash buys <span class=
+    "tex2jax_process">$2$</span> grams of ingredient <span class=
+    "tex2jax_process">$2$</span>, <span class=
+    "tex2jax_process">$1$</span> gram of ingredient <span class=
+    "tex2jax_process">$3$</span> and <span class=
+    "tex2jax_process">$1$</span> gram of ingredient <span class=
+    "tex2jax_process">$5$</span>: Bash’s happiness decreases by
+    <span class="tex2jax_process">$4 \times C_{2} + 1 \times C_{3}
+    + 1 \times C_{5}$</span>. Bash has enough ingredients for cakes
+    <span class="tex2jax_process">$1..6, 10, 12, 15, 20,
+    30,$</span> and <span class="tex2jax_process">$60$</span>. So
+    the happiness of the Pokenoms increases by</p><span class=
+    "tex2jax_process">\[ V_{1} + V_{2} + \cdots + V_{6} + V_{10} +
+    V_{12} + V_{15} + V_{20} + V_{30} + V_{60}. \]</span>
+    <h2>Input</h2>
+    <ul class="itemize">
+      <li>
+        <p>The first line contains one integer <span class=
+        "tex2jax_process">$N$</span> <span class=
+        "tex2jax_process">$(1 \leq N \leq 10^{4})$</span>.</p>
+      </li>
+      <li>
+        <p>The second line contains <span class=
+        "tex2jax_process">$N$</span> integers <span class=
+        "tex2jax_process">$V_{1}, V_{2}, \ldots V_{N}$</span>
+        <span class="tex2jax_process">$(0 \leq V_{i} \leq
+        10^{4})$</span>.</p>
+      </li>
+      <li>
+        <p>The third line contains <span class=
+        "tex2jax_process">$N$</span> integers <span class=
+        "tex2jax_process">$C_{1}, C_{2}, \ldots , C_{N}$</span>
+        <span class="tex2jax_process">$(0 \leq C_{i} \leq
+        10^{4})$</span>. It is guaranteed that <span class=
+        "tex2jax_process">$C_{i} = 0$</span> if <span class=
+        "tex2jax_process">$i$</span> is not a prime.</p>
+      </li>
+    </ul>
+    <h2>Output</h2>
+    <p>Print a single integer <span class=
+    "tex2jax_process">$B$</span> — the maximum total happiness of
+    Bash and his Pokenoms.</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>10
+1 2 3 40 5 6 7 8 9 10
+0 2 3 0 5 0 7 0 0 0
+</pre>
+        </td>
+        <td>
+          <pre>51
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 2</th>
+        <th>Sample Output 2</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>1
+2207
+0
+</pre>
+        </td>
+        <td>
+          <pre>2207
+</pre>
+        </td>
+      </tr>
+    </table>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 3</th>
+        <th>Sample Output 3</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>2
+0 3
+0 5
+</pre>
+        </td>
+        <td>
+          <pre>0
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+    
+</div>
+
+
+                </section>
+            </div>
+        </div>
+        <div class="col-xs-3" style="padding-right: 0; width: 285px!important">
+            
+<div class="page-content single clearfix">
+    <section class="box clearfix main-content" style="padding: 15px">
+        <div class="problem-sidebar sidebar-info"><div class="alt-buttons"><a style="width: 242px"href="https://web.archive.org/web/20191021112642/https://vietnam-national18.kattis.com/problems/likenooneeverwas/submit"class="kat-button kat-primary small"data-toggle="tooltip"data-placement="top"title="Submit"><i class="fa fa-upload"></i> Submit</a></div><div class="sidebar-info"><div class="problem-button-wrap"><div class="btn-group btn-group-sm btn-group-justified"></div></div></div><div class="sidebar-info"><p><strong>Problem ID: </strong> likenooneeverwas</p><p><strong>CPU Time limit: </strong> 1 second</p><p><strong>Memory limit: </strong> 1024 MB</p><div class="problem-download"><p><strong>Download: </strong><br><a href="https://web.archive.org/web/20191021112642/https://vietnam-national18.kattis.com/problems/likenooneeverwas/file/statement/samples.zip"download="likenooneeverwas.zip"}>Sample data files</a><br></p></div></div></div>
+    </section>
+</div>
+
+<div class="page-content single clearfix" style="margin-top: -15px">
+    <section class="box clearfix main-content problem-sidebar" style="padding: 5px 15px">
+        <div class="sidebar-info">
+            
+                            <p>
+                    <strong>Source:</strong>
+                                            The 2018 ICPC Vietnam National Programming Contest
+                                    </p>
+            
+                            <p>
+                    <strong>License:</strong>
+                                            <a rel="license" href="https://web.archive.org/web/20191021112642/https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;">
+                                                                <img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://web.archive.org/web/20191021112642/https://licensebuttons.net/l/by-sa/3.0/80x15.png" />
+                                                                </a>
+                                    </p>
+            
+            
+            
+                    </div>
+    </section>
+</div>
+
+
+        </div>
+    </div>
+
+
+
+</div>
+
+
+<div id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-info col-md-2 ">
+                
+                            </div>
+            <div class="footer-powered col-md-8">
+                <h4>
+                                    Powered by&nbsp;Kattis                                  </h4>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

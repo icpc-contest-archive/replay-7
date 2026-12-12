@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://mcgill19.kattis.com/contests/mcgill19/languages/python2">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <!-- Load sentry as early as possible -->
+    
+
+    
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Python 2 &ndash; Kattis, 2019 ICPC NENA (Qubec) Regional Qualifier</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    
+    
+
+    <!-- Timezone Cookie -->
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+
+    <!-- DateRangePicker CSS -->
+    <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/select2/dist/css/select2.css" rel="stylesheet">
+
+        <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="https://mcgill19.kattis.com/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="https://mcgill19.kattis.com/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="https://mcgill19.kattis.com/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="https://mcgill19.kattis.com/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="https://mcgill19.kattis.com/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="https://mcgill19.kattis.com/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, 2019 ICPC NENA (Qubec) Regional Qualifier">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="https://mcgill19.kattis.com/css/732c7f633c3b18d7213de5628759f98c/style.css">
+    <style type="text/css"> 
+     :root {
+             --branding-border: linear-gradient(to left, #e7b763 0%, #e47f43 38%);
+     }
+
+    </style>
+
+    
+
+</head>
+
+<body class="header-collapsed l-body_grid"  >
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://mcgill19.kattis.com/contests/mcgill19/languages/python2">https://mcgill19.kattis.com/contests/mcgill19/languages/python2</a> (live crawl 2026-11-16; website copy, 24 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/nena-north-2019.html">nena-north-2019</a> &middot; <a href="https://web.archive.org/web/*/https://mcgill19.kattis.com/contests/mcgill19/languages/python2">wayback</a> &middot; <a href="https://mcgill19.kattis.com/contests/mcgill19/languages/python2">live</a></div>
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="https://mcgill19.kattis.com/" title="2019 ICPC NENA (Qubec) Regional Qualifier">
+                <img class="logo" src="https://mcgill19.kattis.com/images/site-logo?v=200f9ac2e8f894fa7119399bfd31094d" alt="2019 ICPC NENA (Qubec) Regional Qualifier logo" />
+            </a>
+            <h4 class="logo-container-text">2019 ICPC NENA (Qubec) Regional Qualifier</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav aria-label="Main" class="main_menu">
+                <ul>
+                        <li>
+                            <a  href="e19ba57ccbc32f2a.html" class="main_menu-item main_menu-item_link "  title="Standings">
+                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Standings</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="13dbc82e14cda92c.html" class="main_menu-item main_menu-item_link "  title="Problems">
+                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Problems</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="https://mcgill19.kattis.com/info" class="main_menu-item main_menu-item_link "  title="Info">
+                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Info</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link "  title="Help">
+                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Help</span>
+                            </a>
+                        </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+
+<div class="top_bar ">
+    
+    <div class="branding_border"></div>
+        <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <nav aria-label="Breadcrumbs" class="breadcrumbs top_bar-item">
+                    <ol>
+                            <li class="breadcrumb"><a href="https://mcgill19.kattis.com/contests">Contests</a></li>
+                            <li class="breadcrumb"><a href="9cdeebadaeb3f609.html">2019 ICPC NENA (Quebec) Regional Qualifier</a></li>
+                            <li class="breadcrumb"><a href="129b6d6cda48164e.html">Languages</a></li>
+                        <li class="breadcrumb">Python 2</li>
+                    </ol>
+                </nav>
+
+            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+
+    <div id="contest_time" data-props="&#123;&quot;has_start&quot;:true,&quot;elapsed_seconds&quot;:222710262,&quot;total_seconds&quot;:21600,&quot;refresh_at_start&quot;:true}" class="top_bar-item top_bar-item-right top_bar-item-button flex items-center text-xs">
+        <div class="contest-progress collapsible-menu-container session-finished">
+            <div class="py-2 top_bar-button" data-open-collapsible-menu-id="top_contest_menu">
+                <div class="only_in_contest flex gap-2 items-center">
+                    <i class="fa fa-stopwatch text-gray-200"></i>
+                    <div class="time-remaining whitespace-nowrap">
+                        <span class="count_remaining" >0:00:00</span>
+                    </div>
+                    <i class="fas fa-chevron-down top_bar-button-chevron_down"></i>
+                    <i class="fas fa-chevron-up top_bar-button-chevron_up"></i>
+                </div>
+                <div class="only_before_contest flex gap-2 items-center">
+                    <i class="fa fa-hourglass-start text-gray-200"></i>
+                        <div class="starts-in whitespace-nowrap">
+                            <span class="countdown">-2577 days 15:57:42</span>
+                        </div>
+                    <i class="fas fa-chevron-down top_bar-button-chevron_down"></i>
+                    <i class="fas fa-chevron-up top_bar-button-chevron_up"></i>
+                </div>
+                <div class="finished flex gap-2 items-center">
+                    <i class="fa fa-calendar-times text-gray-200"></i>
+                    <div class="time-remaining whitespace-nowrap">
+                        Contest is over
+                    </div>
+                    <i class="fas fa-chevron-down top_bar-button-chevron_down"></i>
+                    <i class="fas fa-chevron-up top_bar-button-chevron_up"></i>
+                </div>
+            </div>
+
+            <div id="top_contest_menu" class="collapsible-menu">
+                <span class="collapsible-menu-arrow"></span>
+                <div class="collapsible-menu-content">
+                    <h2 class="mb-2">2019 ICPC NENA (Quebec) Regional Qualifier</h2>
+                    <hr>
+                    <div class="only_in_contest">
+                        <div class="time-elapsed flex justify-between mb-2">
+                            <h4>Time elapsed</h4>
+                            <span class="count_elapsed text-right">6:00:00</span>
+                        </div>
+                        <div class="time-remaining flex justify-between">
+                            <h4>Time Remaining</h4>
+                            <span class="count_remaining text-sm">0:00:00</span>
+                        </div>
+                        <hr>
+                    </div>
+                    <div class="only_before_contest">
+                            <div class="starts-in flex justify-between mb-2">
+                                <h4>Starts in</h4>
+                                <span class="countdown">-2577 days 15:57:42</span>
+                            </div>
+                            <div class="time-remaining flex justify-between">
+                                <h4>Ends in</h4>
+                                <span class="count_until_end">-2577 days 9:57:42</span>
+                            </div>
+                        <hr>
+                    </div>
+                    <div>
+                        <div class="contest-start flex justify-between mb-2">
+                                    <h4>Start</h4>
+            2019-10-26 15:00 CEST
+                        </div>
+                        <div class="contest-end flex justify-between">
+                                <h4>End</h4>
+            2019-10-26 21:00 CEST
+                        </div>
+                    </div>
+                    <hr>
+                    <a href="e19ba57ccbc32f2a.html" class="font-bold">Visit Scoreboard</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <form method="post" style="display: inline">
+<input type="hidden" name="csrf_token" value="redacted" />        <button type="submit" name="login_and_return" class="button button-primary button-small">Log in</button>
+    </form>
+            </div>
+        </div>
+
+
+
+
+
+</div>
+
+    <main class="flex flex-col grow content_padding">
+        <div class="alerts-container">
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+    <div class="flex justify-between items-center mb-8 mt-4">
+        <h1>2019 ICPC NENA (Quebec) Regional Qualifier</h1>
+        <div>
+        </div>
+    </div>
+
+
+    <div class="l-strip_list-gap strip-plain">
+
+
+
+
+    
+
+    <nav class="tab-nav" data-mobile-select-classes="is-hidden@md">
+        <a class="tab-nav-item"  href="9cdeebadaeb3f609.html" title="Contest">Contest</a>
+
+            <a class="tab-nav-item"  href="e19ba57ccbc32f2a.html" title="Standings">Standings</a>
+
+        <a class="tab-nav-item"  href="13dbc82e14cda92c.html" title="Problems">Problems</a>
+
+            <a class="tab-nav-item"  href="d368c6165c9df271.html" title="Teams">Teams</a>
+
+
+
+            <a class="tab-nav-item"  href="7b482e70cc53a6b6.html" title="Rules">Rules</a>
+
+        <div class="ml-auto flex">
+        </div>
+    </nav>
+    </div>
+
+<div class="l-strip_list l-strip_list-limit_width">
+
+    <section class="strip">
+        <div class="strip-item">
+                <h1>        <div class="programming_language-link programming_language-header">
+            <div class="programming_language-logo language-icon-python2"></div>
+            <h1 class="programming_language-name">Python 2</h1>
+        </div>
+</h1>
+                <a class="button mt-2 mt-0@md" href="https://mcgill19.kattis.com/languages">
+                    <i class="fas fa-arrow-left button-icon-left"></i>Back to All Languages
+                </a>
+        </div>
+    </section>
+
+    <section class="strip">
+        <div class="strip-item strip-item-vertical strip-item-align-start">
+            <div>
+
+                    <h4>Runtime settings</h4>
+                        <p>We use <code>pypy 2.7.18</code> to run your program with the following command:</p>
+                    <p><code class="js-copyable" data-copy-text="pypy &apos;&#123;mainfile}&apos;">$ pypy '&#123;mainfile}'</code></p>
+                    <ul class="mb-2"><li><code>&#123;mainfile}</code> is the entrypoint file (you can specify which file this is when submitting).</li></ul>
+
+                    <h4>File extensions</h4>
+                    <p>
+                        Files with any of the following file extensions will be used:
+                        <code>.py</code>, <code>.py2</code>
+                    </p>
+
+
+                    <h4>Additional information</h4>
+                    <p>Additional language-specific advice and information for many languages is available in the
+                    <a href="https://support.kattis.com/support/solutions/79000057524">knowledge base</a>
+                    </p>
+            </div>
+        </div>
+    </section>
+</div>
+
+    </main>
+
+
+
+
+    <footer class="l-footer">
+        <nav aria-label="Footer links" class="text-center text-sm">
+            <ul class="divider-separated-list">
+                <li><a href="https://mcgill19.kattis.com/contact">Contact</a></li>
+                <li><a href="https://status.kattis.com">System Status</a></li>
+                <li><a rel="terms-of-service" href="https://mcgill19.kattis.com/contracts/current/tos">Terms of Service</a></li>
+                <li><a rel="privacy-policy" href="https://mcgill19.kattis.com/contracts/current/privacy_policy">Privacy Policy</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+
+    
+
+
+
+
+
+    
+
+</body>
+</html>

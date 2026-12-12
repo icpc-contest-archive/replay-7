@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vietnam-national18.kattis.com/problems/dreamer">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dreamer &ndash; Kattis, 2018 ICPC Vietnam National Programming Contest</title>
+
+    <link href="https://web.archive.org/web/20201028232441/https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/base/jquery-ui.min.css" rel="stylesheet">
+
+    
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://web.archive.org/web/20201028232441/https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <link href="https://web.archive.org/web/20201028232441/https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,800,700italic,800italic%7CMerriweather:400,400italic,700" rel="stylesheet" type="text/css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://web.archive.org/web/20201028232441/https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap datetimepicker CSS-->
+    <link href="https://web.archive.org/web/20201028232441/https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datetimepicker/4.17.47/css/bootstrap-datetimepicker.min.css" rel="stylesheet">
+
+    <!-- DateRangePicker CSS -->
+    <link href="https://web.archive.org/web/20201028232441/https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://web.archive.org/web/20201028232441/https://cdnjs.cloudflare.com/ajax/libs/select2/3.5.4/select2.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="../../_assets/ca/cab195e4614fb17b85996f5e9772a024270facd29fed48d56676a2dc984d9721.ico" />
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="../../_assets/db/db6a5efc7740474d29a7ad4879e01fc5e9201d0c6e7712be0bfed1b8f8eea6af.css">
+    <style type="text/css">
+          .header {
+         background-color: #9a9a9a;
+     }
+     .header .main-nav > ul > li.current:before {
+         border-bottom-color: #9a9a9a;
+     }
+
+         </style>
+
+    
+
+    
+    
+
+    
+    <meta name="robots" content="noindex">
+    
+
+
+
+
+
+    
+
+    
+    <style type="text/css">
+        .header { margin-bottom: 0; }
+        .page-content.single { padding: 0; }
+        .problem-headline h1 { margin-top: 0; }
+    </style>
+
+</head>
+
+<body class="page-master-layout page-problem page-problem-layout page-contest">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://vietnam-national18.kattis.com/problems/dreamer">https://vietnam-national18.kattis.com/problems/dreamer (2020-10-28 23:24)</a> (Wayback snapshot 2020-10-28 23:24; website copy, 143 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/vietnam-national-2018.html">vietnam-national-2018</a> &middot; <a href="https://web.archive.org/web/20201028232441/https://vietnam-national18.kattis.com/problems/dreamer">wayback</a> &middot; <a href="https://vietnam-national18.kattis.com/problems/dreamer">live</a></div>
+
+
+
+<div id="wrapper">
+    <header class="header">
+    <div class="background">
+        
+        <div class="wrap">
+            <div class="fl">
+                                    <a href="f0bf591711732b41.html"><img class="logo" src="../../_assets/67/67ad70d4e26732c522c22808e1eb0c774dfbc51cd74ffd21f8edb57550e0a958.png" alt="" /></a>
+                                <div class="title-wrapper">
+                    <div class="header-title">2018 ICPC Vietnam National Programming Contest</div>
+                    <nav class="main-nav">
+                        <ul>
+                                                                                            
+                                <li class=""><a href="706916df454cf716.html">Standings</a></li>
+                                                                                            
+                                <li class=""><a href="e2807848419e4334.html">Problems</a></li>
+                                                                                            
+                                <li class=""><a href="2826a9dc2eaab92b.html">Documentation</a></li>
+                            
+                                                    </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="user-side fr">
+
+                <nav class="user-nav">
+                    <ul class="user-nav-ul">
+                        
+                                                                                    <li><a class="btn dark-bg" href="5cbd1b76011dfca6.html">Log in</a></li>
+                                                                        </ul>
+
+                </nav>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!--[if IE]>    <div class="alert alert-warning" role="alert">
+        <strong>You are using an outdated browser!</strong> Some features might not look or work like expected. Kattis supports the last two versions of major browsers. Please consider upgrading to a recent version!    </div>
+    <![endif]-->
+
+    
+    
+            <div class="wrap">
+                
+
+
+
+
+
+                </div>
+    
+    
+
+    <div class="container" style="width: 1170px!important">
+        
+    
+    
+
+
+        
+                            <div class="page-content boxed clearfix contest-header">
+                    <section class="box clearfix main-content">
+                            <div id="contest_time" data-props="{&quot;has_start&quot;:true,&quot;elapsed_seconds&quot;:62634282,&quot;total_seconds&quot;:&quot;18000&quot;,&quot;refresh_at_start&quot;:true}">
+    <div class="contest-progress session-finished">
+            <div class="info upper">
+                <div class="col-md-3 text-left no-pad">
+                    <h4>Start</h4>
+                                2018-11-03 17:00 AKDT
+                </div>
+                <div class="col-md-6 text-center">
+                    <h2 class="title">2018 ICPC Vietnam National Programming Contest</h2>
+                </div>
+                <div class="col-md-3 text-right no-pad">
+                    <h4>End</h4>
+                                2018-11-03 22:00 AKDT
+                </div>
+            </div>
+            <div class="progress">
+                                                                    <div class="progress-bar" style="width: 100.00%">
+                <div class="nearend">
+                    The end is near!                </div>
+
+                <div class="finished">
+                    Contest is over.                </div>
+
+                <div class="nostart">
+                    Not yet started.                </div>
+
+                <div class="notstarted">
+                    Contest                    is starting in                    <span class="countdown">-724 days 22:24:42</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="info only_in_contest">
+            <div class="fl">
+                <h4>Time elapsed</h4>
+                <span class="count_elapsed">5:00:00</span>
+            </div>
+
+            <div class="fr">
+                <h4>Time remaining</h4>
+                <span class="count_remaining">0:00:00</span>
+            </div>
+        </div>
+    </div>
+
+    </div>
+                    </section>
+                </div>
+                    
+
+        
+        <div class="col-xs-9" style="padding: 0">
+            <div class="page-content single clearfix">
+                <section class="box clearfix main-content">
+                    
+                    
+
+<div class="problem-wrapper" data-copied-to-clipboard-text="Copied!">
+
+    <div class="problem-headline clearfix">
+        <div class="headline-wrapper"><h1>Problem D<br/>Dreamer</h1></div>
+    </div>
+
+            
+  <div class="problembody">
+    <p>Bash just woke up from his sweetest dream ever. In his
+    dream, he became the best Pokenom trainer — like no one ever
+    was. It was on the date …</p>
+    <p>Unfortunately, Bash forgot the exact date. He only
+    remembered that the date was written in format ‘DD MM YYYY’
+    with exactly <span class="tex2jax_process">$8$</span> digits.
+    He also remembers these <span class=
+    "tex2jax_process">$8$</span> digits (but he does not remember
+    their order). Of course, the date must be a valid date.</p>
+    <p>Since Bash was born on Jan 1st, 2000, he knows that the date
+    was on or after Jan 1st, 2000. (Note that the date can be Jan
+    1st, 2000 — it means Bash is destined to be the best Pokenom
+    trainer since he was born!).</p>
+    <p>Bash really wants to know the date when he become the best
+    Pokenom trainer. How many possible valid dates could there be?
+    What is the earliest valid date that Bash could become the best
+    Pokenom trainer?</p>
+    <h2>Notes</h2>
+    <p>On a leap year, February has <span class=
+    "tex2jax_process">$29$</span> days. Following are the rules for
+    determining leap years:</p>
+    <ul class="itemize">
+      <li>
+        <p>A year divisible by <span class=
+        "tex2jax_process">$400$</span> is a leap year,</p>
+      </li>
+      <li>
+        <p>A year divisible by <span class=
+        "tex2jax_process">$100$</span> but not by <span class=
+        "tex2jax_process">$400$</span> is NOT a leap year,</p>
+      </li>
+      <li>
+        <p>A year divisible by <span class=
+        "tex2jax_process">$4$</span> but not by <span class=
+        "tex2jax_process">$100$</span> is a leap year,</p>
+      </li>
+      <li>
+        <p>A year not divisible by <span class=
+        "tex2jax_process">$4$</span> is NOT a leap year.</p>
+      </li>
+    </ul>
+    <h2>Input</h2>
+    <ul class="itemize">
+      <li>
+        <p>The first line contains one integer <span class=
+        "tex2jax_process">$t$</span> <span class=
+        "tex2jax_process">$(1 \leq t \leq 50)$</span> — the number
+        of test cases.</p>
+      </li>
+      <li>
+        <p>Each of the next <span class=
+        "tex2jax_process">$t$</span> lines describes one test case,
+        contains eight digits in the format ‘XX XX XXXX’ (eight
+        digits, separated by two blank spaces). Note that the input
+        might not represent a valid date.</p>
+      </li>
+    </ul>
+    <p>Note that the first month of the year is represented by
+    <span class="tex2jax_process">$01$</span>, and the first day of
+    the month by <span class="tex2jax_process">$01$</span>.</p>
+    <h2>Output</h2>
+    <p>For each test case, output a single line containing the
+    number of possible dates and the earliest date which Bash could
+    become the best Pokenom trainer, in the format ‘DD MM YYYY’. If
+    there are no valid dates, print a single line containing
+    ‘<span class="tex2jax_process">$0$</span>’ (zero) instead.</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>3
+04 11 2018
+23 45 6789
+01 01 0002
+</pre>
+        </td>
+        <td>
+          <pre>524 18 11 2004
+0
+4 01 01 2000
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+    
+</div>
+
+
+                </section>
+            </div>
+        </div>
+        <div class="col-xs-3" style="padding-right: 0; width: 285px!important">
+            
+<div class="page-content single clearfix">
+    <section class="box clearfix main-content" style="padding: 15px">
+        <div class="problem-sidebar sidebar-info"><div class="alt-buttons"><a style="width: 242px"href="https://web.archive.org/web/20201028232441/https://vietnam-national18.kattis.com/problems/dreamer/submit"class="kat-button kat-primary small"data-toggle="tooltip"data-placement="top"title="Submit"><i class="fa fa-upload"></i> Submit</a></div><div class="sidebar-info"><div class="problem-button-wrap"><div class="btn-group btn-group-sm btn-group-justified"></div></div></div><div class="sidebar-info"><p><strong>Problem ID: </strong> dreamer</p><p><strong>CPU Time limit: </strong> 4 seconds</p><p><strong>Memory limit: </strong> 1024 MB</p><div class="problem-download"><p><strong>Download: </strong><br><a href="https://web.archive.org/web/20201028232441/https://vietnam-national18.kattis.com/problems/dreamer/file/statement/samples.zip"download="dreamer.zip"}>Sample data files</a><br></p></div></div></div>
+    </section>
+</div>
+
+<div class="page-content single clearfix" style="margin-top: -15px">
+    <section class="box clearfix main-content problem-sidebar" style="padding: 5px 15px">
+        <div class="sidebar-info">
+            
+                            <p>
+                    <strong>Source:</strong>
+                                            The 2018 ICPC Vietnam National Programming Contest
+                                    </p>
+            
+                            <p>
+                    <strong>License:</strong>
+                                            <a rel="license" href="https://web.archive.org/web/20201028232441/https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;">
+                                                                <img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://web.archive.org/web/20201028232441/https://licensebuttons.net/l/by-sa/3.0/80x15.png" />
+                                                                </a>
+                                    </p>
+            
+            
+            
+                    </div>
+    </section>
+</div>
+
+
+        </div>
+    </div>
+
+
+</div>
+
+
+<div id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-info col-md-2 ">
+                
+                            </div>
+            <div class="footer-powered col-md-8">
+                <h4>
+                                    Powered by&nbsp;Kattis                                  </h4>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

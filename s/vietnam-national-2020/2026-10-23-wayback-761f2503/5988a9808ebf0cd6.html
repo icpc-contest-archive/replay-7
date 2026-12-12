@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vietnam-national20.kattis.com/problems/fluffycat">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fluffy Cat &ndash; Kattis, ICPC Vietnam National Programming Contest 2020</title>
+
+    <link href="https://web.archive.org/web/20210305095825/https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/base/jquery-ui.min.css" rel="stylesheet">
+
+    
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://web.archive.org/web/20210305095825/https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <link href="https://web.archive.org/web/20210305095825/https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,800,700italic,800italic%7CMerriweather:400,400italic,700" rel="stylesheet" type="text/css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://web.archive.org/web/20210305095825/https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap datetimepicker CSS-->
+    <link href="https://web.archive.org/web/20210305095825/https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datetimepicker/4.17.47/css/bootstrap-datetimepicker.min.css" rel="stylesheet">
+
+    <!-- DateRangePicker CSS -->
+    <link href="https://web.archive.org/web/20210305095825/https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://web.archive.org/web/20210305095825/https://cdnjs.cloudflare.com/ajax/libs/select2/3.5.4/select2.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="../../_assets/ca/cab195e4614fb17b85996f5e9772a024270facd29fed48d56676a2dc984d9721.ico" />
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="https://web.archive.org/web/20210305095825/https://vietnam-national20.kattis.com/css/system.css?03bf93=">
+    <style type="text/css">
+          .header {
+         background-color: #9a9a9a;
+     }
+     .header .main-nav > ul > li.current:before {
+         border-bottom-color: #9a9a9a;
+     }
+
+         </style>
+
+    
+
+    
+    
+
+    
+    <meta name="robots" content="noindex">
+    
+
+
+
+
+
+    
+
+    
+    <style type="text/css">
+        .header { margin-bottom: 0; }
+        .page-content.single { padding: 0; }
+        .problem-headline h1 { margin-top: 0; }
+    </style>
+
+</head>
+
+<body class="page-master-layout page-problem page-problem-layout page-contest">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://vietnam-national20.kattis.com/problems/fluffycat">https://vietnam-national20.kattis.com/problems/fluffycat (2021-03-05 09:58)</a> (Wayback snapshot 2021-03-05 09:58; website copy, 96 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/vietnam-national-2020.html">vietnam-national-2020</a> &middot; <a href="https://web.archive.org/web/20210305095825/https://vietnam-national20.kattis.com/problems/fluffycat">wayback</a> &middot; <a href="https://vietnam-national20.kattis.com/problems/fluffycat">live</a></div>
+
+
+
+<div id="wrapper">
+    <header class="header">
+    <div class="background">
+        
+        <div class="wrap">
+            <div class="fl">
+                                    <a href="ecbef9e852dae5dd.html"><img class="logo" src="../../_assets/67/67ad70d4e26732c522c22808e1eb0c774dfbc51cd74ffd21f8edb57550e0a958.png" alt="" /></a>
+                                <div class="title-wrapper">
+                    <div class="header-title">ICPC Vietnam National Programming Contest 2020</div>
+                    <nav class="main-nav">
+                        <ul>
+                                                                                            
+                                <li class=""><a href="cf6fe05d0042de94.html">Standings</a></li>
+                                                                                            
+                                <li class=""><a href="6932d9d45f0fa779.html">Problems</a></li>
+                                                                                            
+                                <li class=""><a href="0ca9632304c09987.html">Documentation</a></li>
+                            
+                                                    </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="user-side fr">
+
+                <nav class="user-nav">
+                    <ul class="user-nav-ul">
+                        
+                                                                                    <li><a class="btn dark-bg" href="51cfdf96f63ad271.html">Log in</a></li>
+                                                                        </ul>
+
+                </nav>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!--[if IE]>    <div class="alert alert-warning" role="alert">
+        <strong>You are using an outdated browser!</strong> Some features might not look or work like expected. Kattis supports the last two versions of major browsers. Please consider upgrading to a recent version!    </div>
+    <![endif]-->
+
+    
+    
+            <div class="wrap">
+                
+
+
+
+
+
+                </div>
+    
+    
+
+    <div class="container" style="width: 1170px!important">
+        
+    
+    
+
+
+        
+                            <div class="page-content boxed clearfix contest-header">
+                    <section class="box clearfix main-content">
+                            <div id="contest_time" data-props="{&quot;has_start&quot;:true,&quot;elapsed_seconds&quot;:9536306,&quot;total_seconds&quot;:&quot;18000&quot;,&quot;refresh_at_start&quot;:true}">
+    <div class="contest-progress session-finished">
+            <div class="info upper">
+                <div class="col-md-3 text-left no-pad">
+                    <h4>Start</h4>
+                                2020-11-14 16:00 AKST
+                </div>
+                <div class="col-md-6 text-center">
+                    <h2 class="title">ICPC Vietnam National Programming Contest 2020</h2>
+                </div>
+                <div class="col-md-3 text-right no-pad">
+                    <h4>End</h4>
+                                2020-11-14 21:00 AKST
+                </div>
+            </div>
+            <div class="progress">
+                                                                    <div class="progress-bar" style="width: 100.00%">
+                <div class="nearend">
+                    The end is near!                </div>
+
+                <div class="finished">
+                    Contest is over.                </div>
+
+                <div class="nostart">
+                    Not yet started.                </div>
+
+                <div class="notstarted">
+                    Contest                    is starting in                    <span class="countdown">-110 days 8:58:26</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="info only_in_contest">
+            <div class="fl">
+                <h4>Time elapsed</h4>
+                <span class="count_elapsed">5:00:00</span>
+            </div>
+
+            <div class="fr">
+                <h4>Time remaining</h4>
+                <span class="count_remaining">0:00:00</span>
+            </div>
+        </div>
+    </div>
+
+    </div>
+                    </section>
+                </div>
+                    
+
+        
+        <div class="col-xs-9" style="padding: 0">
+            <div class="page-content single clearfix">
+                <section class="box clearfix main-content">
+                    
+                    
+
+<div class="problem-wrapper" data-copied-to-clipboard-text="Copied!">
+
+    <div class="problem-headline clearfix">
+        <div class="headline-wrapper"><h1>Problem F<br/>Fluffy Cat</h1></div>
+    </div>
+
+            
+  <div class="problembody">
+    <p>You are working on your new mobile game <i class=
+    "itshape">Fluffy Cat</i>. With simple yet engaging game play,
+    it will surely become a top mobile game!</p>
+    <p>In this game, a single player controls a cat in an infinite
+    grid. There is a mouse hidden somewhere in this grid. To win
+    the game, the player must catch the mouse. The game consists of
+    several rounds. In each round:</p>
+    <ul class="itemize">
+      <li>
+        <p>The player moves the cat at most two (possibly zero)
+        steps. In each step, the cat can move one unit of length
+        towards any of the following directions: up, down, left and
+        right. More precisely, in one step, the cat can move from
+        the current point <span class="tex2jax_process">$(x,
+        y)$</span> to any of these <span class=
+        "tex2jax_process">$4$</span> points: <span class=
+        "tex2jax_process">$(x - 1, y)$</span>, <span class=
+        "tex2jax_process">$(x + 1, y)$</span>, <span class=
+        "tex2jax_process">$(x, y - 1)$</span> and <span class=
+        "tex2jax_process">$(x, y + 1)$</span>.</p>
+      </li>
+      <li>
+        <p>If the cat and the mouse are at the same point, the
+        mouse must not move, the game ends immediately and the
+        player wins.</p>
+      </li>
+      <li>
+        <p>Otherwise, the mouse moves exactly one unit of length
+        towards any of the directions up, down, left and right. The
+        mouse moves using a pre-written algorithm which is hidden
+        from the player.</p>
+      </li>
+      <li>
+        <p>If the cat and the mouse are at the same point, the game
+        ends immediately and the player wins. Otherwise, the game
+        continues to the next round.</p>
+      </li>
+    </ul>
+    <p>At the end of each round, the player is informed the squared
+    Euclidean distance between the cat and the mouse. If this
+    distance equals to <span class="tex2jax_process">$0$</span>,
+    the game has ended and the player has already won. If the cat
+    is at point <span class="tex2jax_process">$(x_ c ,y_ c)$</span>
+    and the mouse is at point <span class="tex2jax_process">$(x_ m,
+    y_ m)$</span>, then the squared Euclidean distance between the
+    cat and the mouse is defined as: <span class=
+    "tex2jax_process">$(x_ c - x_ m)^2 + (y_ c - y_
+    m)^2$</span>.</p>
+    <p>If the player fails to catch the mouse within <span class=
+    "tex2jax_process">$10\, 000$</span> rounds, he loses the game.
+    Your task is to win the game no matter how the mouse plays.</p>
+    <h2>Interaction</h2>
+    <p>In each round:</p>
+    <ul class="itemize">
+      <li>
+        <p>First, your program writes an integer <span class=
+        "tex2jax_process">$k$</span> <span class=
+        "tex2jax_process">$(0 \le k \le 2)$</span>&nbsp;— the
+        number of steps you want the cat to move, followed by a
+        space and <span class="tex2jax_process">$k$</span>
+        characters, each must be one of ‘LRUD’, representing the
+        direction you want the cat to move.</p>
+      </li>
+      <li>
+        <p>Your program then reads an integer <span class=
+        "tex2jax_process">$d$</span>&nbsp;— the squared Euclidean
+        distance between the cat and the mouse. If <span class=
+        "tex2jax_process">$d = 0$</span>, you win and your program
+        should terminate immediately.</p>
+      </li>
+    </ul>
+    <p>Initially, the squared Euclidean distance between the cat
+    and the mouse is at most <span class=
+    "tex2jax_process">$10^6$</span>. The cat must catch the mouse
+    within <span class="tex2jax_process">$10\, 000$</span>
+    rounds.</p>
+    <h2>Communication example</h2>
+    <p>In this example, the cat is initially at <span class=
+    "tex2jax_process">$(0, 0)$</span>, the mouse is at <span class=
+    "tex2jax_process">$(1, 0)$</span>. The mouse is programmed to
+    always move right (from <span class="tex2jax_process">$(x,
+    y)$</span> to <span class="tex2jax_process">$(x + 1,
+    y)$</span>). Note that your program knows neither the initial
+    positions nor the strategy of the mouse. Also, this strategy is
+    not used in our interactor.</p>
+    <table class="tabular" cellspacing="0">
+      <tr>
+        <td style="text-align:left; border-right:1px solid black">
+          <table class="tabular" cellspacing="0">
+            <tr>
+              <td>
+                <p>Your output</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>(standard output)</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+        <td style="text-align:left; border-right:1px solid black">
+          <table class="tabular" cellspacing="0">
+            <tr>
+              <td>
+                <p>Kattis’ answer</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>(standard input)</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+        <td style="text-align:left">
+          <table class="tabular" cellspacing="0">
+            <tr>
+              <td>
+                <p>Interpretation</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p><span class="tex2jax_process">$2$</span> <tt class=
+          "ttfamily">RL</tt></p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table class="tabular" cellspacing="0">
+            <tr>
+              <td>
+                <p>The cat moves right to <span class=
+                "tex2jax_process">$(1, 0)$</span> and then left to
+                <span class="tex2jax_process">$(0, 0)$</span>.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p><span class="tex2jax_process">$4$</span></p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table class="tabular" cellspacing="0">
+            <tr>
+              <td>
+                <p>The mouse moves right to <span class=
+                "tex2jax_process">$(2, 0)$</span>, and the
+                squared</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>distance between the cat and the mouse is now
+                <span class="tex2jax_process">$4$</span>.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p><span class="tex2jax_process">$2$</span> <tt class=
+          "ttfamily">RU</tt></p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table class="tabular" cellspacing="0">
+            <tr>
+              <td>
+                <p>The cat moves right and then up to <span class=
+                "tex2jax_process">$(1, 1)$</span>.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p><span class="tex2jax_process">$5$</span></p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table class="tabular" cellspacing="0">
+            <tr>
+              <td>
+                <p>The mouse moves right to <span class=
+                "tex2jax_process">$(3, 0)$</span>, and the
+                squared</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>distance between the cat and the mouse is now
+                <span class="tex2jax_process">$5$</span>.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p><span class="tex2jax_process">$2$</span> <tt class=
+          "ttfamily">RR</tt></p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table class="tabular" cellspacing="0">
+            <tr>
+              <td>
+                <p>The cat moves right twice to <span class=
+                "tex2jax_process">$(3, 1)$</span>.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p><span class="tex2jax_process">$2$</span></p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table class="tabular" cellspacing="0">
+            <tr>
+              <td>
+                <p>The mouse moves right to <span class=
+                "tex2jax_process">$(4, 0)$</span>, and the
+                squared</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>distance between the cat and the mouse is now
+                <span class="tex2jax_process">$2$</span>.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p><span class="tex2jax_process">$2$</span> <tt class=
+          "ttfamily">RD</tt></p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table class="tabular" cellspacing="0">
+            <tr>
+              <td>
+                <p>The cat moves to <span class=
+                "tex2jax_process">$(4, 0)$</span>. The cat and the
+                mouse are</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>now at same position. The player wins.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left; border-right:1px solid black">
+          <p><span class="tex2jax_process">$0$</span></p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table class="tabular" cellspacing="0">
+            <tr>
+              <td>
+                <p>Your program should terminate immediately after
+                reading <span class=
+                "tex2jax_process">$0$</span>.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <h2>Notes</h2>
+    <p>In this problem, the interactor is adaptive&nbsp;— the jury
+    program can move the mouse using different strategies,
+    depending on your program’s output.</p>
+    <p>When you write the solution for the interactive problem it
+    is important to keep in mind that if you output some data it is
+    possible that this data is first placed to some internal buffer
+    and may be not directly transferred to the interactor. In order
+    to avoid such situation <b class="bfseries">you have to use
+    special ‘flush’ operation each time you output some data</b>.
+    There are these ‘flush’ operations in standard libraries of
+    almost all languages. For example, in C++ you may use
+    <tt class="ttfamily">fflush(stdout)</tt> or <tt class=
+    "ttfamily">cout &lt;&lt; flush</tt> (it depends on what do you
+    use for output data — <tt class="ttfamily">scanf/printf</tt> or
+    <tt class="ttfamily">cout</tt>). In Java you can use method
+    ‘flush’ for output stream, for example, <tt class=
+    "ttfamily">System.out.flush()</tt>. In Python you can use
+    <tt class="ttfamily">stdout.flush()</tt>.</p>
+  </div>
+
+    
+</div>
+
+
+                </section>
+            </div>
+        </div>
+        <div class="col-xs-3" style="padding-right: 0; width: 285px!important">
+            
+<div class="page-content single clearfix">
+    <section class="box clearfix main-content" style="padding: 15px">
+        <div class="problem-sidebar sidebar-info"><div class="alt-buttons"><a style="width: 242px"href="https://web.archive.org/web/20210305095825/https://vietnam-national20.kattis.com/problems/fluffycat/submit"class="kat-button kat-primary small"data-toggle="tooltip"data-placement="top"title="Submit"><i class="fa fa-upload"></i> Submit</a></div><div class="sidebar-info"><div class="problem-button-wrap"><div class="btn-group btn-group-sm btn-group-justified"></div></div></div><div class="sidebar-info"><p><strong>Problem ID: </strong> fluffycat</p><p><strong>CPU Time limit: </strong> 1 second</p><p><strong>Memory limit: </strong> 1024 MB</p></div></div>
+    </section>
+</div>
+
+<div class="page-content single clearfix" style="margin-top: -15px">
+    <section class="box clearfix main-content problem-sidebar" style="padding: 5px 15px">
+        <div class="sidebar-info">
+            
+                            <p>
+                    <strong>Source:</strong>
+                                            The 2020 ICPC Vietnam National Contest
+                                    </p>
+            
+                            <p>
+                    <strong>License:</strong>
+                                            <a rel="license" href="https://web.archive.org/web/20210305095825/https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;">
+                                                                <img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://web.archive.org/web/20210305095825/https://licensebuttons.net/l/by-sa/3.0/80x15.png" />
+                                                                </a>
+                                    </p>
+            
+            
+            
+                    </div>
+    </section>
+</div>
+
+
+        </div>
+    </div>
+
+
+</div>
+
+
+<div id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-info col-md-2 ">
+                
+                            </div>
+            <div class="footer-powered col-md-8">
+                <h4>
+                                    Powered by&nbsp;Kattis                                  </h4>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

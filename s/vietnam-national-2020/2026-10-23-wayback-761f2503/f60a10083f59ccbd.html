@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vietnam-national20.kattis.com/problems?order=-subrat">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <!-- Load sentry as early as possible -->
+        
+    
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+     Problems      &ndash; Kattis, ICPC Vietnam National Programming Contest 2020</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    
+    
+
+    <!-- Timezone Cookie -->
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/assets/d50023b2e49040d1d32e9756d3400d87/select2/dist/css/select2.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="../../_assets/ca/cab195e4614fb17b85996f5e9772a024270facd29fed48d56676a2dc984d9721.ico" />
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/css/style.css?c071e5=">
+    <style type="text/css">           :root {
+                      --branding-border: linear-gradient(to left, #e7b763 0%, #e47f43 38%);
+              }
+
+         </style>
+
+    
+
+    
+     
+ 
+    
+
+    
+</head>
+
+<body class=""  >
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://vietnam-national20.kattis.com/problems?order=-subrat">https://vietnam-national20.kattis.com/problems?order=-subrat (2022-08-11 02:53)</a> (Wayback snapshot 2022-08-11 02:53; website copy, 96 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/vietnam-national-2020.html">vietnam-national-2020</a> &middot; <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems?order=-subrat">wayback</a> &middot; <a href="https://vietnam-national20.kattis.com/problems?order=-subrat">live</a></div>
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="ecbef9e852dae5dd.html" title="ICPC Vietnam National Programming Contest 2020">
+                <img class="logo" src="../../_assets/67/67ad70d4e26732c522c22808e1eb0c774dfbc51cd74ffd21f8edb57550e0a958.png" alt="ICPC Vietnam National Programming Contest 2020 logo" />
+            </a>
+            <h4 class="logo-container-text">ICPC Vietnam National Programming Contest 2020</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/contests/vietnam-national20/standings" class="main_menu-item main_menu-item_link  " title="Standings">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name">Standings</span>
+                            </a>
+                        </li>
+                                                                    <li>
+                            <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/contests/vietnam-national20/problems" class="main_menu-item main_menu-item_link  " title="Problems">
+                                                                    <i class="fas fa-brain main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name">Problems</span>
+                            </a>
+                        </li>
+                                                                    <li>
+                            <a href="0ca9632304c09987.html" class="main_menu-item main_menu-item_link  " title="Documentation">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                <span class="main_menu-item_name">Documentation</span>
+                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+            
+        </div>
+    </div>
+</header>
+
+
+
+
+<main class="l-offset_main">
+    
+
+<div class="top_bar">
+    
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                                                        <span class="breadcrumb-current">
+                                                    
+     Problems     
+                                            </span>
+                </div>
+
+                
+            </div>
+
+            <div class="top_bar-section tooltip-right-container top_bar-section-small">
+
+                
+                                    <a href="51cfdf96f63ad271.html" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    </div>
+
+    
+    
+    
+
+        
+    
+    
+            
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="l-report_grid">
+    <div class="strip">
+        <div class="strip-item">
+            <h1>
+                                    Problems                            </h1>
+        </div>
+            </div>
+
+    
+
+    <article class="report_grid-full l-strip_list">
+        <div class="strip strip-item-tight">
+            
+
+    
+    
+    <div class="table-container">
+        <div class="table-wrapper">
+            <table class="table2">
+                <thead>
+                    <tr>
+                                                                                    <th class="table-item-autofit"
+                                                                            style="min-width:200px;"
+                                                                        >
+                                                                                                                                                                                                                <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems?order=%2Bname">Name</a>
+                                            
+            <span class="sort-indicator">
+                        <i class="fa fa-sort sort-directions"></i>
+        </span>
+    
+                                                                                                            </th>
+                                                                                                                <th class="table-item-autofit"
+                                                                        >
+                                                                                                                                                                                                                <a href="3f6dc41ececea09c.html">Fastest</a>
+                                            
+            <span class="sort-indicator">
+                        <i class="fa fa-sort sort-directions"></i>
+        </span>
+    
+                                                                                                            </th>
+                                                            <th class="table-item-autofit"
+                                                                        >
+                                                                                                                                                                                                                <a href="5a631dc5509ca0a5.html">Total</a>
+                                            
+            <span class="sort-indicator">
+                        <i class="fa fa-sort sort-directions"></i>
+        </span>
+    
+                                                                                                            </th>
+                                                            <th class="table-item-autofit"
+                                                                        >
+                                                                                                                                                                                                                <a href="4408196ab7a6bc33.html">Acc.</a>
+                                            
+            <span class="sort-indicator">
+                        <i class="fa fa-sort sort-directions"></i>
+        </span>
+    
+                                                                                                            </th>
+                                                            <th class="table-item-autofit"
+                                                                        >
+                                                                                                                                                                                                                <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems?order=%2Bsubrat">Ratio</a>
+                                            
+            <span class="sort-indicator">
+                                                <i class="fa fa-sort-up active-indicator"></i>
+                                        <i class="fa fa-sort sort-directions"></i>
+        </span>
+    
+                                                                                                            </th>
+                                                                                                                <th class="table-item-autofit"
+                                                                        >
+                                                                    </th>
+                                                            <th class="table-item-autofit"
+                                                                        >
+                                                                    </th>
+                                                                        </tr>
+                </thead>
+
+                                <tbody>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="5ce05e04067b1b47.html">Astrological Sign</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.00</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>699</td>
+                                                                    
+                                                                                                
+                                                                            <td>369</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>53%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="5ce05e04067b1b47.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/astrologicalsign/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="189785cdf115f76a.html">Just Enough Water</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.00</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>446</td>
+                                                                    
+                                                                                                
+                                                                            <td>148</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>33%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="189785cdf115f76a.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/justenoughwater/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="4b32b3b632a7a179.html">Malfunctioning Robot</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.00</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>1222</td>
+                                                                    
+                                                                                                
+                                                                            <td>331</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>27%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="4b32b3b632a7a179.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/malfunctioningrobot/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="af635bc50e61feeb.html">Highway to Mount Fansipan</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.03</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>595</td>
+                                                                    
+                                                                                                
+                                                                            <td>160</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>27%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="af635bc50e61feeb.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/highwaytomountfansipan/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="3eb239c3f255a3b6.html">Infinite 2D Array</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.05</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>485</td>
+                                                                    
+                                                                                                
+                                                                            <td>119</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>25%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="3eb239c3f255a3b6.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/infinite2darray/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="43b41cab28dd38c7.html">Kingdom of Cats</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.02</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>726</td>
+                                                                    
+                                                                                                
+                                                                            <td>172</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>24%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="43b41cab28dd38c7.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/kingdomofcats/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="1a863c274e5d222e.html">Easy Arithmetic</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.05</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>149</td>
+                                                                    
+                                                                                                
+                                                                            <td>27</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>18%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="1a863c274e5d222e.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/easyarithmetic/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="350314886e7fd39d.html">Dividing Kingdom</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.35</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>229</td>
+                                                                    
+                                                                                                
+                                                                            <td>38</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>17%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="350314886e7fd39d.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/dividingkingdom/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="f38a1d1032551c8a.html">Battle of Hogwarts</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.07</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>663</td>
+                                                                    
+                                                                                                
+                                                                            <td>104</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>16%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="f38a1d1032551c8a.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/battleofhogwarts/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="bb281e7aec97592a.html">Looping Around</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.53</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>107</td>
+                                                                    
+                                                                                                
+                                                                            <td>14</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>13%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="bb281e7aec97592a.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/loopingaround/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="060a9dc0b44c5e65.html">Greatest Pair</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.81</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>311</td>
+                                                                    
+                                                                                                
+                                                                            <td>36</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>12%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="060a9dc0b44c5e65.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/greatestpair/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="82d67c69f03c061a.html">Cable Car</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.00</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>252</td>
+                                                                    
+                                                                                                
+                                                                            <td>29</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>12%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="82d67c69f03c061a.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/cablecar/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                            
+                        <tr>
+                                                                                                
+                                                                            <td><a href="5988a9808ebf0cd6.html">Fluffy Cat</a></td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>0.01</td>
+                                                                                                            
+                                                                                                
+                                                                            <td>69</td>
+                                                                    
+                                                                                                
+                                                                            <td>7</td>
+                                                                    
+                                                                                                
+                                                                                                                        <td>10%</td>
+                                                                                                            
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="5988a9808ebf0cd6.html" title="Submit solution" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-upload"></i>
+                                        </a>
+                                    </td>
+                                
+                                                                                                <td class="table-item-autofit table-align-right">
+                                        <a href="https://web.archive.org/web/20220811025316/https://vietnam-national20.kattis.com/problems/fluffycat/statistics" title="Problem statistics" data-toggle="tooltip" data-placement="top">
+                                            <i class="fa fa-chart-bar"></i>
+                                        </a>
+                                    </td>
+                                
+                                                    </tr>
+                                    </tbody>
+            </table>
+        </div>
+    </div>
+
+                    </div>
+    </article>
+
+
+</div>
+
+
+
+
+
+    
+
+
+
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

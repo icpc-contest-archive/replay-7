@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   id="svg1"
+   sodipodi:docname="elixir.svg"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="elixir-original-a"
+       gradientUnits="userSpaceOnUse"
+       x1="835.59198"
+       y1="-36.546001"
+       x2="821.211"
+       y2="553.414"
+       gradientTransform="matrix(0.1297,0,0,0.2,-46.03,17.198)">
+      <stop
+         offset="0"
+         stop-color="#d9d8dc"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#fff"
+         stop-opacity=".385"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="elixir-original-b"
+       gradientUnits="userSpaceOnUse"
+       x1="942.35699"
+       y1="-40.592999"
+       x2="824.69202"
+       y2="472.24301"
+       gradientTransform="matrix(0.1142,0,0,0.2271,-47.053,17.229)">
+      <stop
+         offset="0"
+         stop-color="#8d67af"
+         stop-opacity=".672"
+         id="stop3" />
+      <stop
+         offset="1"
+         stop-color="#9f8daf"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       id="elixir-original-c"
+       gradientUnits="userSpaceOnUse"
+       x1="924.646"
+       y1="120.513"
+       x2="924.646"
+       y2="505.85101"
+       gradientTransform="matrix(0.1227,0,0,0.2115,-46.493,17.206)">
+      <stop
+         offset="0"
+         stop-color="#26053d"
+         stop-opacity=".762"
+         id="stop5" />
+      <stop
+         offset="1"
+         stop-color="#b7b4b4"
+         stop-opacity=".278"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="elixir-original-d"
+       gradientUnits="userSpaceOnUse"
+       x1="428.034"
+       y1="198.448"
+       x2="607.32501"
+       y2="559.255"
+       gradientTransform="matrix(0.1848,0,0,0.1404,-42.394,17.138)">
+      <stop
+         offset="0"
+         stop-color="#91739f"
+         stop-opacity=".46"
+         id="stop7" />
+      <stop
+         offset="1"
+         stop-color="#32054f"
+         stop-opacity=".54"
+         id="stop8" />
+    </linearGradient>
+    <linearGradient
+       id="elixir-original-e"
+       gradientUnits="userSpaceOnUse"
+       x1="907.89502"
+       y1="540.63599"
+       x2="590.242"
+       y2="201.28101"
+       gradientTransform="matrix(0.1418,0,0,0.1829,-45.23,17.18)">
+      <stop
+         offset="0"
+         stop-color="#463d49"
+         stop-opacity=".331"
+         id="stop9" />
+      <stop
+         offset="1"
+         stop-color="#340a50"
+         stop-opacity=".821"
+         id="stop10" />
+    </linearGradient>
+    <linearGradient
+       id="elixir-original-f"
+       gradientUnits="userSpaceOnUse"
+       x1="1102.297"
+       y1="100.542"
+       x2="1008.071"
+       y2="431.64801"
+       gradientTransform="matrix(0.106,0,0,0.2448,-47.595,17.242)">
+      <stop
+         offset="0"
+         stop-color="#715383"
+         stop-opacity=".145"
+         id="stop11" />
+      <stop
+         offset="1"
+         stop-color="#f4f4f4"
+         stop-opacity=".234"
+         id="stop12" />
+    </linearGradient>
+    <linearGradient
+       id="elixir-original-g"
+       gradientUnits="userSpaceOnUse"
+       x1="1354.6639"
+       y1="140.06"
+       x2="1059.233"
+       y2="84.466003"
+       gradientTransform="matrix(0.09173,0,0,0.2828,-48.536,17.28)">
+      <stop
+         offset="0"
+         stop-color="#a5a1a8"
+         stop-opacity=".356"
+         id="stop13" />
+      <stop
+         offset="1"
+         stop-color="#370c50"
+         stop-opacity=".582"
+         id="stop14" />
+    </linearGradient>
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="8.6607796"
+     inkscape:cx="8.601997"
+     inkscape:cy="53.05527"
+     inkscape:window-width="3822"
+     inkscape:window-height="2119"
+     inkscape:window-x="6"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <g
+     id="g17"
+     transform="matrix(0.2507104,0,0,0.2507104,1.1683927,-0.05014208)">
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       fill="url(#elixir-original-a)"
+       d="M 64.4,0.5 C 36.7,13.9 1.9,83.4 30.9,113.9 57.7,147.4 116.3,115.2 99.3,73.4 77.8,37.4 64.3,35.5 64.4,0.5 Z"
+       id="path2"
+       style="fill:url(#elixir-original-a)" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       fill="url(#elixir-original-b)"
+       d="M 64.4,0.2 C 36.8,13.6 1.9,82.9 31,113.5 41.7,125.9 59,130 68.7,122.6 95.1,103.8 76.1,69.5 79.1,44.1 68.1,33.9 64.2,11.3 64.4,0.2 Z"
+       id="path4"
+       style="fill:url(#elixir-original-b)" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       fill="url(#elixir-original-c)"
+       d="M 56.7,4.3 C 34.4,20.2 28.5,79.3 32.6,98.5 40.8,146.6 107.8,126.8 102.2,82 96.2,52.8 53.4,42.8 56.7,4.3 Z"
+       id="path6"
+       style="fill:url(#elixir-original-c)" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       fill="url(#elixir-original-d)"
+       d="M 78.8,49.8 C 89.2,63.2 91.5,72.4 85.6,77.7 57.9,97.1 24.3,85.1 31.6,40.4 22.1,63 4.5,96.8 43.3,101.6 c 20.8,3.6 54,2 58.9,-16.1 C 102,69.6 91.4,62.6 78.8,49.8 Z"
+       id="path8"
+       style="fill:url(#elixir-original-d)" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       fill="url(#elixir-original-e)"
+       d="m 38.1,36.4 c -2.9,21.2 35.1,77.9 58.3,71 -17.7,35.6 -56.9,-21.2 -64,-41.7 1.5,-11 2.2,-16.4 5.7,-29.3 z"
+       id="path10"
+       style="fill:url(#elixir-original-e)" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       fill="url(#elixir-original-f)"
+       d="m 60.4,49.7 c 0.8,7.9 3.9,20.5 0,28.8 C 56.5,86.8 38.7,102 43.6,115.3 55,140.1 80.7,110.9 80.5,96.3 81.6,84.5 73.9,57.6 78.7,43.8 L 76.5,41 62.9,37 c -2.2,3.2 -3,7.5 -2.5,12.7 z"
+       id="path12"
+       style="fill:url(#elixir-original-f)" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       fill="url(#elixir-original-g)"
+       d="M 65.3,10.8 C 36,27.4 48,53.4 49.3,81.6 L 68.4,26.2 C 67,20.5 66.1,16.7 65.3,10.8 Z"
+       id="path14"
+       style="fill:url(#elixir-original-g)" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       fill="#330a4c"
+       fill-opacity="0.316"
+       d="M 68.3,26.1 C 53.5,37.8 54.2,57.4 49.7,80.1 57.8,58.8 53.8,41.9 68.3,26.1 Z"
+       id="path15" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       fill="#ffffff"
+       d="m 45.8,119.7 c 8,1.1 12.1,2.2 12.5,3 0.3,4.2 -11.1,1.2 -12.5,-3 z"
+       id="path16" />
+    <path
+       fill-rule="evenodd"
+       clip-rule="evenodd"
+       fill="#ededed"
+       fill-opacity="0.603"
+       d="M 49.8,10.8 C 42.9,18.5 35.4,32.6 31.6,40.5 30.6,47 31.1,56.2 32.2,64 33.1,45.8 39.7,24.8 49.8,10.8 Z"
+       id="path17" />
+  </g>
+</svg>

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vietnam-national20.kattis.com/problems/easyarithmetic">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Easy Arithmetic &ndash; Kattis, ICPC Vietnam National Programming Contest 2020</title>
+
+    <link href="https://web.archive.org/web/20210305095314/https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/base/jquery-ui.min.css" rel="stylesheet">
+
+    
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://web.archive.org/web/20210305095314/https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <link href="https://web.archive.org/web/20210305095314/https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,800,700italic,800italic%7CMerriweather:400,400italic,700" rel="stylesheet" type="text/css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://web.archive.org/web/20210305095314/https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap datetimepicker CSS-->
+    <link href="https://web.archive.org/web/20210305095314/https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datetimepicker/4.17.47/css/bootstrap-datetimepicker.min.css" rel="stylesheet">
+
+    <!-- DateRangePicker CSS -->
+    <link href="https://web.archive.org/web/20210305095314/https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://web.archive.org/web/20210305095314/https://cdnjs.cloudflare.com/ajax/libs/select2/3.5.4/select2.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="../../_assets/ca/cab195e4614fb17b85996f5e9772a024270facd29fed48d56676a2dc984d9721.ico" />
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="https://web.archive.org/web/20210305095314/https://vietnam-national20.kattis.com/css/system.css?03bf93=">
+    <style type="text/css">
+          .header {
+         background-color: #9a9a9a;
+     }
+     .header .main-nav > ul > li.current:before {
+         border-bottom-color: #9a9a9a;
+     }
+
+         </style>
+
+    
+
+    
+    
+
+    
+    <meta name="robots" content="noindex">
+    
+
+
+
+
+
+    
+
+    
+    <style type="text/css">
+        .header { margin-bottom: 0; }
+        .page-content.single { padding: 0; }
+        .problem-headline h1 { margin-top: 0; }
+    </style>
+
+</head>
+
+<body class="page-master-layout page-problem page-problem-layout page-contest">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://vietnam-national20.kattis.com/problems/easyarithmetic">https://vietnam-national20.kattis.com/problems/easyarithmetic (2021-03-05 09:53)</a> (Wayback snapshot 2021-03-05 09:53; website copy, 96 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/vietnam-national-2020.html">vietnam-national-2020</a> &middot; <a href="https://web.archive.org/web/20210305095314/https://vietnam-national20.kattis.com/problems/easyarithmetic">wayback</a> &middot; <a href="https://vietnam-national20.kattis.com/problems/easyarithmetic">live</a></div>
+
+
+
+<div id="wrapper">
+    <header class="header">
+    <div class="background">
+        
+        <div class="wrap">
+            <div class="fl">
+                                    <a href="ecbef9e852dae5dd.html"><img class="logo" src="../../_assets/67/67ad70d4e26732c522c22808e1eb0c774dfbc51cd74ffd21f8edb57550e0a958.png" alt="" /></a>
+                                <div class="title-wrapper">
+                    <div class="header-title">ICPC Vietnam National Programming Contest 2020</div>
+                    <nav class="main-nav">
+                        <ul>
+                                                                                            
+                                <li class=""><a href="cf6fe05d0042de94.html">Standings</a></li>
+                                                                                            
+                                <li class=""><a href="6932d9d45f0fa779.html">Problems</a></li>
+                                                                                            
+                                <li class=""><a href="0ca9632304c09987.html">Documentation</a></li>
+                            
+                                                    </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="user-side fr">
+
+                <nav class="user-nav">
+                    <ul class="user-nav-ul">
+                        
+                                                                                    <li><a class="btn dark-bg" href="51cfdf96f63ad271.html">Log in</a></li>
+                                                                        </ul>
+
+                </nav>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!--[if IE]>    <div class="alert alert-warning" role="alert">
+        <strong>You are using an outdated browser!</strong> Some features might not look or work like expected. Kattis supports the last two versions of major browsers. Please consider upgrading to a recent version!    </div>
+    <![endif]-->
+
+    
+    
+            <div class="wrap">
+                
+
+
+
+
+
+                </div>
+    
+    
+
+    <div class="container" style="width: 1170px!important">
+        
+    
+    
+
+
+        
+                            <div class="page-content boxed clearfix contest-header">
+                    <section class="box clearfix main-content">
+                            <div id="contest_time" data-props="{&quot;has_start&quot;:true,&quot;elapsed_seconds&quot;:9535994,&quot;total_seconds&quot;:&quot;18000&quot;,&quot;refresh_at_start&quot;:true}">
+    <div class="contest-progress session-finished">
+            <div class="info upper">
+                <div class="col-md-3 text-left no-pad">
+                    <h4>Start</h4>
+                                2020-11-14 16:00 AKST
+                </div>
+                <div class="col-md-6 text-center">
+                    <h2 class="title">ICPC Vietnam National Programming Contest 2020</h2>
+                </div>
+                <div class="col-md-3 text-right no-pad">
+                    <h4>End</h4>
+                                2020-11-14 21:00 AKST
+                </div>
+            </div>
+            <div class="progress">
+                                                                    <div class="progress-bar" style="width: 100.00%">
+                <div class="nearend">
+                    The end is near!                </div>
+
+                <div class="finished">
+                    Contest is over.                </div>
+
+                <div class="nostart">
+                    Not yet started.                </div>
+
+                <div class="notstarted">
+                    Contest                    is starting in                    <span class="countdown">-110 days 8:53:14</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="info only_in_contest">
+            <div class="fl">
+                <h4>Time elapsed</h4>
+                <span class="count_elapsed">5:00:00</span>
+            </div>
+
+            <div class="fr">
+                <h4>Time remaining</h4>
+                <span class="count_remaining">0:00:00</span>
+            </div>
+        </div>
+    </div>
+
+    </div>
+                    </section>
+                </div>
+                    
+
+        
+        <div class="col-xs-9" style="padding: 0">
+            <div class="page-content single clearfix">
+                <section class="box clearfix main-content">
+                    
+                    
+
+<div class="problem-wrapper" data-copied-to-clipboard-text="Copied!">
+
+    <div class="problem-headline clearfix">
+        <div class="headline-wrapper"><h1>Problem E<br/>Easy Arithmetic</h1></div>
+    </div>
+
+            
+  <div class="problembody">
+    <p>Harry is now a third-year student at Hogwarts School of
+    Witchcraft and Wizardry. Contrary to popular belief, arithmetic
+    (known as Arithmancy in the wizard world) is crucial to
+    becoming a powerful wizard.</p>
+    <p>For today’s Arithmancy homework, Harry is given a super long
+    expression <span class="tex2jax_process">$s$</span> of length
+    <span class="tex2jax_process">$n$</span>, containing digits,
+    the <tt class="ttfamily">+</tt> and <tt class="ttfamily">-</tt>
+    operators. The <span class="tex2jax_process">$i$</span>-th
+    <span class="tex2jax_process">$(1 \le i \le n)$</span>
+    character of <span class="tex2jax_process">$s$</span> is
+    denoted by <span class="tex2jax_process">$s_ i$</span>.</p>
+    <p>Harry must answer <span class="tex2jax_process">$q$</span>
+    queries of the following two types:</p>
+    <ol class="enumerate">
+      <li>
+        <p><span class="tex2jax_process">$? \; \ell \; r$</span>:
+        Compute the value of the expression from the <span class=
+        "tex2jax_process">$\ell $</span>-th character to the
+        <span class="tex2jax_process">$r$</span>-th character,
+        inclusive. As the value of this expression can be very
+        large, Harry must calculate it modulo <span class=
+        "tex2jax_process">$998\, 244\, 353$</span>.</p>
+      </li>
+      <li>
+        <p><span class="tex2jax_process">$! \; i \; c$</span>:
+        Change <span class="tex2jax_process">$s_ i$</span> to the
+        character <span class="tex2jax_process">$c$</span>.</p>
+      </li>
+    </ol>
+    <p>Please help Harry!</p>
+    <h2>Input</h2>
+    <ul class="itemize">
+      <li>
+        <p>The first line contains <span class=
+        "tex2jax_process">$n$</span> characters representing the
+        expression <span class="tex2jax_process">$s$</span>
+        <span class="tex2jax_process">$(1 \le n \le 10^5)$</span>.
+        It is guaranteed that all characters are either digits or
+        the <tt class="ttfamily">+</tt> and <tt class=
+        "ttfamily">-</tt> operators, and no two consecutive
+        characters in <span class="tex2jax_process">$s$</span> are
+        operators.</p>
+      </li>
+      <li>
+        <p>The second line contains <span class=
+        "tex2jax_process">$q$</span> <span class=
+        "tex2jax_process">$(1 \le q \le 10^5)$</span>.</p>
+      </li>
+      <li>
+        <p>In the next <span class="tex2jax_process">$q$</span>
+        lines, each line contains one query:</p>
+        <ul class="itemize">
+          <li>
+            <p><span class="tex2jax_process">$? \; \ell \;
+            r$</span> <span class="tex2jax_process">$(1 \le \ell
+            \le r \le n)$</span>: representing a query of the first
+            type. It is guaranteed that <span class=
+            "tex2jax_process">$s_ r$</span> is a digit.</p>
+          </li>
+          <li>
+            <p><span class="tex2jax_process">$! \; i \; c$</span>
+            <span class="tex2jax_process">$(1 \le i \le n)$</span>,
+            <span class="tex2jax_process">$c$</span> is either a
+            digit or <tt class="ttfamily">+</tt> or <tt class=
+            "ttfamily">-</tt>: representing a query of the second
+            type. It is guaranteed that after this query, no two
+            consecutive characters are operators.</p>
+          </li>
+        </ul>
+      </li>
+    </ul>
+    <h2>Output</h2>
+    <p>For each query of the first type, print the value of the
+    expression, modulo <span class="tex2jax_process">$998\, 244\,
+    353$</span>.</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>123-456+789
+10
+? 2 5
+? 7 9
+? 4 6
+! 1 +
+! 4 0
+? 1 7
+! 1 -
+? 1 3
+? 4 7
+? 4 5
+</pre>
+        </td>
+        <td>
+          <pre>19
+13
+998244308
+230456
+998244330
+456
+4
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+    
+</div>
+
+
+                </section>
+            </div>
+        </div>
+        <div class="col-xs-3" style="padding-right: 0; width: 285px!important">
+            
+<div class="page-content single clearfix">
+    <section class="box clearfix main-content" style="padding: 15px">
+        <div class="problem-sidebar sidebar-info"><div class="alt-buttons"><a style="width: 242px"href="https://web.archive.org/web/20210305095314/https://vietnam-national20.kattis.com/problems/easyarithmetic/submit"class="kat-button kat-primary small"data-toggle="tooltip"data-placement="top"title="Submit"><i class="fa fa-upload"></i> Submit</a></div><div class="sidebar-info"><div class="problem-button-wrap"><div class="btn-group btn-group-sm btn-group-justified"></div></div></div><div class="sidebar-info"><p><strong>Problem ID: </strong> easyarithmetic</p><p><strong>CPU Time limit: </strong> 2 seconds</p><p><strong>Memory limit: </strong> 1024 MB</p><div class="problem-download"><p><strong>Download: </strong><br><a href="https://web.archive.org/web/20210305095314/https://vietnam-national20.kattis.com/problems/easyarithmetic/file/statement/samples.zip"download="easyarithmetic.zip"}>Sample data files</a><br></p></div></div></div>
+    </section>
+</div>
+
+<div class="page-content single clearfix" style="margin-top: -15px">
+    <section class="box clearfix main-content problem-sidebar" style="padding: 5px 15px">
+        <div class="sidebar-info">
+            
+                            <p>
+                    <strong>Source:</strong>
+                                            The 2020 ICPC Vietnam National Contest
+                                    </p>
+            
+                            <p>
+                    <strong>License:</strong>
+                                            <a rel="license" href="https://web.archive.org/web/20210305095314/https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;">
+                                                                <img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://web.archive.org/web/20210305095314/https://licensebuttons.net/l/by-sa/3.0/80x15.png" />
+                                                                </a>
+                                    </p>
+            
+            
+            
+                    </div>
+    </section>
+</div>
+
+
+        </div>
+    </div>
+
+
+</div>
+
+
+<div id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-info col-md-2 ">
+                
+                            </div>
+            <div class="footer-powered col-md-8">
+                <h4>
+                                    Powered by&nbsp;Kattis                                  </h4>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

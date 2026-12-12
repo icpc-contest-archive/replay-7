@@ -1,0 +1,73 @@
+.navbar .navbar-brand img {
+  width: 70px;
+}
+.navbar button#navbardrop {
+  background: none;
+  border: none;
+  outline: none;
+}
+.navbar .dropdown-toggle {
+  cursor: pointer;
+}
+.navbar a {
+  font-size: 120%;
+}
+.navbar button {
+  font-size: 120%;
+}
+
+.carousel {
+  margin-bottom: 40px;
+  margin-top: 70px;
+}
+.carousel .carousel-item {
+  height: 600px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.carousel .carousel-caption {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+.carousel .carousel-caption h2 {
+  font-weight: 300;
+  text-shadow: 2px 2px 2px #363535;
+  font-size: 2.3em;
+}
+.carousel .carousel-caption h3 {
+  font-weight: 200;
+  text-shadow: 2px 2px 2px #363535;
+  font-size: 2em;
+}
+.carousel span.carousel-control-next-icon {
+  border-radius: 50%;
+  padding: 25px;
+  background-color: #212529;
+  background-position: center;
+  background-size: 28px;
+}
+.carousel span.carousel-control-prev-icon {
+  border-radius: 50%;
+  padding: 25px;
+  background-color: #212529;
+  background-position: center;
+  background-size: 28px;
+}
+
+.page-margins {
+  margin-top: 120px;
+  margin-bottom: 50px;
+}
+
+.OtherPage footer {
+  position: inherit;
+  bottom: 0;
+  width: 100%;
+}
+
+footer a {
+  color: white;
+}
+
+/*# sourceMappingURL=layout.css.map */

@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vietnam-national18.kattis.com/problems/battleofpokenom">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Battle of Pokenom &ndash; Kattis, 2018 ICPC Vietnam National Programming Contest</title>
+
+    <link href="https://web.archive.org/web/20201029002005/https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/base/jquery-ui.min.css" rel="stylesheet">
+
+    
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://web.archive.org/web/20201029002005/https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <link href="https://web.archive.org/web/20201029002005/https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,800,700italic,800italic%7CMerriweather:400,400italic,700" rel="stylesheet" type="text/css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://web.archive.org/web/20201029002005/https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap datetimepicker CSS-->
+    <link href="https://web.archive.org/web/20201029002005/https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datetimepicker/4.17.47/css/bootstrap-datetimepicker.min.css" rel="stylesheet">
+
+    <!-- DateRangePicker CSS -->
+    <link href="https://web.archive.org/web/20201029002005/https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://web.archive.org/web/20201029002005/https://cdnjs.cloudflare.com/ajax/libs/select2/3.5.4/select2.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="../../_assets/ca/cab195e4614fb17b85996f5e9772a024270facd29fed48d56676a2dc984d9721.ico" />
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="../../_assets/db/db6a5efc7740474d29a7ad4879e01fc5e9201d0c6e7712be0bfed1b8f8eea6af.css">
+    <style type="text/css">
+          .header {
+         background-color: #9a9a9a;
+     }
+     .header .main-nav > ul > li.current:before {
+         border-bottom-color: #9a9a9a;
+     }
+
+         </style>
+
+    
+
+    
+    
+
+    
+    <meta name="robots" content="noindex">
+    
+
+
+
+
+
+    
+
+    
+    <style type="text/css">
+        .header { margin-bottom: 0; }
+        .page-content.single { padding: 0; }
+        .problem-headline h1 { margin-top: 0; }
+    </style>
+
+</head>
+
+<body class="page-master-layout page-problem page-problem-layout page-contest">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://vietnam-national18.kattis.com/problems/battleofpokenom">https://vietnam-national18.kattis.com/problems/battleofpokenom (2020-10-29 00:20)</a> (Wayback snapshot 2020-10-29 00:20; website copy, 143 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/vietnam-national-2018.html">vietnam-national-2018</a> &middot; <a href="https://web.archive.org/web/20201029002005/https://vietnam-national18.kattis.com/problems/battleofpokenom">wayback</a> &middot; <a href="https://vietnam-national18.kattis.com/problems/battleofpokenom">live</a></div>
+
+
+
+<div id="wrapper">
+    <header class="header">
+    <div class="background">
+        
+        <div class="wrap">
+            <div class="fl">
+                                    <a href="f0bf591711732b41.html"><img class="logo" src="../../_assets/67/67ad70d4e26732c522c22808e1eb0c774dfbc51cd74ffd21f8edb57550e0a958.png" alt="" /></a>
+                                <div class="title-wrapper">
+                    <div class="header-title">2018 ICPC Vietnam National Programming Contest</div>
+                    <nav class="main-nav">
+                        <ul>
+                                                                                            
+                                <li class=""><a href="706916df454cf716.html">Standings</a></li>
+                                                                                            
+                                <li class=""><a href="e2807848419e4334.html">Problems</a></li>
+                                                                                            
+                                <li class=""><a href="2826a9dc2eaab92b.html">Documentation</a></li>
+                            
+                                                    </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="user-side fr">
+
+                <nav class="user-nav">
+                    <ul class="user-nav-ul">
+                        
+                                                                                    <li><a class="btn dark-bg" href="5cbd1b76011dfca6.html">Log in</a></li>
+                                                                        </ul>
+
+                </nav>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!--[if IE]>    <div class="alert alert-warning" role="alert">
+        <strong>You are using an outdated browser!</strong> Some features might not look or work like expected. Kattis supports the last two versions of major browsers. Please consider upgrading to a recent version!    </div>
+    <![endif]-->
+
+    
+    
+            <div class="wrap">
+                
+
+
+
+
+
+                </div>
+    
+    
+
+    <div class="container" style="width: 1170px!important">
+        
+    
+    
+
+
+        
+                            <div class="page-content boxed clearfix contest-header">
+                    <section class="box clearfix main-content">
+                            <div id="contest_time" data-props="{&quot;has_start&quot;:true,&quot;elapsed_seconds&quot;:62637606,&quot;total_seconds&quot;:&quot;18000&quot;,&quot;refresh_at_start&quot;:true}">
+    <div class="contest-progress session-finished">
+            <div class="info upper">
+                <div class="col-md-3 text-left no-pad">
+                    <h4>Start</h4>
+                                2018-11-03 17:00 AKDT
+                </div>
+                <div class="col-md-6 text-center">
+                    <h2 class="title">2018 ICPC Vietnam National Programming Contest</h2>
+                </div>
+                <div class="col-md-3 text-right no-pad">
+                    <h4>End</h4>
+                                2018-11-03 22:00 AKDT
+                </div>
+            </div>
+            <div class="progress">
+                                                                    <div class="progress-bar" style="width: 100.00%">
+                <div class="nearend">
+                    The end is near!                </div>
+
+                <div class="finished">
+                    Contest is over.                </div>
+
+                <div class="nostart">
+                    Not yet started.                </div>
+
+                <div class="notstarted">
+                    Contest                    is starting in                    <span class="countdown">-724 days 23:20:06</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="info only_in_contest">
+            <div class="fl">
+                <h4>Time elapsed</h4>
+                <span class="count_elapsed">5:00:00</span>
+            </div>
+
+            <div class="fr">
+                <h4>Time remaining</h4>
+                <span class="count_remaining">0:00:00</span>
+            </div>
+        </div>
+    </div>
+
+    </div>
+                    </section>
+                </div>
+                    
+
+        
+        <div class="col-xs-9" style="padding: 0">
+            <div class="page-content single clearfix">
+                <section class="box clearfix main-content">
+                    
+                    
+
+<div class="problem-wrapper" data-copied-to-clipboard-text="Copied!">
+
+    <div class="problem-headline clearfix">
+        <div class="headline-wrapper"><h1>Problem B<br/>Battle of Pokenom</h1></div>
+    </div>
+
+            
+  <div class="problembody">
+    <p>In order to become the very best Pokenom trainer, Bash - the
+    Pokenom trainer - must first understand the Pokenom battle
+    rules.</p>
+    <p>A Pokenom battle between two Pokenom trainers <span class=
+    "tex2jax_process">$A$</span> and <span class=
+    "tex2jax_process">$B$</span> goes as follow: First, each
+    Pokenom trainer must choose one Pokenom. For simplicity, let’s
+    assume trainer <span class="tex2jax_process">$A$</span> chooses
+    Pokenom <span class="tex2jax_process">$a$</span> and trainer
+    <span class="tex2jax_process">$B$</span> chooses Pokenom
+    <span class="tex2jax_process">$b$</span>. The battle consists
+    of exactly <span class="tex2jax_process">$K$</span> rounds. In
+    each round, there are exactly two steps:</p>
+    <ul class="itemize">
+      <li>
+        <p>Step <span class="tex2jax_process">$1$</span>: Pokenom
+        <span class="tex2jax_process">$a$</span> attacks Pokenom
+        <span class="tex2jax_process">$b$</span>. The attack can be
+        effective or not effective.</p>
+      </li>
+      <li>
+        <p>Step <span class="tex2jax_process">$2$</span>: Pokenom
+        <span class="tex2jax_process">$b$</span> attacks Pokenom
+        <span class="tex2jax_process">$a$</span>. The attack can be
+        effective or not effective.</p>
+      </li>
+    </ul>
+    <p>If an attack is effective, the corresponding trainer will
+    receive exactly <span class="tex2jax_process">$1$</span> point.
+    Otherwise, the trainer does not receive any points. After all
+    <span class="tex2jax_process">$K$</span> rounds, the trainer
+    with more points wins. If the trainers have the same number of
+    points, the battle is a draw.</p>
+    <p>Bash watched several Pokenom battles between trainers
+    <span class="tex2jax_process">$A$</span> and <span class=
+    "tex2jax_process">$B$</span>. Bash wrote down the result of all
+    steps (there are exactly <span class="tex2jax_process">$2 \cdot
+    K$</span> steps in total).</p>
+    <p>After carefully reviewing the result, Bash noticed something
+    extraordinary: It is possible to know the outcome of the battle
+    before the last step! More formally, for each battle, there
+    exist a smallest step <span class="tex2jax_process">$S \le 2
+    \cdot K$</span>, such that no matter what happens from step
+    <span class="tex2jax_process">$S + 1$</span> to step
+    <span class="tex2jax_process">$2 \cdot K$</span>, we know for
+    sure which trainer wins the battle, or if the battle is a
+    draw.</p>
+    <p>For example, consider the following battle with <span class=
+    "tex2jax_process">$K = 5$</span>: (E for ‘effective’ and N for
+    ‘not effective’):</p>
+    <ul class="itemize">
+      <li>
+        <p>Round <span class="tex2jax_process">$1$</span>: ‘E
+        E’</p>
+      </li>
+      <li>
+        <p>Round <span class="tex2jax_process">$2$</span>: ‘E
+        N’</p>
+      </li>
+      <li>
+        <p>Round <span class="tex2jax_process">$3$</span>: ‘E
+        E’</p>
+      </li>
+      <li>
+        <p>Round <span class="tex2jax_process">$4$</span>: ‘E
+        E’</p>
+      </li>
+      <li>
+        <p>Round <span class="tex2jax_process">$5$</span>: ‘E
+        N’</p>
+      </li>
+    </ul>
+    <p>After <span class="tex2jax_process">$S = 9$</span> steps
+    (i.e. after the first step of the <span class=
+    "tex2jax_process">$5$</span>-th round), <span class=
+    "tex2jax_process">$A$</span> has <span class=
+    "tex2jax_process">$P_ A = 5$</span> points and <span class=
+    "tex2jax_process">$B$</span> has <span class=
+    "tex2jax_process">$P_ B = 3$</span> points. No matter what
+    happens in the <span class="tex2jax_process">$10$</span>-th
+    step, we know for sure that <span class=
+    "tex2jax_process">$A$</span> wins.</p>
+    <p>Excited, Bash immediately tells his friend Cee <span class=
+    "tex2jax_process">$3$</span> numbers: <span class=
+    "tex2jax_process">$S$</span> - the <b class=
+    "bfseries">earliest</b> step after which Bash know for sure
+    which Pokenom trainer wins the battle, <span class=
+    "tex2jax_process">$P_ A$</span> - how many points Pokenom
+    trainer <span class="tex2jax_process">$A$</span> has after
+    <span class="tex2jax_process">$S$</span> steps, and
+    <span class="tex2jax_process">$P_ B$</span> - how many points
+    Pokenom trainer <span class="tex2jax_process">$B$</span> has
+    after <span class="tex2jax_process">$S$</span> steps.</p>
+    <p>After that, Bash tells Cee the result of each step from
+    <span class="tex2jax_process">$1$</span> to <span class=
+    "tex2jax_process">$S$</span>. However, after only <span class=
+    "tex2jax_process">$C$</span> steps, Cee stops Bash and tell
+    him: ‘now I know the result of all steps from <span class=
+    "tex2jax_process">$C + 1$</span> to <span class=
+    "tex2jax_process">$S$</span>’.</p>
+    <p>For example, in the above battle, Bash tells Cee
+    <span class="tex2jax_process">$S = 9$</span>, <span class=
+    "tex2jax_process">$P_ A = 5$</span> and <span class=
+    "tex2jax_process">$P_ B = 3$</span>. Bash then tells Cee the
+    result of each step. After <span class="tex2jax_process">$C =
+    4$</span> steps, here are the result given to Cee (‘?’
+    indicates that the result is not given):</p>
+    <ul class="itemize">
+      <li>
+        <p>Round 1: ‘E E’</p>
+      </li>
+      <li>
+        <p>Round 2: ‘E N’</p>
+      </li>
+      <li>
+        <p>Round 3: ‘? ?’</p>
+      </li>
+      <li>
+        <p>Round 4: ‘? ?’</p>
+      </li>
+      <li>
+        <p>Round 5: ‘? ?’</p>
+      </li>
+    </ul>
+    <p>Because Cee also knows that after <span class=
+    "tex2jax_process">$S = 9$</span> steps, <span class=
+    "tex2jax_process">$A$</span> has <span class=
+    "tex2jax_process">$P_ A = 5$</span> points and <span class=
+    "tex2jax_process">$P_ B = 3$</span> points, he can deduce that
+    <span class="tex2jax_process">$A$</span> gains <span class=
+    "tex2jax_process">$3$</span> more points in step <span class=
+    "tex2jax_process">$5$</span>, <span class=
+    "tex2jax_process">$7$</span> and <span class=
+    "tex2jax_process">$9$</span>, and <span class=
+    "tex2jax_process">$B$</span> gains <span class=
+    "tex2jax_process">$2$</span> more points in step <span class=
+    "tex2jax_process">$6$</span>, <span class=
+    "tex2jax_process">$8$</span>.</p>
+    <p>As Cee is very smart, he always tells Bash as soon as he can
+    infer the result of all step from <span class=
+    "tex2jax_process">$1$</span> to <span class=
+    "tex2jax_process">$S$</span>. In other words, <span class=
+    "tex2jax_process">$C$</span> should be as small as possible.
+    Also, remember that Cee knows the meaning of the number
+    <span class="tex2jax_process">$S$</span>: the winner (if any)
+    is surely determined after <span class=
+    "tex2jax_process">$S$</span> steps, but not after <span class=
+    "tex2jax_process">$S - 1$</span> steps.</p>
+    <p>Given the result of all <span class="tex2jax_process">$2
+    \cdot K$</span> steps, find the numbers <span class=
+    "tex2jax_process">$S$</span> and <span class=
+    "tex2jax_process">$C$</span>.</p>
+    <h2>Input</h2>
+    <p>The first line of input contains exactly one positive
+    integer <span class="tex2jax_process">$T$</span> - the number
+    of test cases <span class="tex2jax_process">$(1 \le T \le
+    65)$</span>.</p>
+    <p><span class="tex2jax_process">$T$</span> test cases follow,
+    each test case consists of:</p>
+    <ul class="itemize">
+      <li>
+        <p>The first line contains exactly one positive integer
+        <span class="tex2jax_process">$K$</span> <span class=
+        "tex2jax_process">$(1 \le K \le 6)$</span>.</p>
+      </li>
+      <li>
+        <p>In the next <span class="tex2jax_process">$K$</span>
+        lines, the <span class="tex2jax_process">$i$</span>-th line
+        contains <span class="tex2jax_process">$2$</span>
+        space-separated characters, representing the result of the
+        <span class="tex2jax_process">$2$</span> steps in the
+        <span class="tex2jax_process">$i$</span>-th round.</p>
+      </li>
+    </ul>
+    <h2>Output</h2>
+    <p>For each test case, print exactly one line containing
+    <span class="tex2jax_process">$2$</span> integers <span class=
+    "tex2jax_process">$S$</span> and <span class=
+    "tex2jax_process">$C$</span>.</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>2
+5
+E E
+E N
+E E
+E E
+E N
+3
+N E
+N E
+E N
+</pre>
+        </td>
+        <td>
+          <pre>9 4 
+4 0
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+    
+</div>
+
+
+                </section>
+            </div>
+        </div>
+        <div class="col-xs-3" style="padding-right: 0; width: 285px!important">
+            
+<div class="page-content single clearfix">
+    <section class="box clearfix main-content" style="padding: 15px">
+        <div class="problem-sidebar sidebar-info"><div class="alt-buttons"><a style="width: 242px"href="https://web.archive.org/web/20201029002005/https://vietnam-national18.kattis.com/problems/battleofpokenom/submit"class="kat-button kat-primary small"data-toggle="tooltip"data-placement="top"title="Submit"><i class="fa fa-upload"></i> Submit</a></div><div class="sidebar-info"><div class="problem-button-wrap"><div class="btn-group btn-group-sm btn-group-justified"></div></div></div><div class="sidebar-info"><p><strong>Problem ID: </strong> battleofpokenom</p><p><strong>CPU Time limit: </strong> 1 second</p><p><strong>Memory limit: </strong> 1024 MB</p><div class="problem-download"><p><strong>Download: </strong><br><a href="https://web.archive.org/web/20201029002005/https://vietnam-national18.kattis.com/problems/battleofpokenom/file/statement/samples.zip"download="battleofpokenom.zip"}>Sample data files</a><br></p></div></div></div>
+    </section>
+</div>
+
+<div class="page-content single clearfix" style="margin-top: -15px">
+    <section class="box clearfix main-content problem-sidebar" style="padding: 5px 15px">
+        <div class="sidebar-info">
+            
+                            <p>
+                    <strong>Source:</strong>
+                                            The 2018 ICPC Vietnam National Programming Contest
+                                    </p>
+            
+                            <p>
+                    <strong>License:</strong>
+                                            <a rel="license" href="https://web.archive.org/web/20201029002005/https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;">
+                                                                <img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://web.archive.org/web/20201029002005/https://licensebuttons.net/l/by-sa/3.0/80x15.png" />
+                                                                </a>
+                                    </p>
+            
+            
+            
+                    </div>
+    </section>
+</div>
+
+
+        </div>
+    </div>
+
+
+</div>
+
+
+<div id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-info col-md-2 ">
+                
+                            </div>
+            <div class="footer-powered col-md-8">
+                <h4>
+                                    Powered by&nbsp;Kattis                                  </h4>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

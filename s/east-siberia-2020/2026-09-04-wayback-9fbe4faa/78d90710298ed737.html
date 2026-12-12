@@ -1,0 +1,492 @@
+<!DOCTYPE HTML>
+<!--[if lt IE 7]><html lang="ru" class="lt-ie7 lt-ie8 lt-ie9"><![endif]-->
+<!--[if IE 7]><html lang="ru" class="ie7 lt-ie8 lt-ie9"><![endif]-->
+<!--[if IE 8]><html lang="ru" class="ie8 lt-ie9"><![endif]-->
+<!--[if IE 9]><html lang="ru" class="ie9"><![endif]-->
+<!--[if gt IE 9]><!-->
+<html lang="ru" dir="ltr>
+<!--<![endif]-->
+<head profile="http://www.w3.org/1999/xhtml/vocab">
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://ikit.sfu-kras.ru/olimp/acm/2020">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <title>ICPC сезон 2020/21 | ИКИТ СФУ</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="theme-color" content="#ff6600" />
+<meta name="format-detection" content="address=no" />
+<meta name="format-detection" content="telephone=no" />
+<meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE" />
+<meta name="mobile-web-app-status-bar-style" content="#ff6600" />
+<meta name="apple-mobile-web-app-status-bar-style" content="#ff6600" />
+<meta name="msapplication-navbutton-color" content="#ff6600" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="Generator" content="Drupal 7 (http://drupal.org)" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<link rel="shortlink" href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1073" />
+<link rel="canonical" href="78d90710298ed737.html" />
+<meta http-equiv="x-rim-auto-match" content="none" />
+    <link rel="shortcut icon" href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/all/themes/institute/img/favicons/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/all/themes/institute/img/favicons/favicon.ico" type="image/x-icon">
+    <link rel="icon" sizes="16x16" href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/all/themes/institute/img/favicons/favicon-16x16.png">
+    <link rel="icon" sizes="32x32" href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/all/themes/institute/img/favicons/favicon-32x32.png" type="image/png">
+    <link rel="icon" sizes="192x192" href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/all/themes/institute/img/favicons/favicon-192x192.png" type="image/png">
+    <style type="text/css" media="all">
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/modules/system/system.base.css?qisklr");
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/modules/system/system.menus.css?qisklr");
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/modules/system/system.messages.css?qisklr");
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/modules/system/system.theme.css?qisklr");
+</style>
+<style type="text/css" media="all">
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/modules/field/theme/field.css?qisklr");
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/modules/node/node.css?qisklr");
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/modules/user/user.css?qisklr");
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/sites/all/modules/views/css/views.css?qisklr");
+</style>
+<style type="text/css" media="all">
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/sites/all/modules/colorbox/styles/plain/colorbox_style.css?qisklr");
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/sites/all/modules/ctools/css/ctools.css?qisklr");
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/sites/all/modules/inst_menumap/inst_menumap.css?qisklr");
+</style>
+<style type="text/css" media="all">
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/sites/all/themes/institute/css/style.css?qisklr");
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/sites/all/themes/institute/css/special.css?qisklr");
+@import url("https://web.archive.org/web/20201203190236im_/http://ikit.sfu-kras.ru/sites/all/themes/institute/css/institute.css?qisklr");
+</style>
+    <!-- Подключаем modernizr для возможности поддержки деградации в разных браузерах -->
+    
+    
+
+    
+</head>
+<body class="branch institute html not-front not-logged-in no-sidebars page-node page-node- page-node-1073 node-type-page" >
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="http://ikit.sfu-kras.ru/olimp/acm/2020">http://ikit.sfu-kras.ru/olimp/acm/2020 (2020-12-03 19:02)</a> (Wayback snapshot 2020-12-03 19:02; website copy, 2 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/east-siberia-2020.html">east-siberia-2020</a> &middot; <a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/olimp/acm/2020">wayback</a> &middot; <a href="http://ikit.sfu-kras.ru/olimp/acm/2020">live</a></div>
+
+    
+    <noscript>
+        <div id="special-overlay">
+    </noscript>
+    <div id="overlay-spinner">
+        <div class="overlay-spinner-dot dot-1"></div>
+        <div class="overlay-spinner-dot dot-2"></div>
+        <div class="overlay-spinner-dot dot-3"></div>
+        <div class="overlay-spinner-dot dot-4"></div>
+        <div class="overlay-spinner-dot dot-5"></div>
+        <div class="overlay-spinner-dot dot-6"></div>
+        <div class="overlay-spinner-dot dot-7"></div>
+        <div class="overlay-spinner-line line-1"></div>
+        <div class="overlay-spinner-line line-2"></div>
+        <div class="overlay-spinner-line line-3"></div>
+        <div class="overlay-spinner-line line-4"></div>
+        <div class="overlay-spinner-line line-5"></div>
+    </div>
+    </div>
+
+    <div id="skip-link">
+        <a href="#main-content" class="element-invisible element-focusable">Перейти к основному содержанию</a>
+    </div>
+    <div id="root-wrapper">
+            <header id="header">
+    <div class="top-back"></div>
+    <div class="header-top">
+        <h1 id="main-logo">
+            <a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/" class="main-logo-link" title="Главная">
+                <img src="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/all/themes/institute/institute/svg/logo_mobile.svg" onerror="this.onerror=null; this.src="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/olimp/acm/sites/all/themes/institute/institute/img/logo_mobile.png"" width="13" height="40" class="main-logo-image mobile" alt="ИКИТ СФУ">
+                <img src="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/all/themes/institute/institute/svg/logo_short.svg" onerror="this.onerror=null; this.src="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/olimp/acm/sites/all/themes/institute/institute/img/logo_short.png"" width="39" height="43" class="main-logo-image short" alt="ИКИТ СФУ">
+                <img src="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/all/themes/institute/institute/svg/logo.svg" onerror="this.onerror=null; this.src="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/olimp/acm/sites/all/themes/institute/institute/img/logo.png"" class="main-logo-image" alt="ИКИТ СФУ">ИКИТ СФУ            </a>
+        </h1>
+        <!-- /main-logo -->
+        <nav id="main-menu">
+            <ul class="items"><div class="main-menu-col"><li class="main-menu-col"><div class="item nested"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/historicalref" class="item-link"><span class="item-title"><noindex>Об институте</noindex></span></a><ul class="subitems"><li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/historicalref" title="Историческая справка" class="subitem-link"><span class="subitem-title"><noindex>Историческая справка</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/administration" class="subitem-link"><span class="subitem-title"><noindex>Администрация</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/departments" class="subitem-link"><span class="subitem-title"><noindex>Структура</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/olimp" class="subitem-link"><span class="subitem-title"><noindex>Олимпиады и конкурсы</noindex></span></a></li>
+</ul></div></li></div>
+<div class="main-menu-col"><li class="main-menu-col"><div class="item nested"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/edu/process" class="item-link"><span class="item-title"><noindex>Обучение</noindex></span></a><ul class="subitems"><li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/edu/process" title="" class="subitem-link"><span class="subitem-title"><noindex>Дневное отделение</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/998" class="subitem-link"><span class="subitem-title"><noindex>Заочное и очно-заочное отделения</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1011" class="subitem-link"><span class="subitem-title"><noindex>Дополнит-е образование</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/GIA" class="subitem-link"><span class="subitem-title"><noindex>ГИА (Итоговая аттестация)</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1013" class="subitem-link"><span class="subitem-title"><noindex>Вакансии ведущих компаний</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1014" class="subitem-link"><span class="subitem-title"><noindex>Шаблоны заявлений</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/stud/useful-links" title="" class="subitem-link"><span class="subitem-title"><noindex>Полезные ссылки</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/hostels" title="" class="subitem-link"><span class="subitem-title"><noindex>Общежития</noindex></span></a></li>
+</ul></div></li></div>
+<div class="main-menu-col"><li class="main-menu-col"><div class="item nested"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/abiturient/info" class="item-link"><span class="item-title"><noindex>Абитуриенту</noindex></span></a><ul class="subitems"><li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/abiturient/info" title="" class="subitem-link"><span class="subitem-title"><noindex>Поступление</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/hostels" class="subitem-link"><span class="subitem-title"><noindex>Общежития</noindex></span></a></li>
+</ul></div></li></div>
+<div class="main-menu-col"><li class="main-menu-col"><div class="item nested"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/staff/useful-links" class="item-link"><span class="item-title"><noindex>Сотруднику</noindex></span></a><ul class="subitems"><li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/staff/useful-links" title="" class="subitem-link"><span class="subitem-title"><noindex>Информация</noindex></span></a></li>
+</ul></div></li></div>
+<div class="main-menu-col"><li class="main-menu-col"><div class="item nested"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/main" title="" class="item-link"><span class="item-title"><noindex>Наука</noindex></span></a><ul class="subitems"><li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/main" class="subitem-link"><span class="subitem-title"><noindex>Научные исследования</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/seminar" class="subitem-link"><span class="subitem-title"><noindex>Научные семинары</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/confer" class="subitem-link"><span class="subitem-title"><noindex>Научные конференции</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/publics" class="subitem-link"><span class="subitem-title"><noindex>Научные публикации</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/uch_sovet" class="subitem-link"><span class="subitem-title"><noindex>Ученый совет</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/projects" class="subitem-link"><span class="subitem-title"><noindex>Проекты</noindex></span></a></li>
+</ul></div></li></div>
+<div class="main-menu-col"><li class="main-menu-col"><div class="item nested"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/news" title="" class="item-link"><span class="item-title"><noindex>Новости</noindex></span></a><ul class="subitems"><li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/announcements" title="" class="subitem-link"><span class="subitem-title"><noindex>Объявления</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/events" title="" class="subitem-link"><span class="subitem-title"><noindex>Анонсы</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/news" title="" class="subitem-link"><span class="subitem-title"><noindex>Новости</noindex></span></a></li>
+<li class="subitem"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/events/archive" title="" class="subitem-link"><span class="subitem-title"><noindex>Прошедшие события</noindex></span></a></li>
+</ul></div></li></div>
+</ul>            <a href="#" id="scroll-2-top">Наверх</a>
+        </nav>
+        <!-- /main-menu -->
+    </div>
+    <!--/header-top-->
+    <div class="bottom-back"></div>
+    <div class="header-bottom">
+        <div class="slogan"></div>
+        <nav id="additional-menu">
+              <div class="region region-additional-links">
+    <ul class="items">
+    <li class="item">
+        <a class="item-link" href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/gallery">
+            <span class="item-title"><noindex>Фотогаллерея</noindex></span>
+        </a>
+    </li>
+    <li class="item">
+        <a class="item-link" href="https://web.archive.org/web/20201203190236/https://mail.sfu-kras.ru/">
+            <span class="item-title"><noindex>Веб-почта</noindex></span>
+        </a>
+    </li>
+<!---
+    <li class="item">
+        <a class="item-link" href="https://web.archive.org/web/20201203190236/http://bik.sfu-kras.ru/">
+            <span class="item-title"><noindex>Библиотека</noindex></span>
+        </a>
+    </li>
+    <li class="item">
+        <a class="item-link" href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/zakaz_doc_sfu">
+            <span class="item-title"><noindex>Справки</noindex></span>
+        </a>
+    </li>
+--->
+    <li class="item">
+        <a class="item-link" href="https://web.archive.org/web/20201203190236/https://e.sfu-kras.ru/">
+            <span class="item-title"><noindex>eКурсы</noindex></span>
+        </a>
+    </li>
+    <li class="item">
+        <a class="item-link" href="https://web.archive.org/web/20201203190236/http://dec.sfu-kras.ru/">
+            <span class="item-title"><noindex>Кабинет</noindex></span>
+        </a>
+    </li>
+    <li class="item">
+        <a class="item-link" href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/question">
+            <span class="item-title"><noindex>Общественная приемная</noindex></span>
+        </a>
+    </li>
+    <li class="item">
+        <a class="item-link" href="https://web.archive.org/web/20201203190236/http://oldikit.sfu-kras.ru">
+            <span class="item-title"><noindex>Старый сайт ИКИТ</noindex></span>
+        </a>
+    </li>
+</ul>  </div>
+            <div class="special"><a href="#" class="item-link" title="Версия для слабовидящих"><span class="item-title">Версия для слабовидящих</span></a></div>
+        </nav>
+    </div>
+    <!-- /header-bottom -->
+</header>
+
+<a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/" id="header-visual" class="ikit">
+    <div class="header-visual-image"><img src="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/all/themes/institute/photo/internal/img.jpg" width="1021" height="140" alt=""></div>
+    <div class="header-signatures">
+        <div class="header-signature-ru">
+            <div class="signature-text">
+                Институт космических и информационных технологий СФУ            </div>
+        </div>
+        <div class="header-signature-en">
+            <div class="signature-text">
+                SibFU Institute of space and information technologies            </div>
+        </div>
+    </div>
+</a>
+<!-- /header-visual -->
+
+<div id="breadcrumbs"><ul class="simple"><li class="item"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/">Главная</a></li></ul></div>
+<!-- /breadcrumbs -->
+
+<div class="content-body-wrap">
+    <div id="content-body">
+        <section id="page-content" class="with-side-menu">
+            <h2>ICPC сезон 2020/21</h2>            <div class="tabs"></div>
+                        <div class="text">
+                                  <div class="region region-content">
+    <div id="block-system-main" class="block block-system">
+
+    
+  <div class="content">
+    <div id="node-1073" class="node node-page clearfix">
+
+  
+      
+  
+  <div class="content">
+    <div class="field field-name-body field-type-text-with-summary field-label-hidden"><div class="field-items"><div class="field-item even"><div align="center">
+<b><br />
+ЧЕТВЕРТЬФИНАЛЬНЫЕ СОРЕВНОВАНИЯ<br />
+ЧЕМПИОНАТА МИРА ПО ПРОГРАММИРОВАНИЮ<br />
+среди сборных команд высших учебных заведений<br />
+ВОСТОЧНО-СИБИРСКОГО РЕГИОНА РОССИИ<br />
+<span style="color:red">6-7 ноября 2020</span></b>
+</div>
+<p><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/default/files/page_files/inf_letter_qf_esib_2020.pdf">Информационное письмо</a></p>
+<p>В соовтетствии со <a href="https://web.archive.org/web/20201203190236/https://neerc.ifmo.ru/information/contest-rules-2020.html">специальными правилами сезона 2020-2021</a> соревнования проводядся в дистанционной форме. Однако на усмотрение ответственных за площадки возможно проведение очных соревнований. </p>
+<p><u>Оргвзнос за участие в олимпиаде не взымается!</u></p>
+<p>Для участия в соревнованиях необходимо <a href="https://web.archive.org/web/20201203190236/https://olimp.ikit.sfu-kras.ru/TeamContest/Details/12">зарегистрироваться</a> до <b>6 ноября включительно</b>.</p>
+<p>Программа мероприятий (указано Красноярское время UTC+7)<br />
+06.11.2020 15:00 - 17:00 Открытие и пробный тур<br />
+07.11.2019 10:00 - 15:00 Основной тур<br />
+07.11.2019 16:00 - 17:00 Закрытие олимпиады и подведение итогов</p>
+<p><a href="https://web.archive.org/web/20201203190236/https://contest.yandex.ru/qf-esib-2020">Вход в проверяющую систему </a> (логин и пароль придет на email после регистрации)</p>
+<p><b>Площадки</b><br />
+<u>Красноярск (только дистанционное участие)</u><br />
+Директор соревнований: Виденин Сергей Александрович <a href="mailto:svidenin@sfu-kras.ru">svidenin@sfu-kras.ru</a></p>
+<p><u>Иркутск</u><br />
+Кириченко Константин Дмитриевич, <a href="mailto:constkir@gmail.com">constkir@gmail.com</a>, тел. +7-914-908-25-18</p>
+<p><u>Улан-Удэ</u><br />
+Хабитуев Баир Викторович <a href="mailto:bairinc0@gmail.com">bairinc0@gmail.com</a> +7-924-010-11-76</p>
+<p><u>Чита</u><br />
+Долгих Роман Сергеевич <a href="mailto:dolgichpc@mail.ru">dolgichpc@mail.ru</a> +7-914-523-60-67</p>
+<p><u>Норильск</u><br />
+Дыптан Елена Арнольдовна <a href="mailto:dyptane@mail.ru">dyptane@mail.ru</a> +7-913-161-56-09</p>
+<p>Вопросы можете направлять на email <a href="mailto:acm@sfu-kras.ru">acm@sfu-kras.ru</a></p>
+<p><b><a href="https://web.archive.org/web/20201203190236/https://contest.yandex.ru/contest/20851/standings">Результаты</a></b></p>
+<p><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/default/files/page_files/icpc-vkosp-2020-tasks.pdf">Условия задач</a><br />
+<a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/default/files/page_files/sertificates-icpc-qf-esib-2020.pdf">Сертификаты участников</a><br />
+<a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/default/files/page_files/qf-esib-2020-submits.zip">Посылки участников</a><br />
+<a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/default/files/page_files/tasks-a-d.zip">Тесты и решения (A-D)</a><br />
+<a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/default/files/page_files/tasks-e-h.zip">Тесты и решения (E-H)</a><br />
+<a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/default/files/page_files/tasks-i-l.zip">Тесты и решения (I-L)</a></p>
+<p><b>Путевки в полуфинал</b><br />
+1	Buryat SU 6: WARush (Batalov, Vanchikov , Badagarov)<br />
+2	Irkutsk SU 6: whoami (Muratov, Demakov, Grachev)<br />
+3	ISIT SFU 3: 42 (Podreshetnikov, Durakov, Trusienko)<br />
+4	ISIT SFU 1: Huskyll Team (Garbart, Saenko, Kislov)<br />
+5	Irkutsk SU 7: 322 (Eduard, Mitrofanov, Bonoev)<br />
+6	Irkutsk SU 5: NanoCentury (Titov, Davydov, Kravchenko)<br />
+7	Irkutsk SU 4: Road to the Legend (Serebrennikov, Efimov, Shabanov)<br />
+8	Buryat SU 5: TLRush (Mitypov, Sharakshinov, Tsydypova)<br />
+9	Buryat SU 2: nonremmitalSpiders (Orlov, Dashitsyrenov, Bato)<br />
+10	East-Siberian SUTM 5 (Veselov, Victor, Kozhevnikova)<br />
+11	Irkutsk NRTU 1: Krutch Klaw Krabs (Chekan, Dedkov, Shirokov)<br />
+12	Irkutsk NRTU 4: TopCoders (Karbushev, Kozhevnikov, Boturkhonov)<br />
+13	Irkutsk S Transport U 3: Brainstorm (Gordeev, Belyaev, Pleskan)<br />
+14	Irkutsk S Transport U 2: Starzager (Pashkov, Bakhtin, Nikolaichik)<br />
+15	Khakas TI of SFU 3: Codeborn (Popov, Mikhailov, Kafanov)<br />
+16	IMCS SFU 1: Klopi tarakani (Solodnikov, Nosov, Strekalovskiy)<br />
+17	East-Siberian SUTM 1: Fukushima (Suvorov, Bugaev, Zemlyakova)<br />
+18	Norilsk SII 1: 3head (Anisimov, Skabelka, Trunov)<br />
+19	Norilsk SII 5: LifeForNerzhul (Kostenko, Nikulin, Stepankina)<br />
+20	Transbaikal SU 1: ShliapnikyZiablikyUbivashky (Liagotsky, Elgin, Strukov)<br />
+21	Tuvan SU 1: Achiles Turtles (SarygXaa, Olziibat, Kuder)<br />
+22	Irkutsk SAU 1: Dream Team (Romme, Kalashnikov, Shvarev)</p>
+</div></div></div>  </div>
+
+  
+  
+</div>
+  </div>
+</div>
+  </div>
+                            </div>
+        </section>
+
+                <nav id="side-menu">
+            <div class="side-menu-items mobile">
+                <ul class="items-lvl-1"><li class="item-lvl-1 nested collapsed"><a class="nested-switch"></a><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/historicalref" class="item-lvl-1-link"><span class="item-lvl-1-title">Об институте</span></a><ul class="items-lvl-2"><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/historicalref" title="Историческая справка" class="item-lvl-2-link"><span class="item-lvl-2-title">Историческая справка</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/administration" class="item-lvl-2-link"><span class="item-lvl-2-title">Администрация</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/departments" class="item-lvl-2-link"><span class="item-lvl-2-title">Структура</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/olimp" class="item-lvl-2-link"><span class="item-lvl-2-title">Олимпиады и конкурсы</span></a></li></ul></li><li class="item-lvl-1 nested collapsed"><a class="nested-switch"></a><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/edu/process" class="item-lvl-1-link"><span class="item-lvl-1-title">Обучение</span></a><ul class="items-lvl-2"><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/edu/process" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Дневное отделение</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/998" class="item-lvl-2-link"><span class="item-lvl-2-title">Заочное и очно-заочное отделения</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1011" class="item-lvl-2-link"><span class="item-lvl-2-title">Дополнит-е образование</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/GIA" class="item-lvl-2-link"><span class="item-lvl-2-title">ГИА (Итоговая аттестация)</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1013" class="item-lvl-2-link"><span class="item-lvl-2-title">Вакансии ведущих компаний</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1014" class="item-lvl-2-link"><span class="item-lvl-2-title">Шаблоны заявлений</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/stud/useful-links" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Полезные ссылки</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/hostels" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Общежития</span></a></li></ul></li><li class="item-lvl-1 nested collapsed"><a class="nested-switch"></a><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/abiturient/info" class="item-lvl-1-link"><span class="item-lvl-1-title">Абитуриенту</span></a><ul class="items-lvl-2"><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/abiturient/info" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Поступление</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/hostels" class="item-lvl-2-link"><span class="item-lvl-2-title">Общежития</span></a></li></ul></li><li class="item-lvl-1 nested collapsed"><a class="nested-switch"></a><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/staff/useful-links" class="item-lvl-1-link"><span class="item-lvl-1-title">Сотруднику</span></a><ul class="items-lvl-2"><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/staff/useful-links" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Информация</span></a></li></ul></li><li class="item-lvl-1 nested collapsed"><a class="nested-switch"></a><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/main" title="" class="item-lvl-1-link"><span class="item-lvl-1-title">Наука</span></a><ul class="items-lvl-2"><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/main" class="item-lvl-2-link"><span class="item-lvl-2-title">Научные исследования</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/seminar" class="item-lvl-2-link"><span class="item-lvl-2-title">Научные семинары</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/confer" class="item-lvl-2-link"><span class="item-lvl-2-title">Научные конференции</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/publics" class="item-lvl-2-link"><span class="item-lvl-2-title">Научные публикации</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/uch_sovet" class="item-lvl-2-link"><span class="item-lvl-2-title">Ученый совет</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/projects" class="item-lvl-2-link"><span class="item-lvl-2-title">Проекты</span></a></li></ul></li><li class="item-lvl-1 nested collapsed"><a class="nested-switch"></a><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/news" title="" class="item-lvl-1-link"><span class="item-lvl-1-title">Новости</span></a><ul class="items-lvl-2"><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/announcements" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Объявления</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/events" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Анонсы</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/news" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Новости</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/events/archive" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Прошедшие события</span></a></li></ul></li></ul>            </div>
+                    </nav>
+    </div>
+</div>
+
+
+<footer id="footer">
+    <div class="footer-top">
+        <div class="footer-top-content">
+            <div id="footer-contacts">
+                  <div class="region region-footer">
+    <div id="footer-menu-map"><div id="footer-menu-map-mobile"><ul class="items-lvl-1"><li class="item-lvl-1 nested collapsed"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/historicalref" class="item-lvl-1-link"><span class="item-lvl-1-title">Об институте</span></a><ul class="items-lvl-2"><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/historicalref" title="Историческая справка" class="item-lvl-2-link"><span class="item-lvl-2-title">Историческая справка</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/administration" class="item-lvl-2-link"><span class="item-lvl-2-title">Администрация</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/departments" class="item-lvl-2-link"><span class="item-lvl-2-title">Структура</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/olimp" class="item-lvl-2-link"><span class="item-lvl-2-title">Олимпиады и конкурсы</span></a></li></ul></li><li class="item-lvl-1 nested collapsed"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/edu/process" class="item-lvl-1-link"><span class="item-lvl-1-title">Обучение</span></a><ul class="items-lvl-2"><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/edu/process" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Дневное отделение</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/998" class="item-lvl-2-link"><span class="item-lvl-2-title">Заочное и очно-заочное отделения</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1011" class="item-lvl-2-link"><span class="item-lvl-2-title">Дополнит-е образование</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/GIA" class="item-lvl-2-link"><span class="item-lvl-2-title">ГИА (Итоговая аттестация)</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1013" class="item-lvl-2-link"><span class="item-lvl-2-title">Вакансии ведущих компаний</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1014" class="item-lvl-2-link"><span class="item-lvl-2-title">Шаблоны заявлений</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/stud/useful-links" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Полезные ссылки</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/hostels" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Общежития</span></a></li></ul></li><li class="item-lvl-1 nested collapsed"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/abiturient/info" class="item-lvl-1-link"><span class="item-lvl-1-title">Абитуриенту</span></a><ul class="items-lvl-2"><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/abiturient/info" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Поступление</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/hostels" class="item-lvl-2-link"><span class="item-lvl-2-title">Общежития</span></a></li></ul></li><li class="item-lvl-1 nested collapsed"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/staff/useful-links" class="item-lvl-1-link"><span class="item-lvl-1-title">Сотруднику</span></a><ul class="items-lvl-2"><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/staff/useful-links" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Информация</span></a></li></ul></li><li class="item-lvl-1 nested collapsed"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/main" title="" class="item-lvl-1-link"><span class="item-lvl-1-title">Наука</span></a><ul class="items-lvl-2"><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/main" class="item-lvl-2-link"><span class="item-lvl-2-title">Научные исследования</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/seminar" class="item-lvl-2-link"><span class="item-lvl-2-title">Научные семинары</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/confer" class="item-lvl-2-link"><span class="item-lvl-2-title">Научные конференции</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/publics" class="item-lvl-2-link"><span class="item-lvl-2-title">Научные публикации</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/uch_sovet" class="item-lvl-2-link"><span class="item-lvl-2-title">Ученый совет</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/projects" class="item-lvl-2-link"><span class="item-lvl-2-title">Проекты</span></a></li></ul></li><li class="item-lvl-1 nested collapsed"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/news" title="" class="item-lvl-1-link"><span class="item-lvl-1-title">Новости</span></a><ul class="items-lvl-2"><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/announcements" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Объявления</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/events" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Анонсы</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/news" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Новости</span></a></li><li class="item-lvl-2 leaf"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/events/archive" title="" class="item-lvl-2-link"><span class="item-lvl-2-title">Прошедшие события</span></a></li></ul></li></ul></div><div id="footer-menu-map-desktop"><ul class="nav-list"><li class="nav-item"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/historicalref" class="nav-link">Об институте</a><ul class="sub-nav-list"><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/historicalref" title="Историческая справка" class="sub-nav-link sub-nav-link-lvl2">Историческая справка</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/administration" class="sub-nav-link sub-nav-link-lvl2">Администрация</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/departments" class="sub-nav-link sub-nav-link-lvl2">Структура</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/olimp" class="sub-nav-link sub-nav-link-lvl2">Олимпиады и конкурсы</a></li></ul></li><li class="nav-item"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/edu/process" class="nav-link">Обучение</a><ul class="sub-nav-list"><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/edu/process" title="" class="sub-nav-link sub-nav-link-lvl2">Дневное отделение</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/998" class="sub-nav-link sub-nav-link-lvl2">Заочное и очно-заочное отделения</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1011" class="sub-nav-link sub-nav-link-lvl2">Дополнит-е образование</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/GIA" class="sub-nav-link sub-nav-link-lvl2">ГИА (Итоговая аттестация)</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1013" class="sub-nav-link sub-nav-link-lvl2">Вакансии ведущих компаний</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/node/1014" class="sub-nav-link sub-nav-link-lvl2">Шаблоны заявлений</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/stud/useful-links" title="" class="sub-nav-link sub-nav-link-lvl2">Полезные ссылки</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/hostels" title="" class="sub-nav-link sub-nav-link-lvl2">Общежития</a></li></ul></li><li class="nav-item"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/abiturient/info" class="nav-link">Абитуриенту</a><ul class="sub-nav-list"><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/abiturient/info" title="" class="sub-nav-link sub-nav-link-lvl2">Поступление</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/hostels" class="sub-nav-link sub-nav-link-lvl2">Общежития</a></li></ul></li><li class="nav-item"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/staff/useful-links" class="nav-link">Сотруднику</a><ul class="sub-nav-list"><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/staff/useful-links" title="" class="sub-nav-link sub-nav-link-lvl2">Информация</a></li></ul></li><li class="nav-item"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/main" title="" class="nav-link">Наука</a><ul class="sub-nav-list"><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/main" class="sub-nav-link sub-nav-link-lvl2">Научные исследования</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/seminar" class="sub-nav-link sub-nav-link-lvl2">Научные семинары</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/confer" class="sub-nav-link sub-nav-link-lvl2">Научные конференции</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/publics" class="sub-nav-link sub-nav-link-lvl2">Научные публикации</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/uch_sovet" class="sub-nav-link sub-nav-link-lvl2">Ученый совет</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/science/projects" class="sub-nav-link sub-nav-link-lvl2">Проекты</a></li></ul></li><li class="nav-item"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/news" title="" class="nav-link">Новости</a><ul class="sub-nav-list"><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/announcements" title="" class="sub-nav-link sub-nav-link-lvl2">Объявления</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/events" title="" class="sub-nav-link sub-nav-link-lvl2">Анонсы</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/news" title="" class="sub-nav-link sub-nav-link-lvl2">Новости</a></li><li class="sub-nav-item sub-nav-item-lvl2"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/events/archive" title="" class="sub-nav-link sub-nav-link-lvl2">Прошедшие события</a></li></ul></li></ul></div></div>
+<div class="footer-contacts-phones">
+<p class="footer-contacts-phones-item">Редакция сайта: <span class="tel" data-tel="+7 (391) 000-00-00">Василий Ушанский</span></p>
+<p class="footer-contacts-phones-item"><a href="mailto:web.ikit@sfu-kras.ru">web.ikit@sfu-kras.ru</a><span class="tel" data-tel="+7 (391) 000-00-00">+7 (391) 2-912-519</span></p>
+</div>
+
+  </div>
+            </div>
+            <!-- /footer-contacts -->
+        </div>
+        <!-- /footer-top-content -->
+    </div>
+    <!-- /footer-top -->
+    <div class="footer-bottom">
+        <div class="footer-bottom-content">
+            <div id="footer-legal-info">
+                  <div class="region region-legal-info">
+    <p class="copyright">© 2019-2020, Институт космических и информационных технологий СФУ</p>
+<p class="terms">При использовании текстовых и графических материалов ссылка на сайт обязательна</p>  </div>
+            </div>
+            <div id="sintonika">
+                <p>
+                    <a class="sintonika-link" href="https://web.archive.org/web/20201203190236/http://sintonika.ru/">
+                        Разработка дизайна сайта:<br>
+                        компания «<span>SINTONIKA</span>»					</a>
+                </p>
+            </div>
+            <form id="footer-search" name="footer-search" action="https://web.archive.org/web/20201203190236/http://search.sfu-kras.ru/" method="get">
+                <div class="form-elem">
+                    <input type="search" name="q" id="footer-search-query" autocomplete="on" spellcheck="true" autocapitalize="off" autocorrect="off" required="required" maxlength="140">
+                    <label for="footer-search-query">Что ищем?</label>
+                    <input type='hidden' name='lang' value='ru'>
+                    <input type='hidden' name='domain' value='sfu-kras.ru'>
+                    <button type="submit" class="button" title="Найти"><span class="button-title">Найти</span></button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <!-- /footer-bottom -->
+</footer>
+
+<div id="topbar">
+    <form id="header-search" name="header-search" action="https://web.archive.org/web/20201203190236/http://search.sfu-kras.ru/" method="get"><input type="search" name="q" id="header-search-query" autocomplete="on" spellcheck="true" autocapitalize="off" autocorrect="off" required="required" maxlength="140"><label for="header-search-query">Поиск</label><input type="hidden" name="lang" value="ru"><input type="hidden" name="domain" value="ikit.sfu-kras.ru"><button type="submit" class="button" title="Найти"><span class="button-title">Найти</span></button></form><div id="topbar-content"><nav id="header-links"><div class="sfu-logo"><img src="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/sites/all/themes/institute/img/svg/sfu-tiny-logo.svg" onerror="this.onerror=null; this.src="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/olimp/acm/\""/static/img/sfu-tiny-logo.png\"" class="sfu-logo-image" alt="СФУ"></div><ul class="items"><li class="item"><a href="https://web.archive.org/web/20201203190236/http://www.sfu-kras.ru/">СФУ</a></li><li class="item"><a href="https://web.archive.org/web/20201203190236/http://admissions.sfu-kras.ru/">Поступление</a></li><li class="item"><a href="https://web.archive.org/web/20201203190236/http://research.sfu-kras.ru/">Наука</a></li><li class="item"><a href="https://web.archive.org/web/20201203190236/http://edu.sfu-kras.ru/">Обучение</a></li><li class="item"><a href="https://web.archive.org/web/20201203190236/http://my.sfu-kras.ru/">Мой университет</a></li><li class="item"><a href="https://web.archive.org/web/20201203190236/http://sport.sfu-kras.ru/">Спорт</a></li></ul></div>    <!--
+    <nav id="lang-select">
+        <ul class="items">
+            <li class="item zh"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/cn" class="item-link" title="In Chinese / 中国"><span class="item-title">Zh</span></a></li>
+            <li class="item es"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/es" class="item-link" title="In Spanish / En Español"><span class="item-title">Es</span></a></li>
+            <li class="item de"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/de" class="item-link" title="In German / Auf Deutsch"><span class="item-title">De</span></a></li>
+            <li class="item en"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/en" class="item-link" title="In English"><span class="item-title">En</span></a></li>
+            <li class="item ru current"><a href="https://web.archive.org/web/20201203190236/http://ikit.sfu-kras.ru/" class="item-link" title="In Russian / На русском"><span class="item-title">Ru</span></a></li>
+        </ul>
+    </nav>
+    -->
+    <!-- /lang-select -->
+</div>
+          </div>
+
+    <!--  photoswipe -->
+    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+        <!-- Background of PhotoSwipe -->
+        <div class="pswp__bg"></div>
+        <!-- Slides wrapper with overflow:hidden -->
+        <div class="pswp__scroll-wrap">
+            <!-- Container that holds slides -->
+            <div class="pswp__container">
+                <div class="pswp__item"></div>
+                <div class="pswp__item"></div>
+                <div class="pswp__item"></div>
+            </div>
+            <!-- Default interface on top of sliding area -->
+            <div class="pswp__ui pswp__ui--hidden">
+                <div class="pswp__top-bar">
+                    <!-- Order can be changed. -->
+                    <div class="pswp__counter"></div>
+                    <button class="pswp__button pswp__button--close" title="Закрыть (клавиша «Esc»)"></button>
+                    <button class="pswp__button pswp__button--fs" title="Полноэкранный режим вкл/выкл"></button>
+                    <button class="pswp__button pswp__button--zoom" title="Зум +/–"></button>
+                    <button class="pswp__button pswp__button--src" title="Скачать оригинал фотографии"></button>
+                    <button class="pswp__button pswp__button--info" title="Информация об условиях съёмки"></button>
+                    <div class="pswp__preloader">
+                        <div class="pswp__preloader__icn">
+                            <div class="pswp__preloader__cut">
+                                <div class="pswp__preloader__donut"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                    <div class="pswp__share-tooltip"></div>
+                </div>
+                <button class="pswp__button pswp__button--arrow--left" title="Предыдущее изображение (клавиша «Влево»)">
+                </button>
+                <button class="pswp__button pswp__button--arrow--right" title="Следующее изображение (клавиша «Вправо»)">
+                </button>
+                <div class="pswp__caption">
+                    <div class="pswp__caption__center"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- /photoswipe -->
+
+    <nav id="special-panel">
+        <ul class="special-panel-items">
+            <li class="special-panel-item">
+                <span class="special-panel-item-title">Размер шрифта:</span>
+                <ul id="special-font" class="options">
+                    <li class="option option-1"><a class="option-link"><span class="option-title">A</span></a></li>
+                    <li class="option option-2"><a class="option-link"><span class="option-title">A</span></a></li>
+                    <li class="option option-3"><a class="option-link"><span class="option-title">A</span></a></li>
+                </ul>
+            </li>
+            <li class="special-panel-item" id="special-panel-scheme">
+                <span class="special-panel-item-title">Цветовая схема:</span>
+                <ul id="special-scheme" class="options">
+                    <li class="option option-1"><a class="option-link"><span class="option-title">Ц</span></a></li>
+                    <li class="option option-2"><a class="option-link"><span class="option-title">Ц</span></a></li>
+                </ul>
+            </li>
+            <li class="special-panel-item">
+                <span class="special-panel-item-title">Изображения:</span>
+                <ul id="special-images" class="options">
+                    <li class="option option-1"><a class="option-link"><span class="option-title">Вкл</span></a></li>
+                    <li class="option option-2"><a class="option-link"><span class="option-title">Выкл</span></a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    
+    <!-- JS проекта -->
+    <!--
+            Для ускорения рендера страницы почти весь JS грузим в конце документа, а не в начале.
+
+            Порядок блоков script и их количество (те, которые пронумерованы в комментариях) важно для правильной интерпретации браузером.
+            Не стоит менять их местами или объединять.
+    -->
+    <!-- 1: Пробуем забрать 1.11.3 из CDN -->
+    
+
+    <!-- 1.1: Если не получилось забрать jquery 1.11.3 из CDN — грузим локально -->
+    
+
+    <!-- 2: Изолируем версию 1.11.3 -->
+    
+
+    <!-- 3: Пробуем забрать jQuery 1.2.6 из CDN Гугла -->
+    
+
+    <!-- 3.1: Если не получилось забрать jquery 1.2.6 из CDN — грузим локально -->
+    
+
+    <!-- Универсальная standalone-утилита для работы с куки -->
+    
+
+    <!-- Разделитель списков -->
+    
+
+    <!-- Standalone-фотогалерея с поддержкой мобильных устройств -->
+    
+    
+
+    <!-- Слайдер (необходима jQuery не ниже 1.7, мы будем использовать 1.11.3) -->
+    
+
+    <!-- Скрипт адаптации старой верстки -->
+    
+    <!-- Файл со скриптами проекта подключаем в последнюю очередь -->
+    
+    <!-- /JS проекта -->
+    
+
+
+
+
+
+
+
+
+
+</body>
+</html>

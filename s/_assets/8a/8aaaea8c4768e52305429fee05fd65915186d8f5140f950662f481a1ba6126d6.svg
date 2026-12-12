@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   id="svg1"
+   sodipodi:docname="kotlin.svg"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <radialGradient
+       id="paint0_radial_4080_74"
+       cx="0"
+       cy="0"
+       r="1"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(-32,0,0,-32,32,-8e-7)">
+      <stop
+         stop-color="#E44857"
+         id="stop1" />
+      <stop
+         offset="0.504494"
+         stop-color="#C711E1"
+         id="stop2" />
+      <stop
+         offset="1"
+         stop-color="#7F52FF"
+         id="stop3" />
+    </radialGradient>
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="13.358265"
+     inkscape:cx="12.015033"
+     inkscape:cy="21.896556"
+     inkscape:window-width="3822"
+     inkscape:window-height="2119"
+     inkscape:window-x="6"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <path
+     d="M 32,32 H 0 V 0 H 32 L 15.67,15.765 Z"
+     fill="url(#paint0_radial_4080_74)"
+     id="path1"
+     style="fill:url(#paint0_radial_4080_74);stroke-width:0.666667" />
+</svg>

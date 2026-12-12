@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vietnam-national18.kattis.com/problems/communicatingstrategy">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Communicating The Strategy &ndash; Kattis, 2018 ICPC Vietnam National Programming Contest</title>
+
+    <link href="https://web.archive.org/web/20201029001916/https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/base/jquery-ui.min.css" rel="stylesheet">
+
+    
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://web.archive.org/web/20201029001916/https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <link href="https://web.archive.org/web/20201029001916/https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,800,700italic,800italic%7CMerriweather:400,400italic,700" rel="stylesheet" type="text/css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://web.archive.org/web/20201029001916/https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap datetimepicker CSS-->
+    <link href="https://web.archive.org/web/20201029001916/https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datetimepicker/4.17.47/css/bootstrap-datetimepicker.min.css" rel="stylesheet">
+
+    <!-- DateRangePicker CSS -->
+    <link href="https://web.archive.org/web/20201029001916/https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://web.archive.org/web/20201029001916/https://cdnjs.cloudflare.com/ajax/libs/select2/3.5.4/select2.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="../../_assets/ca/cab195e4614fb17b85996f5e9772a024270facd29fed48d56676a2dc984d9721.ico" />
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="../../_assets/db/db6a5efc7740474d29a7ad4879e01fc5e9201d0c6e7712be0bfed1b8f8eea6af.css">
+    <style type="text/css">
+          .header {
+         background-color: #9a9a9a;
+     }
+     .header .main-nav > ul > li.current:before {
+         border-bottom-color: #9a9a9a;
+     }
+
+         </style>
+
+    
+
+    
+    
+
+    
+    <meta name="robots" content="noindex">
+    
+
+
+
+
+
+    
+
+    
+    <style type="text/css">
+        .header { margin-bottom: 0; }
+        .page-content.single { padding: 0; }
+        .problem-headline h1 { margin-top: 0; }
+    </style>
+
+</head>
+
+<body class="page-master-layout page-problem page-problem-layout page-contest">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://vietnam-national18.kattis.com/problems/communicatingstrategy">https://vietnam-national18.kattis.com/problems/communicatingstrategy (2020-10-29 00:19)</a> (Wayback snapshot 2020-10-29 00:19; website copy, 143 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/vietnam-national-2018.html">vietnam-national-2018</a> &middot; <a href="https://web.archive.org/web/20201029001916/https://vietnam-national18.kattis.com/problems/communicatingstrategy">wayback</a> &middot; <a href="https://vietnam-national18.kattis.com/problems/communicatingstrategy">live</a></div>
+
+
+
+<div id="wrapper">
+    <header class="header">
+    <div class="background">
+        
+        <div class="wrap">
+            <div class="fl">
+                                    <a href="f0bf591711732b41.html"><img class="logo" src="../../_assets/67/67ad70d4e26732c522c22808e1eb0c774dfbc51cd74ffd21f8edb57550e0a958.png" alt="" /></a>
+                                <div class="title-wrapper">
+                    <div class="header-title">2018 ICPC Vietnam National Programming Contest</div>
+                    <nav class="main-nav">
+                        <ul>
+                                                                                            
+                                <li class=""><a href="706916df454cf716.html">Standings</a></li>
+                                                                                            
+                                <li class=""><a href="e2807848419e4334.html">Problems</a></li>
+                                                                                            
+                                <li class=""><a href="2826a9dc2eaab92b.html">Documentation</a></li>
+                            
+                                                    </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="user-side fr">
+
+                <nav class="user-nav">
+                    <ul class="user-nav-ul">
+                        
+                                                                                    <li><a class="btn dark-bg" href="5cbd1b76011dfca6.html">Log in</a></li>
+                                                                        </ul>
+
+                </nav>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!--[if IE]>    <div class="alert alert-warning" role="alert">
+        <strong>You are using an outdated browser!</strong> Some features might not look or work like expected. Kattis supports the last two versions of major browsers. Please consider upgrading to a recent version!    </div>
+    <![endif]-->
+
+    
+    
+            <div class="wrap">
+                
+
+
+
+
+
+                </div>
+    
+    
+
+    <div class="container" style="width: 1170px!important">
+        
+    
+    
+
+
+        
+                            <div class="page-content boxed clearfix contest-header">
+                    <section class="box clearfix main-content">
+                            <div id="contest_time" data-props="{&quot;has_start&quot;:true,&quot;elapsed_seconds&quot;:62637557,&quot;total_seconds&quot;:&quot;18000&quot;,&quot;refresh_at_start&quot;:true}">
+    <div class="contest-progress session-finished">
+            <div class="info upper">
+                <div class="col-md-3 text-left no-pad">
+                    <h4>Start</h4>
+                                2018-11-03 17:00 AKDT
+                </div>
+                <div class="col-md-6 text-center">
+                    <h2 class="title">2018 ICPC Vietnam National Programming Contest</h2>
+                </div>
+                <div class="col-md-3 text-right no-pad">
+                    <h4>End</h4>
+                                2018-11-03 22:00 AKDT
+                </div>
+            </div>
+            <div class="progress">
+                                                                    <div class="progress-bar" style="width: 100.00%">
+                <div class="nearend">
+                    The end is near!                </div>
+
+                <div class="finished">
+                    Contest is over.                </div>
+
+                <div class="nostart">
+                    Not yet started.                </div>
+
+                <div class="notstarted">
+                    Contest                    is starting in                    <span class="countdown">-724 days 23:19:17</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="info only_in_contest">
+            <div class="fl">
+                <h4>Time elapsed</h4>
+                <span class="count_elapsed">5:00:00</span>
+            </div>
+
+            <div class="fr">
+                <h4>Time remaining</h4>
+                <span class="count_remaining">0:00:00</span>
+            </div>
+        </div>
+    </div>
+
+    </div>
+                    </section>
+                </div>
+                    
+
+        
+        <div class="col-xs-9" style="padding: 0">
+            <div class="page-content single clearfix">
+                <section class="box clearfix main-content">
+                    
+                    
+
+<div class="problem-wrapper" data-copied-to-clipboard-text="Copied!">
+
+    <div class="problem-headline clearfix">
+        <div class="headline-wrapper"><h1>Problem C<br/>Communicating The Strategy</h1></div>
+    </div>
+
+            
+  <div class="problembody">
+    <p><b class="bfseries">This is an interactive problem.</b></p>
+    <p>During a Pokenom battle, a Pokenom trainer must come up with
+    a strategy and communicate the strategy to his Pokenom in a
+    very efficient way.</p>
+    <p>To become the best Pokenom trainer, Bash is practicing how
+    to communicate the strategy to his Pokenom, Chikapu.</p>
+    <p>More formally, Bash’s strategy is a sequence of integers of
+    length <span class="tex2jax_process">$n$</span> <span class=
+    "tex2jax_process">$(1 \le n \le 100)$</span>. Bash needs to
+    communicate this strategy to Chikapu. Let’s denote this
+    sequence as <span class="tex2jax_process">$A_{1}, A_{2}, \ldots
+    , A_{n}$</span> <span class="tex2jax_process">$(1 \le A_{i} \le
+    10^9)$</span>.</p>
+    <p>First, Bash gives Chikapu the integer <span class=
+    "tex2jax_process">$n$</span>. Then Chikapu can ask Bash
+    multiple questions about the sequence. Bash answers each
+    question immediately, before Chikapu asks another question. For
+    each question Chikapu gives Bash <span class=
+    "tex2jax_process">$2$</span> indices <span class=
+    "tex2jax_process">$l$</span> and <span class=
+    "tex2jax_process">$r$</span> <span class="tex2jax_process">$(1
+    \leq l \leq r \leq n)$</span>. Bash then selects an arbitrary
+    integer <span class="tex2jax_process">$k$</span> <span class=
+    "tex2jax_process">$(1 \leq k \leq r - l + 1)$</span>, and
+    considers all subsets of size <span class=
+    "tex2jax_process">$k$</span> of the sequence <span class=
+    "tex2jax_process">$a_{l}, a_{l+1}, \ldots , a_{r}$</span>
+    (there are <span class="tex2jax_process">${r-l+1}\choose
+    {k}$</span> such subsets). For each subset, Bash calculates the
+    product of all elements. Finally, Bash gives Chikapu the number
+    <span class="tex2jax_process">$S\bmod (10^9 + 7)$</span>, where
+    <span class="tex2jax_process">$S$</span> is the sum of all
+    products; as well as the number <span class=
+    "tex2jax_process">$k$</span> he has chosen.</p>
+    <p>Note that Bash can select any values of <span class=
+    "tex2jax_process">$k$</span> that he wants, Chikapu only knows
+    which numbers he chooses, Chikapu does not know how and why he
+    chooses them.</p>
+    <p>Because the communication has to be as efficient as
+    possible, Bash considers the weight of a <span class=
+    "tex2jax_process">$(l, r)$</span> query to be <span class=
+    "tex2jax_process">$\frac{1}{(r-l+1)^2}$</span>. Chikapu must
+    find the sequence after asking queries with total weight of at
+    most <span class="tex2jax_process">$\frac{5}{3}$</span>.</p>
+    <p>Chikapu can run fast and shoot thunderbolts, but Chikapu is
+    not good with numbers. Please help Chikapu!</p>
+    <h2>Interaction</h2>
+    <p>First, your program reads the integer <span class=
+    "tex2jax_process">$n$</span> <span class="tex2jax_process">$(1
+    \leq n \leq 100)$</span> from the standard input. Then the
+    following process repeats:</p>
+    <ul class="itemize">
+      <li>
+        <p>Your program writes to the standard output in either
+        format:</p>
+        <ul class="itemize">
+          <li>
+            <p><span class="tex2jax_process">$1$</span>
+            <span class="tex2jax_process">$l$</span> <span class=
+            "tex2jax_process">$r$</span>, meaning that you want to
+            ask a query with two indices <span class=
+            "tex2jax_process">$l$</span> and <span class=
+            "tex2jax_process">$r$</span> <span class=
+            "tex2jax_process">$(1 \leq l \leq r \leq
+            n)$</span>.</p>
+          </li>
+          <li>
+            <p><span class="tex2jax_process">$2$</span>
+            <span class="tex2jax_process">$A_{1} A_{2} \ldots
+            A_{n}$</span>, meaning that you want to guess the
+            sequence <span class="tex2jax_process">$(1 \le A_ i \le
+            10^9)$</span>.</p>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <p>If your program asks a query, two integers <span class=
+        "tex2jax_process">$k$</span> <span class=
+        "tex2jax_process">$S$</span> will be available in the
+        standard input. Your program then reads them.</p>
+      </li>
+      <li>
+        <p>If your program guesses the sequence, your answer will
+        be checked. <b class="bfseries">Your program should
+        terminate immediately after this.</b></p>
+      </li>
+    </ul>
+    <p>The input guarantees that <span class=
+    "tex2jax_process">$S$</span> is not a multiple of <span class=
+    "tex2jax_process">$10^9 + 7$</span> for all possible
+    <span class="tex2jax_process">$k, l, r$</span>.</p>
+    <h2>Communication example</h2>
+    <table cellspacing="0" class="tabular">
+      <tr>
+        <td style="text-align:left; border-right:1px solid black">
+          <table cellspacing="0" class="tabular">
+            <tr>
+              <td>
+                <p>Your output</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>(standard output)</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+        <td style="text-align:left; border-right:1px solid black">
+          <table cellspacing="0" class="tabular">
+            <tr>
+              <td>
+                <p>Kattis’ answer</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>(standard input)</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+        <td style="text-align:left">
+          <p>Interpretation</p>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+          <p><span class="tex2jax_process">$3$</span></p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <p>The array has <span class="tex2jax_process">$3$</span>
+          elements</p>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+          <p><span class="tex2jax_process">$1$</span> <span class=
+          "tex2jax_process">$2$</span> <span class=
+          "tex2jax_process">$3$</span></p>
+        </td>
+        <td style=
+        "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table cellspacing="0" class="tabular">
+            <tr>
+              <td>
+                <p>Your program asks for information about
+                sequence</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>[<span class="tex2jax_process">$A_2$</span>,
+                <span class="tex2jax_process">$A_3$</span>].</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+          <p><span class="tex2jax_process">$2$</span> <span class=
+          "tex2jax_process">$10$</span></p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table cellspacing="0" class="tabular">
+            <tr>
+              <td>
+                <p>Kattis gives you information of subsets of size
+                <span class="tex2jax_process">$2$</span>.</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>There is one subset of size <span class=
+                "tex2jax_process">$2$</span>: {<span class=
+                "tex2jax_process">$A_2$</span>, <span class=
+                "tex2jax_process">$A_3$</span>}.</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>The product of its elements and <span class=
+                "tex2jax_process">$10$</span> are congruent</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>modulo <span class=
+                "tex2jax_process">$10^{9}+7$</span>.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+          <p><span class="tex2jax_process">$1$</span> <span class=
+          "tex2jax_process">$1$</span> <span class=
+          "tex2jax_process">$2$</span></p>
+        </td>
+        <td style=
+        "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table cellspacing="0" class="tabular">
+            <tr>
+              <td>
+                <p>Your program asks for information about
+                sequence</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>[<span class="tex2jax_process">$A_1$</span>,
+                <span class="tex2jax_process">$A_2$</span>].</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+          <p><span class="tex2jax_process">$2$</span> <span class=
+          "tex2jax_process">$15$</span></p>
+        </td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table cellspacing="0" class="tabular">
+            <tr>
+              <td>
+                <p>Kattis gives you information of subsets of size
+                <span class="tex2jax_process">$2$</span>.</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>There is one subset of size <span class=
+                "tex2jax_process">$2$</span>: {<span class=
+                "tex2jax_process">$A_1$</span>, <span class=
+                "tex2jax_process">$A_2$</span>}.</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>The product of its elements and <span class=
+                "tex2jax_process">$15$</span> are congruent</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p>modulo <span class=
+                "tex2jax_process">$10^{9}+7$</span>.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style=
+        "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+          <p><span class="tex2jax_process">$2$</span> <span class=
+          "tex2jax_process">$3$</span> <span class=
+          "tex2jax_process">$5$</span> <span class=
+          "tex2jax_process">$2$</span></p>
+        </td>
+        <td style=
+        "border-top-style:solid; text-align:left; border-top-color:black; border-top-width:1px; border-right:1px solid black">
+        &nbsp;</td>
+        <td style=
+        "border-top-style:solid; border-top-color:black; border-top-width:1px; text-align:left">
+          <table cellspacing="0" class="tabular">
+            <tr>
+              <td>
+                <p>You guess the sequence is [<span class=
+                "tex2jax_process">$3$</span>, <span class=
+                "tex2jax_process">$5$</span>, <span class=
+                "tex2jax_process">$2$</span>].</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+    <h2>Note</h2>
+    <p>When you write the solution for the interactive problem it
+    is important to keep in mind that if you output some data it is
+    possible that this data is first placed to some internal buffer
+    and may be not directly transferred to the interactor. In order
+    to avoid such situation <b class="bfseries">you have to use
+    special ‘flush’ operation each time you output some data</b>.
+    There are these ‘flush’ operations in standard libraries of
+    almost all languages. For example, in C++ you may use
+    ‘fflush(stdout)’ or ‘cout &lt;&lt; flush’ (it depends on what
+    do you use for output data — ‘scanf/printf’ or ‘cout’). In Java
+    you can use method ‘flush’ for output stream, for example,
+    ‘System.out.flush()’. In Python you can use
+    ‘stdout.flush()’.</p>
+  </div>
+
+    
+</div>
+
+
+                </section>
+            </div>
+        </div>
+        <div class="col-xs-3" style="padding-right: 0; width: 285px!important">
+            
+<div class="page-content single clearfix">
+    <section class="box clearfix main-content" style="padding: 15px">
+        <div class="problem-sidebar sidebar-info"><div class="alt-buttons"><a style="width: 242px"href="https://web.archive.org/web/20201029001916/https://vietnam-national18.kattis.com/problems/communicatingstrategy/submit"class="kat-button kat-primary small"data-toggle="tooltip"data-placement="top"title="Submit"><i class="fa fa-upload"></i> Submit</a></div><div class="sidebar-info"><div class="problem-button-wrap"><div class="btn-group btn-group-sm btn-group-justified"></div></div></div><div class="sidebar-info"><p><strong>Problem ID: </strong> communicatingstrategy</p><p><strong>CPU Time limit: </strong> 1 second</p><p><strong>Memory limit: </strong> 1024 MB</p></div></div>
+    </section>
+</div>
+
+<div class="page-content single clearfix" style="margin-top: -15px">
+    <section class="box clearfix main-content problem-sidebar" style="padding: 5px 15px">
+        <div class="sidebar-info">
+            
+                            <p>
+                    <strong>Source:</strong>
+                                            The 2018 ICPC Vietnam National Programming Contest
+                                    </p>
+            
+                            <p>
+                    <strong>License:</strong>
+                                            <a rel="license" href="https://web.archive.org/web/20201029001916/https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;">
+                                                                <img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://web.archive.org/web/20201029001916/https://licensebuttons.net/l/by-sa/3.0/80x15.png" />
+                                                                </a>
+                                    </p>
+            
+            
+            
+                    </div>
+    </section>
+</div>
+
+
+        </div>
+    </div>
+
+
+</div>
+
+
+<div id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-info col-md-2 ">
+                
+                            </div>
+            <div class="footer-powered col-md-8">
+                <h4>
+                                    Powered by&nbsp;Kattis                                  </h4>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

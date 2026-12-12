@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://2021.bapc.eu/rules/">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="utf-8">
+    
+    
+    <title>BAPC21 - Benelux Algorithm Programming Contest  | Rules</title>
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+    
+    
+    <link rel="stylesheet" href="https://web.archive.org/web/20211206115941/https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <link rel="stylesheet" crossorigin="anonymous" href="https://web.archive.org/web/20211206115941/https://2021.bapc.eu/rules/css/cutive.css" integrity="sha384-ju5MqV+ZiL8dg/RhHnKLpFZayQjdqLmc1ZD8iXY/PfHfuTazeKld9ydWIB1SFCUd">
+    <style media="screen">
+      * {
+    font-family: sans-serif;
+}
+
+pre {
+    font-family: monospace;
+}
+
+h1, h2, h3, h4, h5, h6, h6 {
+    margin-top: 1em;
+}
+.empty-head {
+    margin-top: 2em;
+    line-height: 1.2;
+    margin-bottom: .5rem;
+}
+.sponsor {
+    text-align: center
+}
+
+.platinum img {
+    height: 300px;
+}
+.gold img {
+    height: 300px;
+}
+.silver img {
+    height: 75px;
+}
+
+img {
+    margin: 5px;
+}
+
+#header {
+    height: 300px;
+    background: rgba(230,230,230,1.0) url("../../_assets/70/7088c399f76fde3a78d3314ea8a8024caa184fd666bf5efe49b4d84db0b541a6.svg") no-repeat center;
+    /*opacity: 0.4;*/
+    background-position: 20px 10px;
+    /* Add outline to text to make it more readable */
+    text-shadow:
+            -1px -1px 0 #000,
+            1px -1px 0 #000,
+            -1px  1px 0 #000,
+            1px  1px 0 #000;
+}
+
+#header .row {
+    height: 100%;
+}
+
+#header .row {
+	background-color: rgba(0,137,207,.7);
+    padding: 10px;
+    outline: 1px solid white;
+}
+
+#header h1, span {
+	font-family: 'Cutive Mono', serif;
+	font-weight: bold;
+    text-align: center;
+    display: block;
+}
+
+#header img {
+    display: block;
+    height: 192px;
+    margin: auto;
+}
+
+@media(max-width: 992px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.5rem;
+    }
+
+    #sponsors .spacing-lg {
+        width: 100%;
+        height: 20px;
+    }
+}
+
+@media(min-width: 992px) {
+
+    #header img {
+        height: 100%;
+    }
+
+    #menu .nav-link {
+        min-width: 100px;
+        text-align: center;
+    }
+}
+
+#header > div {
+    padding: 30px;
+    color: white;
+}
+
+#header h1, #header h3 {
+    margin: 0;
+}
+
+#menu {
+    background: #000000;
+}
+
+#menu .nav-link {
+    color: #ffffff;
+}
+
+#menu .nav-link:hover {
+    color: #cccccc;
+}
+
+.no-top {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+th {
+    margin-top: 3em;
+    text-align: left;
+}
+
+.no-bottom {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+#content {
+    padding: 15px;
+}
+
+#content a {
+    color: #0056b3;
+}
+
+#sponsors .spacing {
+        margin-top: 20px;
+}
+
+#sponsors .empty-head {
+    width: 100%;
+    height: 2rem;
+}
+
+#footer {
+    margin-top: 70px;
+}
+
+img {
+    max-width: 100%;
+}
+
+#footer img {
+    display: block;
+    margin-top: -0px;
+    margin-bottom: 30px;
+}
+
+    </style>
+
+    <meta name="viewport" content="width=device-width">
+      
+      
+      
+      <meta name="generator" content="Hugo 0.68.3" />
+  </head>
+
+  <body>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://2021.bapc.eu/rules/">https://2021.bapc.eu/rules/ (2021-12-06 11:59)</a> (Wayback snapshot 2021-12-06 11:59; website copy, 22 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/bapc-prelims-2021.html">bapc-prelims-2021</a> &middot; <a href="https://web.archive.org/web/20211206115941/https://2021.bapc.eu/rules/">wayback</a> &middot; <a href="https://2021.bapc.eu/rules/">live</a></div>
+
+    <div id="header">
+        <div class="container">
+    <div class="row align-items-end">
+        <div class="col-12">
+	    <h1>Benelux Algorithm Programming Contest</h1>
+        <span>30 October 2021 - Onsite</span>
+        </div>
+    </div>
+</div>
+
+    </div>
+    <div id="menu" class='sticky-top'>
+        <div class="container">
+    <div class="row justify-content-md-center">
+        <nav class="navbar navbar-dark navbar-expand-md">
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    
+
+                    <li class="nav-item"><a class="nav-link" href="ccedd9561debf042.html">Home</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="27dfd424b13fc804.html">Jury&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="227c4727d8f854ca.html">Schedule&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="48acb931ca295b25.html">Photos&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="15d9604ec29bd7af.html">Registration&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="447da60556e2562b.html">Location&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="ba487f0be702140b.html">Rules&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="c20d72c6b6246bde.html">Help us&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="7297a98e3e6b75ac.html">Company teams&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="b020385d6bc3ca16.html">Special thanks&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="24b88d22f048ae59.html">Contact&nbsp;</a></li>
+                    
+                </ul>
+            </div>
+        </nav>
+    </div>
+</div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-12" id="content">
+                <h1 id="rules">Rules</h1>
+<p>These rules and the chosen format may change depending on the measures for the COVID-19 pandemic.</p>
+<h1 id="general-rules">General Rules</h1>
+<h2 id="definitions">Definitions</h2>
+<ul>
+<li>BAPC: The Benelux Algorithm Programming Contest 2021. Hosted by the Vrije Universiteit Amsterdam.</li>
+<li>Organization: The members of the organizing committee.</li>
+<li>Website: The website, maintained by the organization and available at 2021.bapc.eu.</li>
+<li>Slack: The BAPC Slack workspace mentioned in <a href="24b88d22f048ae59.html" target="_blank">Contact</a>.</li>
+<li>Jury: The group responsible for creating the problem set and checking the solutions submitted by the participants.</li>
+<li>Technical staff: The group of people responsible for the system (the digital environment, jury system, printing, etc.).</li>
+<li>Runners: Volunteers responsible for delivering print-outs, answering questions and other tasks supervised by the organization.</li>
+<li>Crew: Organization, Jury, Technical staff and Runners.</li>
+<li>Participant: Member of a participating team that competes in the BAPC.</li>
+<li>Institution: A university or university of applied sciences in Belgium, Luxembourg, or The Netherlands.</li>
+</ul>
+<h1 id="diversity-rules">Diversity Rules</h1>
+<p>Each institution is permitted to send two teams by default. An institution can earn additional team slots under the following conditions:</p>
+<ul>
+<li>The institution’s preliminaries consist of at least 30% female participants. In the case where a genuine attempt is made, but the ratio is not achieved, the institution may provide details of their attempt for the BAPC committee to review.
+<ul>
+<li>One slot awarded</li>
+</ul>
+</li>
+<li>The institution proposes compelling ideas for promoting diversity at the BAPC.
+<ul>
+<li>The BAPC organizing committee determines the number of slots on a per-institution basis</li>
+<li>The deadline for proposing ideas is one week before the BAPC coach meeting</li>
+<li>One slot awarded</li>
+</ul>
+</li>
+<li>Further slot allocation is discussed in section <em>general slot</em> allocation</li>
+</ul>
+<p>Discrimination of any kind will not be tolerated during the contest, and may be grounds for disqualification at the discretion of the Contest Director.</p>
+<h1 id="participation">Participation</h1>
+<h2 id="introduction">Introduction</h2>
+<ul>
+<li>Participation should be done in teams of 3 persons.</li>
+<li>Teams are classified as either a student team or a company team.</li>
+<li>The organization can decide to change classifications before the start of the contest.</li>
+<li>Changing the composition of a team is possible after approval by the organization.</li>
+<li>Changing the composition should be done before the start of the contest.</li>
+<li>The substitutions should be registered as a reserve. Substitutions can be a reserve for all teams.</li>
+<li>The organization decides the number of teams allowed for each competing institution.</li>
+<li>The responsibility for listing which of its teams (and reserves) should be considered for participation at the BAPC lies within their respective institution.</li>
+<li>The organization has the right to deny the participation of teams before the start of the contest.</li>
+</ul>
+<h2 id="student-teams">Student teams</h2>
+<p>A student team:</p>
+<ul>
+<li>Participates for free.</li>
+<li>Consists of students from the same institution that are not members of another team. The institution must be located in either Belgium, Luxembourg or The Netherlands.</li>
+<li>Has a coach, which is the contact person of a team. This should be a student or faculty member of the institution.</li>
+<li>Participates in the student teams pool for the title &ldquo;Winner of the Benelux Algorithm Programming Contest 2021&rdquo;.</li>
+<li>Consists of students who are eligible for the North Western European Programming Contest 2021.</li>
+</ul>
+<h2 id="business-teams">Business teams</h2>
+<p>A business team:</p>
+<ul>
+<li>Consists up to 3 persons who are employed by the same company or institution.</li>
+<li>Participates in the business teams pool for the title &ldquo;Winner of the Benelux Algorithm Programming Contest 2021&rdquo;.</li>
+<li>Diversity rules do not apply.</li>
+</ul>
+<h2 id="general-slot-allocation">General slot allocation</h2>
+<p>The organization has space for a certain number of teams. Allocation of slots is done following these rules:</p>
+<ul>
+<li>Slots which were not allocated via section <em>Diversity rules</em> will be allocated over the institutions based on the following criteria:
+<ul>
+<li>Two slots per university (always)</li>
+<li>Up to two slots via diversity rules</li>
+<li>For each university sorted by diversity ratio:
+<ul>
+<li>invite up to four teams that solved the same number of problems as the universities worst invited team via earlier rules. <em>This is to keep competition available inside the university.</em></li>
+</ul>
+</li>
+<li>Invite teams sorted by performance on the preliminaries compared to all Benelux teams.</li>
+<li>Willingness/Availability</li>
+</ul>
+</li>
+</ul>
+<h3 id="photos-and-videos">Photos and videos</h3>
+<p>There may be a public livestream of the award ceremony available on the website. The recording will be made publicly available afterwards. If you do not want to appear on this livestream, or want to be removed from the footage afterwards, please contact the organization. The organization can decide to deny this request.</p>
+<h2 id="the-contest">The Contest</h2>
+<h3 id="introduction-1">Introduction</h3>
+<ul>
+<li>The language of the contest is English. All written contest materials will be in English.</li>
+<li>The contest lasts for 5 hours.</li>
+<li>From the beginning until one hour before the end of the BAPC, the scores are displayed.</li>
+<li>A team is allowed to bring 3 identical copies of a TCR according to the ICPC rules:
+<ul>
+<li>25 pages, single sided or</li>
+<li>13 pages, double-sided, with the last page only printed on one side</li>
+<li>The pages should be able to be read from a normal reading distance.</li>
+</ul>
+</li>
+<li>A team is allowed a dictionary from English to their native language. The dictionary should have no notes written in them or in any way can be considered an extension to the TCR.</li>
+</ul>
+<h3 id="problems">Problems</h3>
+<ul>
+<li>At least six problems will be posed. The jury intends to develop problems with minimal dependence on detailed knowledge of a particular application area or a particular contest language.</li>
+<li>A contestant may submit a claim of ambiguity or error for a problem statement by submitting a clarification request to a judge. If the judges agree that an ambiguity or error exists, a clarification will be issued to all contestants.</li>
+<li>The jury has the right to change or withdraw problems during the contest before informing all teams.</li>
+</ul>
+<h3 id="system">System</h3>
+<ul>
+<li>A solution for a problem has to be written in C99, C++ (version 14 or later will be available), Python (versions 3 will be available), Java (version 11 or later) or Kotlin (version 1.3), unless the problem statement explicitly states otherwise. Business teams can request other submission languages, on which the organization will decide whether it will be made available for submission. <em>This is subject to change</em></li>
+<li>A team is disqualified if they submit harmful code that disrupts the contest.</li>
+<li>A submission can use the standard library of the language.</li>
+<li>A list of usable libraries are provided by the organization before the contest.</li>
+<li>Each team will use at most one workstation.</li>
+<li>There is an explicit restriction on internet access during the contest. Interaction about problems is allowed via clarification requests with the jury and internal discussion within the team. Asking questions about the contest to crew or coaches is subject to disqualification.</li>
+<li>Teams are allowed to bring a non-programmable keyboard to be swapped out with the keyboard provided by the organization.</li>
+<li>Teams are not allowed to provide other HCI devices to be swapped out.</li>
+<li>Teams are not allowed to make any changes to the workstation.</li>
+<li>Teams will use a desktop computer provided by the organization.</li>
+</ul>
+<h3 id="judgment">Judgment</h3>
+<ul>
+<li>Each run is judged as accepted or rejected by a judge, and the team is notified of the results.</li>
+<li>For each problem, the jury has a correct solution and test data.</li>
+<li>A problem is solved after acceptance by the judges. The judges are solely responsible for accepting or rejecting runs.</li>
+<li>The winner of the pool is decided by (in order):
+<ul>
+<li>The team with the most solved problems.</li>
+<li>The team with the least total time. The total time is the sum of the time elapsed from the beginning of the contest to the submission of the accepted run, plus 20 penalty minutes for every rejected run for that problem regardless of the submission time. Time is not consumed when the problem is not solved.</li>
+<li>The team that first submitted its last accepted problem is ranked higher. When a tie still remains, the team that first submitted its second-last accepted problem is ranked higher, and so on. When this does not resolve the tie, the ranks will be determined by chance.</li>
+</ul>
+</li>
+<li>The problem set is the responsibility of the jury.</li>
+<li>The jury must be contacted through a &ldquo;Clarification Request&rdquo;.</li>
+</ul>
+<h2 id="special-rules">Special Rules</h2>
+<ul>
+<li>A team may be disqualified by the organization or jury for any activity that jeopardizes the contest, such as dislodging extension cords, unauthorized modification, unintended use of contest materials, using forbidden function or library calls, or distracting behavior.</li>
+<li>When a team is disqualified the coach should be notified directly. The team will be notified by the organization after the contest has ended. Exceptions to this rule are when the team obstructs other teams in participating.</li>
+<li>The organization has the right to stop the contest, extend the contest time, temporarily block submissions for all teams, or change the scores in exceptional conditions.</li>
+<li>In situations to which no rule applies, or there is ambiguity about the rules, the organization decides the outcome.</li>
+<li>If necessary, the organization can make changes and exceptions to these rules.</li>
+</ul>
+<h2 id="contest-machine">Contest machine</h2>
+<p>Your contest machines are based on Ubuntu 20.04.3 (LTS) and contain the following compilers, editors, tooling and aliases. A virtual machine of the contest image can be found <a href="https://web.archive.org/web/20211206115941/https://github.com/StudieverenigingSTORM/BAPC21-client-issues" target="_blank">here</a>.</p>
+<p>All contest machines are equal, have a single monitor, and are equipped with a (non-ergonomic) 104-key qwerty keyboard and mouse.</p>
+<h4 id="languages-and-compilers">Languages and compilers</h4>
+<p>The following languages and compilers are available, note not all languages are accepted as submit languages.</p>
+<ul>
+<li>C: gcc 9.3.0</li>
+<li>C++: g++ 9.3.0</li>
+<li>Java: javac 11.0.11 (openjdk)</li>
+<li>Python: Python 3.7.12 (pypy3 7.3.9, gcc 9.3.0)</li>
+<li>C#: Mono 6.8.0.105</li>
+<li>Kotlin: Kotlinc 1.4.21</li>
+</ul>
+<h4 id="editors-and-ides">Editors and IDEs</h4>
+<p>The following list of editors/IDEs are available for you to use</p>
+<ul>
+<li>Sublime text Build 4113</li>
+<li>Geany v3.23.20</li>
+<li>Kate 19.12.3</li>
+<li>vim 8.1 with patches 1-2269</li>
+<li>emacs 26.3</li>
+<li>kwrite 19.12.23</li>
+<li>vsCode 1.61.2, with the following plugins:
+<ul>
+<li>ms-python.vscode-pylance v2021.10.1</li>
+<li>ms-python.python v2021.10.1336267007</li>
+<li>ms-vscode.cpptools v1.7.1</li>
+<li>ms-toolsai.jupyter v2021.9.1101343141</li>
+<li>ms-toolsai.jupyter-keymap v1.0.0</li>
+<li>ms-toolsai.jupyter-renderers v1.0.3</li>
+<li>redhat.java v1.0.0</li>
+<li>coenraads.bracket-pair-colorizer v1.0.61</li>
+</ul>
+</li>
+<li>codeblocks 20.03</li>
+<li>kdevelop 5.5.0</li>
+<li>CLion 2020.3</li>
+<li>Intellij Community Edition 2021.2.3</li>
+<li>PyCharm Community Edition 2021.2.3</li>
+</ul>
+<h4 id="tools">Tools</h4>
+<p>The following tools are available:</p>
+<ul>
+<li>git 2.25.1</li>
+<li>valgrind 3.15.0</li>
+<li>gdb 10.2</li>
+</ul>
+<h4 id="aliases">Aliases</h4>
+<p>The following aliases are available for your convenience. The following list of aliases help to compile your programs.
+Since similar compiler flags are used by DOMjudge using these aliases ensures compiling is done the same locally as on DOMjudge.</p>
+<ul>
+<li><code>my_gcc='gcc -g -O2 -std=gnu11 -static ${files} -lm'</code></li>
+<li><code>my_g++='g++ -g -O2 -std=gnu++2a -static ${files}'</code></li>
+<li><code>my_javac='javac -encoding UTF-8 -sourcepath . -d . ${files}'</code></li>
+<li><code>my_kotlinc='kotlinc -d . ${files}'</code></li>
+</ul>
+<p>The following aliases help to run your compiled programs. The <code>run_java</code> and <code>run_kotlin</code> aliases on your machines actually refer to shell scripts. The difference between the shell scripts and the listed aliases is that the commands are actually run by <code>taskset -c 0 &lt;COMMAND&gt;</code>. This ensures your program is pinned to single processor core (core #0). As is the case when your programs are run on DOMjudge.</p>
+<ul>
+<li><code>run_java='java -Dfile.encoding=UTF-8 -XX:+UseSerialGC -Xss64m -Xms1920m -Xmx1920m $1</code></li>
+<li><code>run_kotlin='kotlin -Dfile.encoding=UTF-8 -J-XX:+UseSerialGC -J-Xss64m -J-Xms1920m -J-Xmx1920m $1'</code></li>
+<li><code>run_python='pypy3 ${files}'</code></li>
+</ul>
+
+            </div>
+        </div>
+        <div id="sponsors">
+            <div class="container">
+    <hr/>
+    
+    <div class="row gold sponsor">
+        <div class="col-3 col-lg-3">
+            <h2>Gold sponsors:</h2>
+	        <a target="_blank" rel="noopener disown-opener noreferrer" href="https://web.archive.org/web/20211206115941/https://picnic.app/careers/">
+                <img src="https://web.archive.org/web/20211206115941/https://2021.bapc.eu/img/sponsors/gold_picnic.png" alt="Picnic"/>
+            </a>
+        </div>
+        
+    </div>
+    <div class="spacing"></div>
+    <div class="row sponsor silver">
+        <div class="col-4 col-lg-4">
+            <h3>Silver sponsors:</h3>
+	        <a target="_blank" rel="noopener disown-opener noreferrer" href="https://web.archive.org/web/20211206115941/https://www.imc.com">
+                <img src="https://web.archive.org/web/20211206115941/https://2021.bapc.eu/img/sponsors/silver_IMC.png" alt="IMC"/>
+            </a>
+        </div>
+        <div class="col-3 col-lg-3">
+            <div class="empty-head"></div>
+	        <a target="_blank" rel="noopener disown-opener noreferrer" href="https://web.archive.org/web/20211206115941/https://www.asml.com/en/careers">
+                <img src="https://web.archive.org/web/20211206115941/https://2021.bapc.eu/img/sponsors/silver_asml.png" alt="ASML"/>
+            </a>
+        </div>
+    </div>
+    <div class="spacing"></div>
+    <div class="row sponsor main">
+        <div class="col-4 col-lg-4">
+            <h3>Other sponsors:</h3>
+	    <a target="_blank" rel="noopener disown-opener noreferrer" href="https://web.archive.org/web/20211206115941/https://careers.ortec.com/">
+               	<img src="https://web.archive.org/web/20211206115941/https://2021.bapc.eu/img/sponsors/main_ortec.png" alt="Ortec"/>
+            </a>
+        </div>
+        <div class="col-3 col-lg-3">
+            <div class="empty-head"></div>
+	    <a target="_blank" rel="noopener disown-opener noreferrer" href="https://web.archive.org/web/20211206115941/https://www.betterbe.com/jobs/">
+                <img src="https://web.archive.org/web/20211206115941/https://2021.bapc.eu/img/sponsors/main_betterbe.svg" alt="BetterBe"/>
+            </a>
+        </div>
+        <div class="col-3 col-lg-3">
+            <div class="empty-head"></div>
+	    <a target="_blank" rel="noopener disown-opener noreferrer" href="https://web.archive.org/web/20211206115941/https://werkenbijricoh.nl/">
+              	<img src="https://web.archive.org/web/20211206115941/https://2021.bapc.eu/img/sponsors/main_ricoh.jpg" alt="Ricoh"/>
+            </a>
+        </div>
+    </div>
+    <hr/>
+</div>
+
+
+        </div>
+    </div>
+  </body>
+</html>

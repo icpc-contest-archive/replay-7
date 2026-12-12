@@ -1,0 +1,3641 @@
+<!doctype html>
+<html xmlns:og="http://opengraphprotocol.org/schema/" xmlns:fb="http://www.facebook.com/2008/fbml" lang="en-US"  class="touch-styles">
+  <head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://inzva.com/algorithm/contest/2019/turkish-programming-contest-2019">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <!-- This is Squarespace. --><!-- tarik-yildirim-gj7h -->
+
+<meta charset="utf-8" />
+<title>Turkish Programming Contest 2019 &mdash; inzva</title>
+<meta http-equiv="Accept-CH" content="Sec-CH-UA-Platform-Version, Sec-CH-UA-Model" /><link rel="icon" type="image/x-icon" href="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1497266582811-K469BLI230WHP0W2UYL4/favicon.ico?format=100w"/>
+<link rel="canonical" href="a2f966932daad144.html"/>
+<meta property="og:site_name" content="inzva"/>
+<meta property="og:title" content="Turkish Programming Contest 2019 &mdash; inzva"/>
+<meta property="og:url" content="https://inzva.com/algorithm/contest/2019/turkish-programming-contest-2019"/>
+<meta property="og:type" content="website"/>
+<meta property="og:description" content="inzva is organizing the first official ‘Turkish Programming Contest’ ever; which will be held on September 13-15, 2019 at Beykoz Kundura in Istanbul. This first-of-its-kind event is a multi-tier, team-based programming competition that will be operated under the auspices of the International Collegi"/>
+<meta itemprop="name" content="Turkish Programming Contest 2019 — inzva"/>
+<meta itemprop="url" content="https://inzva.com/algorithm/contest/2019/turkish-programming-contest-2019"/>
+<meta itemprop="description" content="inzva is organizing the first official ‘Turkish Programming Contest’ ever; which will be held on September 13-15, 2019 at Beykoz Kundura in Istanbul. This first-of-its-kind event is a multi-tier, team-based programming competition that will be operated under the auspices of the International Collegi"/>
+<meta name="twitter:title" content="Turkish Programming Contest 2019 — inzva"/>
+<meta name="twitter:url" content="https://inzva.com/algorithm/contest/2019/turkish-programming-contest-2019"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:description" content="inzva is organizing the first official ‘Turkish Programming Contest’ ever; which will be held on September 13-15, 2019 at Beykoz Kundura in Istanbul. This first-of-its-kind event is a multi-tier, team-based programming competition that will be operated under the auspices of the International Collegi"/>
+<meta name="description" content="inzva is organizing the first official ‘Turkish Programming Contest’ ever; which will be held on September 13-15, 2019 at Beykoz Kundura in Istanbul. This first-of-its-kind event is a multi-tier, team-based programming competition that will be operated under the auspices of the International Collegiate Programming Contest (“ICPC”), and partnered with Middle East Technical University." />
+<link rel="preconnect" href="https://images.squarespace-cdn.com">
+<link rel="preconnect" href="https://use.typekit.net" crossorigin>
+<link rel="preconnect" href="https://p.typekit.net" crossorigin>
+
+
+<style>@keyframes fonts-loading { 0%, 99% { color: transparent; } } html.wf-loading * { animation: fonts-loading 3s; }</style>
+<link rel="preconnect" href="https://file.squarespace-cdn.com" crossorigin>
+<style data-sqsp-font-ids="6a313ac5db03507f54d79190,6a313aef7d426c0f400804d1">
+/* greek */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/f8b7413f-fbb4-47ce-9d6c-e899562c4e8a/greek.woff2') format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/68529d16-3683-4def-8989-9909f8d31c8a/cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/8f00c439-eb42-4177-9e61-3287761a1e53/cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/d876b0ea-b3c3-4585-9aa2-4a8503c5f895/latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/66958257-96c1-4201-bc50-4677da0a024b/greek-ext.woff2') format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/092ee985-fdee-4608-b27a-d49f3097842c/latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/133a9c5c-653c-41fd-84f1-b84a0a789e20/vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/c71fefdd-5d7a-453a-86e1-d27f1d761b4c/cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/a42d2b89-9d6b-47ae-8293-0f4c8dbacb17/latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/fb621d70-79ba-428a-b02e-0946f8f3e253/vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* greek */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/d3f25105-d23c-45b4-9d03-a5cd3fe46cd6/greek.woff2') format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/c85f32dd-6fdd-42cf-8117-9e85181dc895/greek-ext.woff2') format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/ccc10440-5504-4e42-a83d-94502d171a84/latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/120e39b5-afad-43a7-8884-b784d3c1d97b/cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* symbols */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/9923be8d-a99f-49a2-b2fd-bae522842ba5/symbols.woff2') format('woff2');
+  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AD, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F7FF, U+1F800-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FA89, U+1FA8F-1FAC6, U+1FACE-1FADC, U+1FADF-1FAE9, U+1FAF0-1FAF8, U+1FB00-1FBFF;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/6a29584f-d3e3-4df6-aa10-438bbe84154c/cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/6d95ad77-e6be-4fca-a1d0-be405a16636e/vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/c5eb5305-ba43-45a4-97e1-2fcb7b175375/latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/dc9f925f-96f9-45dd-8ee0-5d18b8bff025/cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/0bf6b02d-72f7-4a4a-b433-cd007998fec7/latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* math */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/a3bf04da-357d-4409-b9fd-f0ea12312937/math.woff2') format('woff2');
+  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/173c33cf-d1cb-443b-895a-813cec1f5ecd/greek.woff2') format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/598477ce-56af-4bab-bb7e-d9907ec93691/greek-ext.woff2') format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/32124223-3d78-430f-818e-06aa11c55489/vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* math */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/8f957e17-9000-4298-8062-b8dabbbc923e/math.woff2') format('woff2');
+  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/720d34a4-67e3-4587-9908-bd17ceb60725/greek-ext.woff2') format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* symbols */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/19fac8d0-dc79-4015-8656-768da50a2a13/symbols.woff2') format('woff2');
+  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AD, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F7FF, U+1F800-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FA89, U+1FA8F-1FAC6, U+1FACE-1FADC, U+1FADF-1FAE9, U+1FAF0-1FAF8, U+1FB00-1FBFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/3a02bd10-119c-4f30-873d-73eab06f8462/greek.woff2') format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/be933463-a4a6-4509-b5fb-f31eda8fbdef/cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/7eb1420a-ddb6-4804-ae07-1af5dfc2a7f5/latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/a1817c48-4c90-4bc9-9077-0161466f6da9/latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/b293b402-20dd-4f3e-85ca-99c8ea17fff2/cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/44c1e605-dfa4-4636-9a13-0d9547a64995/greek.woff2') format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/a9c1cad6-08f0-40de-8505-9c00385bbd69/latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/1b19ecab-0288-4bf2-9a5d-743cf4a46e47/vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/81d99320-084b-4e92-99ee-eb69d5de214e/greek-ext.woff2') format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/37126332-b4be-4286-ae72-92dbbd3b3f7c/latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/bc3dcdd3-1d45-4d38-8be5-f150b1658f67/cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/c310a5e9-30e2-4d72-bc15-e895af992baa/cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/b6dccaf0-c9e1-4abb-992a-02dd511c32ac/greek-ext.woff2') format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/503f420d-9975-46e9-9ea3-5516f67a6ffb/cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/d5869b74-2111-442e-8cc7-eb3b1f8815fe/latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* symbols */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/909c45da-dd39-41ee-9a3b-9b3b39633a22/symbols.woff2') format('woff2');
+  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AD, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F7FF, U+1F800-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FA89, U+1FA8F-1FAC6, U+1FACE-1FADC, U+1FADF-1FAE9, U+1FAF0-1FAF8, U+1FB00-1FBFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/614a0643-aaa6-4b63-b944-155ebc76479d/greek.woff2') format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/327c6d7e-6676-43d3-a7b3-ac8dd0cd0c33/latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/71b65d23-c00c-4417-b2af-b377c4542d8d/vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* math */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/8073b8f3-6bb7-4516-b08b-0912ee4292eb/math.woff2') format('woff2');
+  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/105045e3-6650-4ade-8d2f-ae6e78979605/cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/da118eb4-39af-4cfc-929a-35f2794f74f6/latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/fa2aa52d-6644-4342-958a-bf58e44ead6d/cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/6cdbcafa-d3bd-441f-83d7-724e542226bf/latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/a89a7120-406c-42f2-b462-daf615338306/greek-ext.woff2') format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/1f230ca2-45ae-40f8-ac01-6a11abcc599f/vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/762d1b1a-fffa-4194-a5ab-a1300d40dab5/cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* greek */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/f2c168ae-fc2e-4771-b764-492fe782f96f/greek.woff2') format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/a4d3e228-b38f-4e34-b996-cba9c4ef3c9f/vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* greek */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/9b9226ea-04cc-4d73-b788-7f0d481df9d3/greek.woff2') format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/88a17f24-70de-4606-9a86-4b872c3b7738/latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/fed2467a-95a4-413a-877e-f41c311bf954/greek-ext.woff2') format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/dfb0a66d-0941-4533-a489-72db2eda372c/cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/2354c492-ad07-41cd-8960-4174dcec68bc/latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto Condensed';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/7a2b4e16-4270-4e91-b657-e4da23574fd9/cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/03a8a4cf-1495-4de0-bce2-130538a23ca2/greek-ext.woff2') format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* symbols */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/60a67f63-c593-43b9-ab49-01e1410bedef/symbols.woff2') format('woff2');
+  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AD, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F7FF, U+1F800-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FA89, U+1FA8F-1FAC6, U+1FACE-1FADC, U+1FADF-1FAE9, U+1FAF0-1FAF8, U+1FB00-1FBFF;
+}
+/* math */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/89c24992-139a-4783-bede-ca7c447226ab/math.woff2') format('woff2');
+  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/309282fa-f9d3-48e8-ab4b-9dde465c657b/latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/312efcc4-3256-4fde-843c-1c99e491664b/greek.woff2') format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/50d86a51-8568-4197-b1cd-63eb3447eeea/latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/24b5aa2d-2b2c-4ea0-b6f9-32fa4f0dabe1/vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/fda0d873-527d-4191-a269-99d5f72eb497/cyrillic-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/sqsp/assets/c016cc34-b366-40b7-9e02-32786c5f25b4/cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" type="text/css" href="https://assets.squarespace.com/universal/styles-compressed/user-account-core-28c1a7b2b603f534-min.en-US.css">
+<link rel="stylesheet" type="text/css" href="https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css"/><link rel="stylesheet" type="text/css" href="https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/15513fd9-cf46-4c19-8e88-ade3dbbf4aad_1052/website.components.button.styles.css"/><link rel="stylesheet" type="text/css" href="https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.socialLinks/7e8a8aa8-b578-4fac-a342-60ec87f8a280_660/website.components.socialLinks.styles.css"/>
+<link rel="stylesheet" type="text/css" href="https://static1.squarespace.com/static/sitecss/58a59506414fb5112de476f0/150/5a916f2e085229b2648c9852/5a916f2e085229b2648c9854/0/site.css?nocustom=true"/><link rel="stylesheet" type="text/css" href="https://static1.squarespace.com/static/custom-css/58a59506414fb5112de476f0/5a916f2e085229b2648c9854/4/custom.css"/>
+<!-- End of Squarespace Headers -->
+    
+  </head>
+
+  <body id="collection-5d2ef19ac840d800019333ae" class="transparent-header enable-nav-button nav-button-style-outline nav-button-corner-style-rounded banner-button-style-outline banner-button-corner-style-rounded banner-slideshow-controls-arrows meta-priority-category center-entry-title--meta  hide-list-entry-footer hide-page-sidebar hide-blog-sidebar center-navigation--info hide-site-info event-show-past-events event-thumbnails event-thumbnail-size-32-standard event-date-label event-date-label-time event-list-date event-list-time event-list-address event-excerpts event-item-back-link gallery-design-grid aspect-ratio-auto lightbox-style-light gallery-navigation-bullets gallery-info-overlay-show-on-hover gallery-aspect-ratio-32-standard gallery-arrow-style-no-background gallery-transitions-fade gallery-show-arrows gallery-auto-crop product-list-titles-under product-list-alignment-center product-item-size-11-square product-image-auto-crop product-gallery-size-11-square show-product-price show-product-item-nav product-social-sharing tweak-v1-related-products-image-aspect-ratio-11-square tweak-v1-related-products-details-alignment-center newsletter-style-custom opentable-style-light small-button-style-solid small-button-shape-square medium-button-style-outline medium-button-shape-square large-button-style-outline large-button-shape-square image-block-poster-text-alignment-center image-block-card-dynamic-font-sizing image-block-card-content-position-center image-block-card-text-alignment-center image-block-overlap-dynamic-font-sizing image-block-overlap-content-position-center image-block-overlap-text-alignment-center image-block-collage-dynamic-font-sizing image-block-collage-content-position-top image-block-collage-text-alignment-left image-block-stack-text-alignment-center button-style-solid button-corner-style-square tweak-product-quick-view-button-style-floating tweak-product-quick-view-button-position-bottom tweak-product-quick-view-lightbox-excerpt-display-truncate tweak-product-quick-view-lightbox-show-arrows tweak-product-quick-view-lightbox-show-close-button tweak-product-quick-view-lightbox-controls-weight-light native-currency-code-usd collection-type-page collection-layout-default collection-5d2ef19ac840d800019333ae mobile-style-available">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://inzva.com/algorithm/contest/2019/turkish-programming-contest-2019">https://inzva.com/algorithm/contest/2019/turkish-programming-contest-2019</a> (live crawl 2026-09-05; website copy, 1 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/turkey-2019.html">turkey-2019</a> &middot; <a href="https://web.archive.org/web/*/https://inzva.com/algorithm/contest/2019/turkish-programming-contest-2019">wayback</a> &middot; <a href="https://inzva.com/algorithm/contest/2019/turkish-programming-contest-2019">live</a></div>
+
+    <a href="#" class="body-overlay"></a>
+    <div class="sqs-announcement-bar-dropzone"></div>
+    <div id="sidecarNav">
+      
+
+  <div id="mobileNavWrapper" class="nav-wrapper" data-content-field="navigation-mobileNav">
+    <nav id="mobileNavigation">
+      
+
+      
+        
+          
+
+          
+
+            
+            <div class="collection">
+              <a href="https://inzva.com/team">
+                Team
+              </a>
+            </div>
+            
+
+          
+        
+        
+
+      
+        
+          
+
+          
+
+            
+            <div class="collection">
+              <a href="https://inzva.com/events">
+                Events
+              </a>
+            </div>
+            
+
+          
+        
+        
+
+      
+        
+          
+
+          
+
+            
+            <div class="collection">
+              <a href="https://inzva.com/reports">
+                Reports
+              </a>
+            </div>
+            
+
+          
+        
+        
+
+      
+        
+          
+
+          
+
+            
+            <div class="collection">
+              <a href="https://inzva.com/career">
+                Career
+              </a>
+            </div>
+            
+
+          
+        
+        
+
+      
+        
+          
+
+          
+
+            
+            <div class="collection">
+              <a href="https://inzva.com/contact">
+                Contact
+              </a>
+            </div>
+            
+
+          
+        
+        
+
+      
+    </nav>
+  </div>
+
+
+
+    </div>
+    <div id="siteWrapper" class="clearfix">
+
+      <div class="sqs-cart-dropzone"></div>
+
+      <header id="header" class="show-on-scroll" data-offset-el=".index-section" data-offset-behavior="bottom" role="banner">
+        <div class="header-inner">
+          <div id="logoWrapper" class="wrapper" data-content-field="site-title">
+            
+              <h1 id="logoImage"><a href="https://inzva.com/"><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1497266381919-TC1FUFMZRD558R9XUYPD/inzva.png?format=1500w" alt="inzva" /></a></h1>
+            
+          </div><!--
+          --><div class="mobile-nav-toggle"><div class="top-bar"></div><div class="middle-bar"></div><div class="bottom-bar"></div></div><div class="mobile-nav-toggle fixed-nav-toggle"><div class="top-bar"></div><div class="middle-bar"></div><div class="bottom-bar"></div></div><!--
+          --><div id="headerNav">
+
+  <div id="mainNavWrapper" class="nav-wrapper" data-content-field="navigation-mainNav">
+    <nav id="mainNavigation" data-content-field="navigation-mainNav">
+      
+
+      
+        
+          
+
+          
+
+            
+            <div class="collection">
+              <a href="https://inzva.com/team">
+                Team
+              </a>
+            </div>
+            
+
+          
+        
+        
+
+      
+        
+          
+
+          
+
+            
+            <div class="collection">
+              <a href="https://inzva.com/events">
+                Events
+              </a>
+            </div>
+            
+
+          
+        
+        
+
+      
+        
+          
+
+          
+
+            
+            <div class="collection">
+              <a href="https://inzva.com/reports">
+                Reports
+              </a>
+            </div>
+            
+
+          
+        
+        
+
+      
+        
+          
+
+          
+
+            
+            <div class="collection">
+              <a href="https://inzva.com/career">
+                Career
+              </a>
+            </div>
+            
+
+          
+        
+        
+
+      
+        
+          
+
+          
+
+            
+            <div class="collection">
+              <a href="https://inzva.com/contact">
+                Contact
+              </a>
+            </div>
+            
+
+          
+        
+        
+
+      
+    </nav>
+  </div>
+  <!-- style below blocks out the mobile nav toggle only when nav is loaded -->
+  <style>.mobile-nav-toggle-label { display: inline-block !important; }</style>
+
+
+</div>
+        </div>
+      </header>
+
+      
+        
+          
+            
+              
+                <div id="promotedGalleryWrapper" class="sqs-layout promoted-gallery-wrapper"><div class="row"><div class="col"></div></div></div>
+                
+                  
+                
+              
+            
+          
+        
+      
+
+
+      
+      
+      
+
+      <main id="page" role="main">
+        
+        <!--
+        --><!--
+        --><!--
+        --><div id="content" class="main-content" data-content-field="main-content" data-collection-id="5d2ef19ac840d800019333ae" data-edit-main-image="Banner">
+         <div class="sqs-layout sqs-grid-12 columns-12" data-type="page" data-updated-on="1567281056994" id="page-5d2ef19ac840d800019333ae"><div class="row sqs-row"><div class="col sqs-col-2 span-2"><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-aspect-ratio="16.793893129770993" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="7de4433c4a1722d91286" id="block-7de4433c4a1722d91286"><div class="sqs-block-content">&nbsp;</div></div></div><div class="col sqs-col-8 span-8"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text" id="block-5a6980f85e37c1cecb70"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <h1 style="text-align:center;white-space:pre-wrap;">Turkish Programming Contest 2019</h1><p class="" style="white-space:pre-wrap;">inzva is organizing the official ‘<strong>Turkish Programming Contest’</strong> ; which will be held on <strong>September 13-15, 2019</strong> at <a href="https://www.beykozkundura.com/" target="_blank"><strong>Beykoz Kundura</strong></a> in Istanbul. This first-of-its-kind event is a multi-tier, team-based programming competition that will be operated under the auspices of the International Collegiate Programming Contest (“<a href="https://icpc.baylor.edu/" target="_blank"><strong>ICPC</strong></a>”), and partnered with <a href="https://www.metu.edu.tr/" target="_blank"><strong>Middle East Technical University</strong></a><strong> </strong>in collaboration with <a href="http://www.algotester.com" target="_blank"><strong>algotester.com</strong></a><strong>.</strong></p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div><div class="sqs-block website-component-block sqs-block-website-component sqs-block-button button-block" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/15513fd9-cf46-4c19-8e88-ade3dbbf4aad_1052/website.components.button.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/15513fd9-cf46-4c19-8e88-ade3dbbf4aad_1052/website.components.button.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.button" data-sqsp-block="button" data-website-component-id="yui_3_17_2_1_1564010663438_72453" id="block-yui_3_17_2_1_1564010663438_72453"><div class="sqs-block-content">
+
+
+
+  
+
+
+
+<div
+  class="sqs-block-button-container  sqs-block-button-container--center "
+  data-animation-role="button"
+  data-button-size="small"
+  data-button-type="tertiary"
+  
+>
+  <a
+    href="https://inzva.com/algorithm/contest/2019/ulusal-programlama-yarismasi-2019"
+    class="sqs-block-button-element--small sqs-button-element--tertiary sqs-block-button-element"
+    data-sqsp-button
+    target="_blank"
+  >
+    Turkish Version
+  </a>
+  
+
+
+
+</div>
+
+
+
+<style>
+  #block-yui_3_17_2_1_1564010663438_72453 {
+    --sqs-block-content-flex: 0;
+  }
+
+  
+  
+</style>
+<style class="transform-overrides-vars">
+  
+</style>
+
+</div></div><div class="sqs-block image-block sqs-block-image" data-block-type="5" data-sqsp-block="image-classic" id="block-yui_3_17_2_1_1563357720015_65343"><div class="sqs-block-content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+  
+    <div
+        class="
+          image-block-outer-wrapper
+          layout-caption-below
+          design-layout-inline
+          combination-animation-none
+          individual-animation-none
+          individual-text-animation-none
+        "
+        data-test="image-block-inline-outer-wrapper"
+        data-sqsp-image-classic-block-layout="inline"
+    >
+
+      
+
+      
+        <figure
+            class="
+              sqs-block-image-figure
+              intrinsic
+            "
+            style="max-width:1080px;"
+        >
+          
+        
+        
+
+        
+          
+            
+          <div
+              
+              
+              class="image-block-wrapper"
+              data-animation-role="image"
+              
+  
+
+          >
+            <div data-sqsp-image-classic-block-image-container class="sqs-image-shape-container-element
+              
+          
+        
+              has-aspect-ratio
+            " style="
+                position: relative;
+                
+                  padding-bottom:52.499996185302734%;
+                
+                overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);
+              "
+              >
+                
+                
+                
+                
+                
+                
+                
+                <img data-stretch="false" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563474339337-KNLVFNFLPYBPZBOHMWHM/Turkish-Programming-Contest-2019.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563474339337-KNLVFNFLPYBPZBOHMWHM/Turkish-Programming-Contest-2019.jpg" data-image-dimensions="1080x567" data-image-focal-point="0.5,0.5" alt="Turkish-Programming-Contest-2019.jpg" data-load="false" elementtiming="system-image-block" data-sqsp-image-classic-block-image src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563474339337-KNLVFNFLPYBPZBOHMWHM/Turkish-Programming-Contest-2019.jpg" width="1080" height="567" alt="" sizes="(max-width: 640px) 100vw, (max-width: 767px) 66.66666666666666vw, 66.66666666666666vw" style="display:block;object-fit: cover; width: 100%; height: 100%; object-position: 50% 50%" onload="this.classList.add(&quot;loaded&quot;)" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563474339337-KNLVFNFLPYBPZBOHMWHM/Turkish-Programming-Contest-2019.jpg?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563474339337-KNLVFNFLPYBPZBOHMWHM/Turkish-Programming-Contest-2019.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563474339337-KNLVFNFLPYBPZBOHMWHM/Turkish-Programming-Contest-2019.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563474339337-KNLVFNFLPYBPZBOHMWHM/Turkish-Programming-Contest-2019.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563474339337-KNLVFNFLPYBPZBOHMWHM/Turkish-Programming-Contest-2019.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563474339337-KNLVFNFLPYBPZBOHMWHM/Turkish-Programming-Contest-2019.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563474339337-KNLVFNFLPYBPZBOHMWHM/Turkish-Programming-Contest-2019.jpg?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+            </div>
+          </div>
+        
+          
+        
+
+        
+      
+        </figure>
+      
+
+    </div>
+  
+
+
+  
+
+
+</div></div><div class="sqs-block gallery-block sqs-block-gallery" data-block-json="&#123;&quot;hSize&quot;:null,&quot;floatDir&quot;:null,&quot;methodOption&quot;:&quot;transient&quot;,&quot;existingGallery&quot;:null,&quot;newWindow&quot;:false,&quot;aspect-ratio&quot;:&quot;standard&quot;,&quot;aspectRatio&quot;:null,&quot;auto-crop&quot;:true,&quot;blockAnimation&quot;:&quot;none&quot;,&quot;collectionId&quot;:&quot;5d2ef49f17f7050001fd8435&quot;,&quot;design&quot;:&quot;grid&quot;,&quot;lightbox&quot;:true,&quot;lightboxTheme&quot;:&quot;dark&quot;,&quot;padding&quot;:15,&quot;show-meta&quot;:true,&quot;show-meta-basic&quot;:true,&quot;show-meta-only-title&quot;:false,&quot;show-meta-only-description&quot;:false,&quot;square-thumbs&quot;:true,&quot;thumbnails-per-row&quot;:2,&quot;vSize&quot;:null,&quot;transientGalleryId&quot;:&quot;5d2ef49f17f7050001fd8435&quot;&#125;" data-block-type="8" data-sqsp-block="gallery" id="block-yui_3_17_2_1_1563357720015_13663"><div class="sqs-block-content">
+
+
+  
+
+  
+
+
+<div class="
+  sqs-gallery-container
+  sqs-gallery-block-grid
+  sqs-gallery-aspect-ratio-standard
+  sqs-gallery-thumbnails-per-row-2
+  
+  
+
+  
+    
+    
+  
+  sqs-gallery-block-show-meta
+  
+  
+
+  
+  
+
+  
+  block-animation-none
+  clear"
+  
+  
+>
+  <div class="sqs-gallery">
+    
+      
+
+        
+
+        
+
+        
+          
+            <div class="slide" data-type="image" data-animation-role="image">
+              <div class="margin-wrapper">
+                
+                <a
+                  
+                    data-title=""
+                    data-description=""
+                    data-lightbox-theme="dark"
+                    href="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358473586-PBO110IEJO14QFF2TGZO/DSC00587.jpg"
+                    role="button"
+                  
+                  
+                    aria-label=""
+                  
+                  class="
+                    image-slide-anchor
+                    
+                      js-gallery-lightbox-opener
+                    
+                    content-fill
+                  "
+                >
+                  
+                    <span class="v6-visually-hidden">View fullsize</span>
+                  
+                  <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358473586-PBO110IEJO14QFF2TGZO/DSC00587.jpg" alt="DSC00587.jpg" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-grid" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358473586-PBO110IEJO14QFF2TGZO/DSC00587.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358473586-PBO110IEJO14QFF2TGZO/DSC00587.jpg" data-image-dimensions="2500x1667" data-image-focal-point="0.5,0.5" alt="DSC00587.jpg" data-load="false" data-image-id="5d2ef49fd20141000101a720" data-type="image" />
+                </a>
+                
+              </div>
+            </div>
+          
+
+          
+        
+
+      
+
+        
+
+        
+
+        
+          
+            <div class="slide" data-type="image" data-animation-role="image">
+              <div class="margin-wrapper">
+                
+                <a
+                  
+                    data-title=""
+                    data-description=""
+                    data-lightbox-theme="dark"
+                    href="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358476281-QWKPYXDH8S5PDEPC1K21/ONT_0461.jpg"
+                    role="button"
+                  
+                  
+                    aria-label=""
+                  
+                  class="
+                    image-slide-anchor
+                    
+                      js-gallery-lightbox-opener
+                    
+                    content-fill
+                  "
+                >
+                  
+                    <span class="v6-visually-hidden">View fullsize</span>
+                  
+                  <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358476281-QWKPYXDH8S5PDEPC1K21/ONT_0461.jpg" alt="ONT_0461.jpg" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-grid" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358476281-QWKPYXDH8S5PDEPC1K21/ONT_0461.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358476281-QWKPYXDH8S5PDEPC1K21/ONT_0461.jpg" data-image-dimensions="2500x1664" data-image-focal-point="0.5,0.5" alt="ONT_0461.jpg" data-load="false" data-image-id="5d2ef4db2125d000010a44fb" data-type="image" />
+                </a>
+                
+              </div>
+            </div>
+          
+
+          
+        
+
+      
+
+        
+
+        
+
+        
+          
+            <div class="slide" data-type="image" data-animation-role="image">
+              <div class="margin-wrapper">
+                
+                <a
+                  
+                    data-title=""
+                    data-description=""
+                    data-lightbox-theme="dark"
+                    href="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358527561-X3KR391Z81N0L7IM6GJL/ONT_0466.jpg"
+                    role="button"
+                  
+                  
+                    aria-label=""
+                  
+                  class="
+                    image-slide-anchor
+                    
+                      js-gallery-lightbox-opener
+                    
+                    content-fill
+                  "
+                >
+                  
+                    <span class="v6-visually-hidden">View fullsize</span>
+                  
+                  <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358527561-X3KR391Z81N0L7IM6GJL/ONT_0466.jpg" alt="ONT_0466.jpg" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-grid" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358527561-X3KR391Z81N0L7IM6GJL/ONT_0466.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358527561-X3KR391Z81N0L7IM6GJL/ONT_0466.jpg" data-image-dimensions="2500x1664" data-image-focal-point="0.5,0.5" alt="ONT_0466.jpg" data-load="false" data-image-id="5d2ef50a8f62f90001f86c11" data-type="image" />
+                </a>
+                
+              </div>
+            </div>
+          
+
+          
+        
+
+      
+
+        
+
+        
+
+        
+          
+            <div class="slide" data-type="image" data-animation-role="image">
+              <div class="margin-wrapper">
+                
+                <a
+                  
+                    data-title=""
+                    data-description=""
+                    data-lightbox-theme="dark"
+                    href="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358609209-AINQC4ETI7DNQ06NUXO2/ONT_0618.jpg"
+                    role="button"
+                  
+                  
+                    aria-label=""
+                  
+                  class="
+                    image-slide-anchor
+                    
+                      js-gallery-lightbox-opener
+                    
+                    content-fill
+                  "
+                >
+                  
+                    <span class="v6-visually-hidden">View fullsize</span>
+                  
+                  <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358609209-AINQC4ETI7DNQ06NUXO2/ONT_0618.jpg" alt="ONT_0618.jpg" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-grid" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358609209-AINQC4ETI7DNQ06NUXO2/ONT_0618.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358609209-AINQC4ETI7DNQ06NUXO2/ONT_0618.jpg" data-image-dimensions="2500x1664" data-image-focal-point="0.5,0.5" alt="ONT_0618.jpg" data-load="false" data-image-id="5d2ef54d17f7050001fd933c" data-type="image" />
+                </a>
+                
+              </div>
+            </div>
+          
+
+          
+        
+
+      
+
+        
+
+        
+
+        
+          
+            <div class="slide" data-type="image" data-animation-role="image">
+              <div class="margin-wrapper">
+                
+                <a
+                  
+                    data-title=""
+                    data-description=""
+                    data-lightbox-theme="dark"
+                    href="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358652178-RPNL6ANMYBR971B5JTLP/ONT_1577.jpg"
+                    role="button"
+                  
+                  
+                    aria-label=""
+                  
+                  class="
+                    image-slide-anchor
+                    
+                      js-gallery-lightbox-opener
+                    
+                    content-fill
+                  "
+                >
+                  
+                    <span class="v6-visually-hidden">View fullsize</span>
+                  
+                  <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358652178-RPNL6ANMYBR971B5JTLP/ONT_1577.jpg" alt="ONT_1577.jpg" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-grid" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358652178-RPNL6ANMYBR971B5JTLP/ONT_1577.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358652178-RPNL6ANMYBR971B5JTLP/ONT_1577.jpg" data-image-dimensions="2500x1664" data-image-focal-point="0.5,0.5" alt="ONT_1577.jpg" data-load="false" data-image-id="5d2ef5867349fb0001f845e1" data-type="image" />
+                </a>
+                
+              </div>
+            </div>
+          
+
+          
+        
+
+      
+
+        
+
+        
+
+        
+          
+            <div class="slide" data-type="image" data-animation-role="image">
+              <div class="margin-wrapper">
+                
+                <a
+                  
+                    data-title=""
+                    data-description=""
+                    data-lightbox-theme="dark"
+                    href="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358665639-TFRZORCGXFL5ZMRTOEJT/ONT_1691.jpg"
+                    role="button"
+                  
+                  
+                    aria-label=""
+                  
+                  class="
+                    image-slide-anchor
+                    
+                      js-gallery-lightbox-opener
+                    
+                    content-fill
+                  "
+                >
+                  
+                    <span class="v6-visually-hidden">View fullsize</span>
+                  
+                  <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358665639-TFRZORCGXFL5ZMRTOEJT/ONT_1691.jpg" alt="ONT_1691.jpg" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-grid" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358665639-TFRZORCGXFL5ZMRTOEJT/ONT_1691.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358665639-TFRZORCGXFL5ZMRTOEJT/ONT_1691.jpg" data-image-dimensions="2500x1664" data-image-focal-point="0.5,0.5" alt="ONT_1691.jpg" data-load="false" data-image-id="5d2ef591c6885f000188de16" data-type="image" />
+                </a>
+                
+              </div>
+            </div>
+          
+
+          
+        
+
+      
+    
+  </div>
+
+  
+
+</div>
+
+
+
+
+<style type="text/css" id="design-grid-css">
+#block-yui_3_17_2_1_1563357720015_13663 .sqs-gallery-block-grid .sqs-gallery-design-grid { margin-right: -15px; }
+#block-yui_3_17_2_1_1563357720015_13663 .sqs-gallery-block-grid .sqs-gallery-design-grid-slide .margin-wrapper { margin-right: 15px; margin-bottom: 15px; }
+</style>
+
+
+
+</div></div><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text" id="block-yui_3_17_2_1_1563357720015_69009"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <p class="" style="white-space:pre-wrap;">inzva invites university teams across Turkey to participate in the national contest in Istanbul, completely <strong>free of charge.</strong> The top ten teams qualifying in this contest can then participate in the Southeastern Europe Regional Contest (‘‘<strong>SEERC</strong>’’)&nbsp;held in <strong>Bucharest on October 18 to 20</strong>, and will be financially supported for this purpose. The winner teams of the Southeastern Europe Regional Contest are eligible to participate in the <strong>ICPC World Finals 2020</strong> organized by <a href="https://mipt.ru/english/" target="_blank"><strong>Moscow Institute of Physics and Technology.</strong></a></p><p class="" data-rte-preserve-empty="true" style="white-space:pre-wrap;"></p><h3 style="white-space:pre-wrap;">The objects of the Turkish Programming Contest are as follows:</h3><ul data-rte-list="default"><li><p class="" style="white-space:pre-wrap;">By encouraging algorithmic, analytical and productive thinking; elevating talented computer engineers’ skill-sets that they will use in their professional and academic careers; such as teamwork, solving various problems and working with time limitations.</p></li><li><p class="" style="white-space:pre-wrap;">By enabling<strong> the best ten (10) student</strong> teams each year to get into the Southeastern Europe Regional Contest by sponsoring them; therefore supporting local teams and helping to represent the country in the region.</p></li><li><p class="" style="white-space:pre-wrap;">Building and giving voice to the community of programmers in Turkey as well as developing the technical skills of university students.</p></li><li><p class="" style="white-space:pre-wrap;">Establishing international friendships and networks to promote fair competition.</p></li><li><p class="" style="white-space:pre-wrap;">Promoting this mind sport to increase the quality of the competitive environment in Turkey.</p></li></ul>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div><div class="sqs-block image-block sqs-block-image" data-block-type="5" data-sqsp-block="image-classic" id="block-yui_3_17_2_1_1563357720015_24330"><div class="sqs-block-content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+  
+    <div
+        class="
+          image-block-outer-wrapper
+          layout-caption-below
+          design-layout-inline
+          combination-animation-none
+          individual-animation-none
+          individual-text-animation-none
+        "
+        data-test="image-block-inline-outer-wrapper"
+        data-sqsp-image-classic-block-layout="inline"
+    >
+
+      
+
+      
+        <figure
+            class="
+              sqs-block-image-figure
+              intrinsic
+            "
+            style="max-width:1260px;"
+        >
+          
+        
+        
+
+        
+          
+            
+          <div
+              
+              
+              class="image-block-wrapper"
+              data-animation-role="image"
+              
+  
+
+          >
+            <div data-sqsp-image-classic-block-image-container class="sqs-image-shape-container-element
+              
+          
+        
+              has-aspect-ratio
+            " style="
+                position: relative;
+                
+                  padding-bottom:66.82539367675781%;
+                
+                overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);
+              "
+              >
+                
+                
+                
+                
+                
+                
+                
+                <img data-stretch="false" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358118482-QFQ8AQCFQRRUTBTQFRJC/ICPC+World+Finals+2018+-+Beijing%2C+China" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358118482-QFQ8AQCFQRRUTBTQFRJC/ICPC+World+Finals+2018+-+Beijing%2C+China" data-image-dimensions="1260x842" data-image-focal-point="0.5,0.5" alt="ICPC World Finals 2018 - Beijing, China" data-load="false" elementtiming="system-image-block" data-sqsp-image-classic-block-image src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358118482-QFQ8AQCFQRRUTBTQFRJC/ICPC+World+Finals+2018+-+Beijing%2C+China" width="1260" height="842" alt="" sizes="(max-width: 640px) 100vw, (max-width: 767px) 66.66666666666666vw, 66.66666666666666vw" style="display:block;object-fit: cover; width: 100%; height: 100%; object-position: 50% 50%" onload="this.classList.add(&quot;loaded&quot;)" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358118482-QFQ8AQCFQRRUTBTQFRJC/ICPC+World+Finals+2018+-+Beijing%2C+China?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358118482-QFQ8AQCFQRRUTBTQFRJC/ICPC+World+Finals+2018+-+Beijing%2C+China?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358118482-QFQ8AQCFQRRUTBTQFRJC/ICPC+World+Finals+2018+-+Beijing%2C+China?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358118482-QFQ8AQCFQRRUTBTQFRJC/ICPC+World+Finals+2018+-+Beijing%2C+China?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358118482-QFQ8AQCFQRRUTBTQFRJC/ICPC+World+Finals+2018+-+Beijing%2C+China?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358118482-QFQ8AQCFQRRUTBTQFRJC/ICPC+World+Finals+2018+-+Beijing%2C+China?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563358118482-QFQ8AQCFQRRUTBTQFRJC/ICPC+World+Finals+2018+-+Beijing%2C+China?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+            </div>
+          </div>
+        
+          
+        
+
+        
+          
+          <figcaption data-sqsp-image-classic-block-caption-container class="image-caption-wrapper">
+            <div class="image-caption"><p class="">ICPC World Finals 2018 - Beijing, China</p></div>
+          </figcaption>
+        
+      
+        </figure>
+      
+
+    </div>
+  
+
+
+  
+
+
+</div></div><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block" data-aspect-ratio="3.5143769968051117" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1564010663438_42142" id="block-yui_3_17_2_1_1564010663438_42142"><div class="sqs-block-content">&nbsp;</div></div><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text" id="block-yui_3_17_2_1_1564010663438_37364"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <h3 style="white-space:pre-wrap;">SCIENTIFIC COMMITTEE</h3>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div><div class="row sqs-row"><div class="col sqs-col-3 span-3"><div class="sqs-block image-block sqs-block-image" data-block-type="5" data-sqsp-block="image-classic" id="block-yui_3_17_2_1_1563455518808_227781"><div class="sqs-block-content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+  
+    <div
+        class="
+          image-block-outer-wrapper
+          layout-caption-hidden
+          design-layout-inline
+          combination-animation-none
+          individual-animation-none
+          individual-text-animation-none
+        "
+        data-test="image-block-inline-outer-wrapper"
+        data-sqsp-image-classic-block-layout="inline"
+    >
+
+      
+
+      
+        <figure
+            class="
+              sqs-block-image-figure
+              intrinsic
+            "
+            style="max-width:400px;"
+        >
+          
+        
+        
+
+        
+          
+            
+          <div
+              
+              
+              class="image-block-wrapper"
+              data-animation-role="image"
+              
+  
+
+          >
+            <div data-sqsp-image-classic-block-image-container class="sqs-image-shape-container-element
+              
+          
+        
+              has-aspect-ratio
+            " style="
+                position: relative;
+                
+                  padding-bottom:132.75%;
+                
+                overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);
+              "
+              >
+                
+                
+                
+                
+                
+                
+                
+                <img data-stretch="false" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457105244-XC4WBJ340YGOPC0VO8VJ/Prof.+Dr.+Tolga+Can" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457105244-XC4WBJ340YGOPC0VO8VJ/Prof.+Dr.+Tolga+Can" data-image-dimensions="400x531" data-image-focal-point="0.5,0.5" alt="PROG" data-load="false" elementtiming="system-image-block" data-sqsp-image-classic-block-image src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457105244-XC4WBJ340YGOPC0VO8VJ/Prof.+Dr.+Tolga+Can" width="400" height="531" alt="" sizes="(max-width: 640px) 100vw, (max-width: 767px) 25vw, 25vw" style="display:block;object-fit: cover; width: 100%; height: 100%; object-position: 50% 50%" onload="this.classList.add(&quot;loaded&quot;)" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457105244-XC4WBJ340YGOPC0VO8VJ/Prof.+Dr.+Tolga+Can?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457105244-XC4WBJ340YGOPC0VO8VJ/Prof.+Dr.+Tolga+Can?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457105244-XC4WBJ340YGOPC0VO8VJ/Prof.+Dr.+Tolga+Can?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457105244-XC4WBJ340YGOPC0VO8VJ/Prof.+Dr.+Tolga+Can?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457105244-XC4WBJ340YGOPC0VO8VJ/Prof.+Dr.+Tolga+Can?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457105244-XC4WBJ340YGOPC0VO8VJ/Prof.+Dr.+Tolga+Can?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457105244-XC4WBJ340YGOPC0VO8VJ/Prof.+Dr.+Tolga+Can?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+            </div>
+          </div>
+        
+          
+        
+
+        
+      
+        </figure>
+      
+
+    </div>
+  
+
+
+  
+
+
+</div></div></div><div class="col sqs-col-5 span-5"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text" id="block-yui_3_17_2_1_1563455518808_254321"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <p class="" style="white-space:pre-wrap;">PROF. DR. TOLGA CAN</p><p class="" style="white-space:pre-wrap;">Department of Computer Engineering <br>Middle East Technical University</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1563455518808_241475" id="block-yui_3_17_2_1_1563455518808_241475"><div class="sqs-block-content">&nbsp;</div></div></div></div><div class="row sqs-row"><div class="col sqs-col-3 span-3"><div class="sqs-block image-block sqs-block-image" data-block-type="5" data-sqsp-block="image-classic" id="block-yui_3_17_2_1_1563455518808_294322"><div class="sqs-block-content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+  
+    <div
+        class="
+          image-block-outer-wrapper
+          layout-caption-below
+          design-layout-inline
+          combination-animation-none
+          individual-animation-none
+          individual-text-animation-none
+        "
+        data-test="image-block-inline-outer-wrapper"
+        data-sqsp-image-classic-block-layout="inline"
+    >
+
+      
+
+      
+        <figure
+            class="
+              sqs-block-image-figure
+              intrinsic
+            "
+            style="max-width:486px;"
+        >
+          
+        
+        
+
+        
+          
+            
+          <div
+              
+              
+              class="image-block-wrapper"
+              data-animation-role="image"
+              
+  
+
+          >
+            <div data-sqsp-image-classic-block-image-container class="sqs-image-shape-container-element
+              
+          
+        
+              has-aspect-ratio
+            " style="
+                position: relative;
+                
+                  padding-bottom:102.05760955810547%;
+                
+                overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);
+              "
+              >
+                
+                
+                
+                
+                
+                
+                
+                <img data-stretch="false" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457471628-WVO0V0E99399N6RQSOQS/Vasyl+Biletskyy" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457471628-WVO0V0E99399N6RQSOQS/Vasyl+Biletskyy" data-image-dimensions="486x496" data-image-focal-point="0.5,0.5" alt="Vasyl Biletskyy" data-load="false" elementtiming="system-image-block" data-sqsp-image-classic-block-image src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457471628-WVO0V0E99399N6RQSOQS/Vasyl+Biletskyy" width="486" height="496" alt="" sizes="(max-width: 640px) 100vw, (max-width: 767px) 25vw, 25vw" style="display:block;object-fit: cover; width: 100%; height: 100%; object-position: 50% 50%" onload="this.classList.add(&quot;loaded&quot;)" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457471628-WVO0V0E99399N6RQSOQS/Vasyl+Biletskyy?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457471628-WVO0V0E99399N6RQSOQS/Vasyl+Biletskyy?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457471628-WVO0V0E99399N6RQSOQS/Vasyl+Biletskyy?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457471628-WVO0V0E99399N6RQSOQS/Vasyl+Biletskyy?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457471628-WVO0V0E99399N6RQSOQS/Vasyl+Biletskyy?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457471628-WVO0V0E99399N6RQSOQS/Vasyl+Biletskyy?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563457471628-WVO0V0E99399N6RQSOQS/Vasyl+Biletskyy?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+            </div>
+          </div>
+        
+          
+        
+
+        
+      
+        </figure>
+      
+
+    </div>
+  
+
+
+  
+
+
+</div></div></div><div class="col sqs-col-5 span-5"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text" id="block-yui_3_17_2_1_1563455518808_303522"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <p class="" style="white-space:pre-wrap;">VASYL BILETSKYY</p><p class="" style="white-space:pre-wrap;">Lviv University / Gold medal winner at ICPC World Finals 2008</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div></div></div><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text" id="block-yui_3_17_2_1_1563455518808_261851"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <p class="" style="white-space:pre-wrap;">Ahmet Soran - Computer Engineering Department&nbsp;of Abdullah Gül University</p><p class="" style="white-space:pre-wrap;">Atilla Gürsoy - Computer Engineering Department&nbsp;of Koç University</p><p class="" style="white-space:pre-wrap;">Fatma Başak Aydemir - Computer Engineering Department of Boğaziçi University</p><p class="" style="white-space:pre-wrap;">Ercüment Çiçek - Computer Engineering Department&nbsp;of&nbsp;Bilkent University</p><p class="" style="white-space:pre-wrap;">Hamdi Dibeklioğlu - Computer Engineering Department&nbsp;of&nbsp;Bilkent University</p><p class="" style="white-space:pre-wrap;">Mehmet Tan - Computer Engineering Department&nbsp;of TOBB University</p><p class="" style="white-space:pre-wrap;">Öznur Özkasap - Computer Engineering Department&nbsp;of Koç University</p><p class="" style="white-space:pre-wrap;">Pınar Karagöz - Computer Engineering Department of Middle East Technical University</p><p class="" style="white-space:pre-wrap;">Reyyan Ayfer - Computer Engineering Department&nbsp;of&nbsp;Bilkent University</p><p class="" style="white-space:pre-wrap;">Suzan Üsküdarlı<strong> </strong>- Computer Engineering Department of Boğaziçi University</p><p class="" style="white-space:pre-wrap;">Yusuf Hakan Kalaycı - Computer Science Department of University of Southern California</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1566229551113_119920" id="block-yui_3_17_2_1_1566229551113_119920"><div class="sqs-block-content">&nbsp;</div></div><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text" id="block-yui_3_17_2_1_1566229551113_119983"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <h3 style="white-space:pre-wrap;">JUDGE TEAM</h3><p class="" style="white-space:pre-wrap;">Prof. Dr. Tolga Can - Department of Computer Engineering Middle East Technical University - Head of Judge Team</p><p class="" style="white-space:pre-wrap;">Vasyl Biletskyy - Lviv University / Gold medal winner at ICPC World Finals 2008</p><p class="" style="white-space:pre-wrap;">Prof. Dr. Pınar Karagöz - Department of Computer Engineering Middle East Technical University</p><p class="" style="white-space:pre-wrap;">Prof. Dr. İsmail Hakkı Toroslu - Department of Computer Engineering Middle East Technical University</p><p class="" style="white-space:pre-wrap;">Andrii Makar - Ivan Franko National University of Lviv 1st place at SEERC 2016, 30th place at ICPC World Finals 2017, 18th place at ICPC World Finals 2018</p><p class="" style="white-space:pre-wrap;">Vitaliy Herasymiv - Lviv National University  1st place at SEERC 2014, 2nd in 2015, 17th place at ICPC World Finals 2015, Bronze medal at ICPC World Finals 2016</p><p class="" style="white-space:pre-wrap;">Ievgenii Zasoba - Lviv Polytechnic National University</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1566229551113_123039" id="block-yui_3_17_2_1_1566229551113_123039"><div class="sqs-block-content">&nbsp;</div></div><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text" id="block-yui_3_17_2_1_1566229551113_123102"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <h3 style="white-space:pre-wrap;">Registration</h3><p class="" style="white-space:pre-wrap;">Registration period is closed. Good luck to all teams.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div><div class="sqs-block gallery-block sqs-block-gallery" data-block-json="&#123;&quot;methodOption&quot;:&quot;transient&quot;,&quot;existingGallery&quot;:null,&quot;newWindow&quot;:false,&quot;active-alignment&quot;:&quot;center&quot;,&quot;aspectRatio&quot;:null,&quot;auto-crop&quot;:true,&quot;autoplay&quot;:true,&quot;autoplay-duration&quot;:3,&quot;blockAnimation&quot;:&quot;none&quot;,&quot;collectionId&quot;:&quot;5d2ef19ac840d8000193337c&quot;,&quot;controls&quot;:true,&quot;design&quot;:&quot;slideshow&quot;,&quot;meta-position&quot;:&quot;bottom&quot;,&quot;show-meta&quot;:true,&quot;show-meta-basic&quot;:true,&quot;show-meta-only-title&quot;:false,&quot;show-meta-only-description&quot;:false,&quot;show-meta-on-hover&quot;:false,&quot;square-thumbs&quot;:true,&quot;thumbnail-strip-height&quot;:80,&quot;thumbnail-strip-margin&quot;:15,&quot;thumbnails&quot;:true,&quot;vSize&quot;:null,&quot;transientGalleryId&quot;:&quot;5d2ef19ac840d8000193337c&quot;&#125;" data-block-type="8" data-sqsp-block="gallery" id="block-27b52e26d0c8ac92e585"><div class="sqs-block-content">
+
+
+  
+
+  
+
+
+<div class="
+  sqs-gallery-container
+  sqs-gallery-block-slideshow
+  
+  
+  sqs-gallery-has-controls
+  sqs-gallery-has-thumbnails
+
+  
+    sqs-gallery-block-show-meta sqs-gallery-block-meta-position-bottom
+    
+  
+  sqs-gallery-block-show-meta
+  
+  
+
+  
+  
+
+  
+  block-animation-none
+  clear"
+  
+  
+>
+  <div class="sqs-gallery">
+    
+      
+
+        
+          
+            <div class="slide content-fill" data-type="image" data-click-through-url="">
+              
+                <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg" alt="Summer Camp 2018 Final Contest" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-slideshow" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg" data-image-dimensions="2500x1667" data-image-focal-point="0.5,0.5" alt="Summer Camp 2018 Final Contest" data-load="false" data-image-id="5d2ef19ac840d80001933387" data-type="image" />
+              
+
+              
+                
+                  
+                  <div class="meta">
+                    <div class="meta-inside">
+                      <div class="meta-title">Summer Camp 2018 Final Contest</div>
+                      
+                    </div>
+                  </div>
+                
+              
+              <div class="color-overlay"></div>
+            </div>
+          
+          
+        
+
+        
+
+        
+
+      
+
+        
+          
+            <div class="slide content-fill" data-type="image" data-click-through-url="">
+              
+                <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg" alt="0C0A1763+kopya.jpg" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-slideshow" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg" data-image-dimensions="1500x1000" data-image-focal-point="0.5,0.5" alt="0C0A1763+kopya.jpg" data-load="false" data-image-id="5d2ef19ac840d80001933395" data-type="image" />
+              
+
+              
+                
+              
+              <div class="color-overlay"></div>
+            </div>
+          
+          
+        
+
+        
+
+        
+
+      
+
+        
+          
+            <div class="slide content-fill" data-type="image" data-click-through-url="">
+              
+                <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG" alt="_AMC9558.JPG" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-slideshow" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG" data-image-dimensions="2500x1667" data-image-focal-point="0.5,0.5" alt="_AMC9558.JPG" data-load="false" data-image-id="5d2ef19ac840d80001933393" data-type="image" />
+              
+
+              
+                
+              
+              <div class="color-overlay"></div>
+            </div>
+          
+          
+        
+
+        
+
+        
+
+      
+
+        
+          
+            <div class="slide content-fill" data-type="image" data-click-through-url="">
+              
+                <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg" alt="Closing Ceremony" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-slideshow" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg" data-image-dimensions="2500x1667" data-image-focal-point="0.5,0.5" alt="Closing Ceremony" data-load="false" data-image-id="5d2ef19ac840d80001933389" data-type="image" />
+              
+
+              
+                
+                  
+                  <div class="meta">
+                    <div class="meta-inside">
+                      <div class="meta-title">Closing Ceremony</div>
+                      
+                    </div>
+                  </div>
+                
+              
+              <div class="color-overlay"></div>
+            </div>
+          
+          
+        
+
+        
+
+        
+
+      
+
+        
+          
+            <div class="slide content-fill" data-type="image" data-click-through-url="">
+              
+                <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG" alt="ICPC World Finals 2019, Porto-Portugal" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-slideshow" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG" data-image-dimensions="2500x1667" data-image-focal-point="0.5,0.5" alt="ICPC World Finals 2019, Porto-Portugal" data-load="false" data-image-id="5d2ef19ac840d8000193338d" data-type="image" />
+              
+
+              
+                
+                  
+                  <div class="meta">
+                    <div class="meta-inside">
+                      <div class="meta-title">ICPC World Finals 2019, Porto-Portugal</div>
+                      
+                    </div>
+                  </div>
+                
+              
+              <div class="color-overlay"></div>
+            </div>
+          
+          
+        
+
+        
+
+        
+
+      
+
+        
+          
+            <div class="slide content-fill" data-type="image" data-click-through-url="">
+              
+                <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png" alt="Screen Shot 2019-03-27 at 16.25.23.png" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-slideshow" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png" data-image-dimensions="2272x1510" data-image-focal-point="0.5,0.5" alt="Screen Shot 2019-03-27 at 16.25.23.png" data-load="false" data-image-id="5d2ef19ac840d80001933385" data-type="image" />
+              
+
+              
+                
+              
+              <div class="color-overlay"></div>
+            </div>
+          
+          
+        
+
+        
+
+        
+
+      
+
+        
+          
+            <div class="slide content-fill" data-type="image" data-click-through-url="">
+              
+                <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg" alt="ICPC SEERC 2018" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-slideshow" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg" data-image-dimensions="2000x1333" data-image-focal-point="0.5,0.5" alt="ICPC SEERC 2018" data-load="false" data-image-id="5d2ef19ac840d8000193337d" data-type="image" />
+              
+
+              
+                
+                  
+                  <div class="meta">
+                    <div class="meta-inside">
+                      <div class="meta-title">ICPC SEERC 2018</div>
+                      
+                    </div>
+                  </div>
+                
+              
+              <div class="color-overlay"></div>
+            </div>
+          
+          
+        
+
+        
+
+        
+
+      
+
+        
+          
+            <div class="slide content-fill" data-type="image" data-click-through-url="">
+              
+                <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg" alt="ICPC World Finals 2019 Champion Team" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-slideshow" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg" data-image-dimensions="2500x1668" data-image-focal-point="0.5,0.5" alt="ICPC World Finals 2019 Champion Team" data-load="false" data-image-id="5d2ef19ac840d8000193337f" data-type="image" />
+              
+
+              
+                
+                  
+                  <div class="meta">
+                    <div class="meta-inside">
+                      <div class="meta-title">ICPC World Finals 2019 Champion Team</div>
+                      
+                    </div>
+                  </div>
+                
+              
+              <div class="color-overlay"></div>
+            </div>
+          
+          
+        
+
+        
+
+        
+
+      
+    
+  </div>
+
+  
+    <div class="sqs-gallery-meta-container">
+    
+    
+      
+      
+        <div class="sqs-gallery-controls">
+          <a
+            tabindex="0"
+            role="button"
+            class="previous"
+            aria-label="Previous Slide"
+          ></a>
+          <a
+            tabindex="0"
+            role="button"
+            class="next"
+            aria-label="Next Slide"
+          ></a>
+        </div>
+      
+    
+    
+    </div> <!-- END .sqs-gallery-meta-container -->
+  
+
+</div>
+
+
+  
+
+    <div class="sqs-gallery-thumbnails" >
+      
+          <img tabindex="0" role="button" aria-label="Slide 1" data-type="image" data-load="false" elementtiming="system-gallery-thumbnail" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg" data-image-dimensions="2500x1667" data-image-focal-point="0.5,0.5" alt="Summer Camp 2018 Final Contest"  src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg" width="120" height="80" alt="Slide 1" sizes="120px" style="display:block" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536157770166-DIOOJUU7XONP4MUOEHCC/0C0A1840+kopya.jpg?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+        
+
+        
+      
+          <img tabindex="0" role="button" aria-label="Slide 2" data-type="image" data-load="false" elementtiming="system-gallery-thumbnail" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg" data-image-dimensions="1500x1000" data-image-focal-point="0.5,0.5" alt="0C0A1763+kopya.jpg"  src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg" width="120" height="80" alt="Slide 2" sizes="120px" style="display:block" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253388082-RCW2S15S23ZPWXDGR9RX/0C0A1763%2Bkopya.jpg?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+        
+
+        
+      
+          <img tabindex="0" role="button" aria-label="Slide 3" data-type="image" data-load="false" elementtiming="system-gallery-thumbnail" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG" data-image-dimensions="2500x1667" data-image-focal-point="0.5,0.5" alt="_AMC9558.JPG"  src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG" width="120" height="80" alt="Slide 3" sizes="120px" style="display:block" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1560253386595-L0T8SPBG8XWNNRAAS1KY/_AMC9558.JPG?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+        
+
+        
+      
+          <img tabindex="0" role="button" aria-label="Slide 4" data-type="image" data-load="false" elementtiming="system-gallery-thumbnail" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg" data-image-dimensions="2500x1667" data-image-focal-point="0.5,0.5" alt="Closing Ceremony"  src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg" width="120" height="80" alt="Slide 4" sizes="120px" style="display:block" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1536152432600-SLQ5CLYG7Z0C6L4F4IFL/0C0A1945+kopya.jpg?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+        
+
+        
+      
+          <img tabindex="0" role="button" aria-label="Slide 5" data-type="image" data-load="false" elementtiming="system-gallery-thumbnail" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG" data-image-dimensions="2500x1667" data-image-focal-point="0.5,0.5" alt="ICPC World Finals 2019, Porto-Portugal"  src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG" width="120" height="80" alt="Slide 5" sizes="120px" style="display:block" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950377584-O7BGNRL9ADEZC3GLWRZ9/DSC05447.JPG?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+        
+
+        
+      
+          <img tabindex="0" role="button" aria-label="Slide 6" data-type="image" data-load="false" elementtiming="system-gallery-thumbnail" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png" data-image-dimensions="2272x1510" data-image-focal-point="0.5,0.5" alt="Screen Shot 2019-03-27 at 16.25.23.png"  src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png" width="120" height="80" alt="Slide 6" sizes="120px" style="display:block" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1553693172290-C5CQI81ACJAGJKW0POZU/Screen+Shot+2019-03-27+at+16.25.23.png?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+        
+
+        
+      
+          <img tabindex="0" role="button" aria-label="Slide 7" data-type="image" data-load="false" elementtiming="system-gallery-thumbnail" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg" data-image-dimensions="2000x1333" data-image-focal-point="0.5,0.5" alt="ICPC SEERC 2018"  src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg" width="120" height="80" alt="Slide 7" sizes="120px" style="display:block" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555951411545-086W25WHY2I6EKTJLOAI/44898840_1937228933239950_6213751769508347904_o.jpg?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+        
+
+        
+      
+          <img tabindex="0" role="button" aria-label="Slide 8" data-type="image" data-load="false" elementtiming="system-gallery-thumbnail" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg" data-image-dimensions="2500x1668" data-image-focal-point="0.5,0.5" alt="ICPC World Finals 2019 Champion Team"  src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg" width="120" height="80" alt="Slide 8" sizes="120px" style="display:block" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1555950262226-OHEFZ2WHF7DT84G7VYPQ/32596067357_9d92c5db20_o.jpg?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+        
+
+        
+      
+    </div>
+
+  
+
+
+
+
+
+</div></div><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text" id="block-8dae2fc82debbd91dfd3"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <h3 style="white-space:pre-wrap;">PRIZE</h3><p class="" style="white-space:pre-wrap;">The top ten teams qualifying in this contest can then participate in the Southeastern Europe Regional Contest (‘‘<strong>SEERC</strong>’’)&nbsp;held in <strong>Bucharest on October 18 to 20</strong>, and will be covering the transportation and accommodation expenses for this purpose.</p><p class="" data-rte-preserve-empty="true" style="white-space:pre-wrap;"></p><h3 style="white-space:pre-wrap;">Frequently AskeD Questions</h3><p class="" style="white-space:pre-wrap;">See the FAQ <a href="https://inzva.com/algorithm/contest/2019/turkish-programming-contest-2019/faq" target="_blank"><strong>here</strong>.</a></p><p class="" data-rte-preserve-empty="true" style="white-space:pre-wrap;"></p><h3 style="white-space:pre-wrap;">RULES</h3><p class="" style="white-space:pre-wrap;">Participation must be in teams of <strong>two or three students</strong> from the same university which must be located in Turkey.&nbsp;</p><p class="" style="white-space:pre-wrap;">Each team member must provide their <strong>student card</strong> or a recent <strong>student transcript</strong> that show their dates of study, and must be born in 1996 or later.&nbsp;</p><p class="" style="white-space:pre-wrap;">The teams must <a href="https://icpc.baylor.edu/regionals/finder/Turkey-2019" target="_blank"><strong>register online</strong></a> in order to participate.</p><p class="" style="white-space:pre-wrap;"><a href="https://icpc.baylor.edu/regionals/finder/Turkey-2019"><span style="text-decoration:underline">https://icpc.baylor.edu/regionals/finder/Turkey-2019</span></a></p><p class="" style="white-space:pre-wrap;">The teams are <strong>obligated to have a coach.</strong> The coach must be from the same university as the team and cannot be one of the contestants. He/she can be a master's student or teacher. The coach will be the primary contact of inzva before the contest.</p><p class="" style="white-space:pre-wrap;">If the team decides to change/remove team members, they must notify the The General Chair of Competition.&nbsp;</p><p class="" style="white-space:pre-wrap;">The participants must use one programming machine per team, which will be provided by inzva. All other electronics are strictly forbidden, and mobile devices will be collected before the contest.</p><p class="" style="white-space:pre-wrap;">Studying material such as paper and pen will be provided; contestants do not have to bring these items. Teams are allowed to bring one printed English dictionary per team.</p><p class="" style="white-space:pre-wrap;">During the contest, contestants are only allowed to access contest environment.</p><p class="" style="white-space:pre-wrap;">The contestants must wear their <em>Turkish Programming Contest</em> t-shirts during the contest.</p><p class="" style="white-space:pre-wrap;">The contestants are not allowed to look at or discuss the problem sets before the start of the 5-hour contest.</p><p class="" style="white-space:pre-wrap;">Any inappropriate disruptive behaviour and unauthorized modification of the contest area will lead to disqualification.</p><p class="" style="white-space:pre-wrap;">Teams or members who fail to follow the rules will be disqualified.</p><p class="" style="white-space:pre-wrap;">All team members must follow the schedule and provide full participation. The contest will follow the official ICPC rules. Please read the details on <a href="https://icpc.baylor.edu/regionals/rules" target="_blank"><strong>https://icpc.baylor.edu/regionals/rules</strong></a> for more detailed information on the rules we follow. </p><p class="" style="white-space:pre-wrap;">We are only able to invite <strong>56 teams</strong> as we have a limit when it comes to accommodation, workstations and other needs for the contest.&nbsp;</p><p class="" style="white-space:pre-wrap;">All rights regarding chances before, during and after the contest are reserved to <a href="https://bev.foundation"><strong>BEV.Foundation</strong></a></p><p class="" data-rte-preserve-empty="true" style="white-space:pre-wrap;"></p><h3 style="white-space:pre-wrap;">Schedule</h3><p class="" style="white-space:pre-wrap;"><strong>Friday, September 13, 2019</strong></p><p class="" style="white-space:pre-wrap;">04.00 - 06.00 PM   Arrival at inzva and Teams Registration</p><p class="" style="white-space:pre-wrap;">06.00 - 08.00 PM   Opening Ceremony</p><p class="" style="white-space:pre-wrap;">08.00 - 10.00 PM   Turkish Programming Contest Welcome Dinner</p><p class="" style="white-space:pre-wrap;"><br></p><p class="" style="white-space:pre-wrap;"><strong>Saturday, September 14, 2019</strong>&nbsp;</p><p class="" style="white-space:pre-wrap;">08.00 - 09.00 AM    Breakfast at Beykoz Kundura</p><p class="" style="white-space:pre-wrap;">09.00 - 09.45  AM    Opening Ceremony</p><p class="" style="white-space:pre-wrap;">10.00 - 11.30 AM    Teams Photo Shootout</p><p class="" style="white-space:pre-wrap;">11.30 - 12.00 AM    Coffee Break				</p><p class="" style="white-space:pre-wrap;">12.00 - 06.00 PM    Technical Session</p><p class="" style="white-space:pre-wrap;">07.00 - 09.00 PM &nbsp; &nbsp;Dinner</p><p class="" style="white-space:pre-wrap;"><br><strong>Sunday, September 15, 2019</strong></p><p class="" style="white-space:pre-wrap;">08.00 - 08.45 AM   Breakfast</p><p class="" style="white-space:pre-wrap;">09.00 - 09.15 AM   Arrival at Contest Area(Beykoz Kundura)</p><p class="" style="white-space:pre-wrap;">10.00 - 03.00 PM   Turkish Programming Contest 2019 (5 hours)</p><p class="" style="white-space:pre-wrap;">04.00 - 05.30 PM   Awards and Closing Ceremony</p><p class="" style="white-space:pre-wrap;"><br></p><h3 style="white-space:pre-wrap;">VENUE</h3><p class="" style="white-space:pre-wrap;">Turkish Programming Contest 2019 will be held on September 13-15, 2019 at <a href="http://www.beykozkundura.com" target="_blank"><strong>Beykoz Kundura</strong></a> in Istanbul.</p><p class="" style="white-space:pre-wrap;">Located inside a historical factory building, we offer a quiet, peaceful and inspiring environment for all community members to work, stay and socialise.</p><p class="" style="white-space:pre-wrap;">We are located exactly here = <a href="http://www.inzva.com/contact" target="_blank"><strong>41.141310, 29.078505</strong></a></p><p class="" style="white-space:pre-wrap;"><a href="http://inzva.com/how-to-get-to-inzva" target="_blank"><strong>How to get to inzva?</strong></a><strong>﻿</strong><br></p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div><div class="sqs-block gallery-block sqs-block-gallery" data-block-json="&#123;&quot;hSize&quot;:null,&quot;floatDir&quot;:null,&quot;methodOption&quot;:&quot;transient&quot;,&quot;existingGallery&quot;:null,&quot;newWindow&quot;:false,&quot;aspect-ratio&quot;:&quot;standard&quot;,&quot;aspectRatio&quot;:null,&quot;auto-crop&quot;:true,&quot;blockAnimation&quot;:&quot;none&quot;,&quot;collectionId&quot;:&quot;5d2fad372c2fae00015f1a9b&quot;,&quot;design&quot;:&quot;grid&quot;,&quot;lightbox&quot;:true,&quot;lightboxTheme&quot;:&quot;dark&quot;,&quot;padding&quot;:15,&quot;show-meta&quot;:true,&quot;show-meta-basic&quot;:true,&quot;show-meta-only-title&quot;:false,&quot;show-meta-only-description&quot;:false,&quot;square-thumbs&quot;:true,&quot;thumbnails-per-row&quot;:2,&quot;vSize&quot;:null,&quot;transientGalleryId&quot;:&quot;5d2fad372c2fae00015f1a9b&quot;&#125;" data-block-type="8" data-sqsp-block="gallery" id="block-yui_3_17_2_1_1563405155508_70244"><div class="sqs-block-content">
+
+
+  
+
+  
+
+
+<div class="
+  sqs-gallery-container
+  sqs-gallery-block-grid
+  sqs-gallery-aspect-ratio-standard
+  sqs-gallery-thumbnails-per-row-2
+  
+  
+
+  
+    
+    
+  
+  sqs-gallery-block-show-meta
+  
+  
+
+  
+  
+
+  
+  block-animation-none
+  clear"
+  
+  
+>
+  <div class="sqs-gallery">
+    
+      
+
+        
+
+        
+
+        
+          
+            <div class="slide" data-type="image" data-animation-role="image">
+              <div class="margin-wrapper">
+                
+                <a
+                  
+                    data-title=""
+                    data-description=""
+                    data-lightbox-theme="dark"
+                    href="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405736639-Q7ACKRFFFFFCUG4CEZ9J/Lastik+I%CC%87s%CC%A7letme+1.jpg"
+                    role="button"
+                  
+                  
+                    aria-label=""
+                  
+                  class="
+                    image-slide-anchor
+                    
+                      js-gallery-lightbox-opener
+                    
+                    content-fill
+                  "
+                >
+                  
+                    <span class="v6-visually-hidden">View fullsize</span>
+                  
+                  <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405736639-Q7ACKRFFFFFCUG4CEZ9J/Lastik+I%CC%87s%CC%A7letme+1.jpg" alt="Lastik İşletme 1.jpg" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-grid" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405736639-Q7ACKRFFFFFCUG4CEZ9J/Lastik+I%CC%87s%CC%A7letme+1.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405736639-Q7ACKRFFFFFCUG4CEZ9J/Lastik+I%CC%87s%CC%A7letme+1.jpg" data-image-dimensions="1200x800" data-image-focal-point="0.5,0.5" alt="Lastik İşletme 1.jpg" data-load="false" data-image-id="5d2fada5f6095000011360ed" data-type="image" />
+                </a>
+                
+              </div>
+            </div>
+          
+
+          
+        
+
+      
+
+        
+
+        
+
+        
+          
+            <div class="slide" data-type="image" data-animation-role="image">
+              <div class="margin-wrapper">
+                
+                <a
+                  
+                    data-title=""
+                    data-description=""
+                    data-lightbox-theme="dark"
+                    href="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405737706-REK1CFETFC0IK8M3S2LV/LOF00108.jpg"
+                    role="button"
+                  
+                  
+                    aria-label=""
+                  
+                  class="
+                    image-slide-anchor
+                    
+                      js-gallery-lightbox-opener
+                    
+                    content-fill
+                  "
+                >
+                  
+                    <span class="v6-visually-hidden">View fullsize</span>
+                  
+                  <noscript><img src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405737706-REK1CFETFC0IK8M3S2LV/LOF00108.jpg" alt="LOF00108.jpg" /></noscript><img class="thumb-image" elementtiming="system-gallery-block-grid" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405737706-REK1CFETFC0IK8M3S2LV/LOF00108.jpg" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405737706-REK1CFETFC0IK8M3S2LV/LOF00108.jpg" data-image-dimensions="1200x800" data-image-focal-point="0.5,0.5" alt="LOF00108.jpg" data-load="false" data-image-id="5d2fada68413470001e67971" data-type="image" />
+                </a>
+                
+              </div>
+            </div>
+          
+
+          
+        
+
+      
+    
+  </div>
+
+  
+
+</div>
+
+
+
+
+<style type="text/css" id="design-grid-css">
+#block-yui_3_17_2_1_1563405155508_70244 .sqs-gallery-block-grid .sqs-gallery-design-grid { margin-right: -15px; }
+#block-yui_3_17_2_1_1563405155508_70244 .sqs-gallery-block-grid .sqs-gallery-design-grid-slide .margin-wrapper { margin-right: 15px; margin-bottom: 15px; }
+</style>
+
+
+
+</div></div><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text" id="block-yui_3_17_2_1_1563405155508_65707"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <p class="" style="white-space:pre-wrap;">If you have any questions, please feel free to send an email to <a href="mailto:contact@inzva.com"><span style="text-decoration:underline">contact@inzva.com</span></a>.<br><br>All participants have to abide by our <a href="http://www.inzva.com/code-of-conduct" target="_blank"><strong>CODE OF CONDUCT</strong></a><strong>.</strong></p><p class="" style="white-space:pre-wrap;">Good luck and have fun!</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1563360902516_93067" id="block-yui_3_17_2_1_1563360902516_93067"><div class="sqs-block-content">&nbsp;</div></div><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text" id="block-yui_3_17_2_1_1563360902516_93130"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <h3 style="text-align:center;white-space:pre-wrap;">ORGanısed by</h3>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div><div class="row sqs-row"><div class="col sqs-col-2 span-2"><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1563360902516_51868" id="block-yui_3_17_2_1_1563360902516_51868"><div class="sqs-block-content">&nbsp;</div></div></div><div class="col sqs-col-4 span-4"><div class="sqs-block image-block sqs-block-image" data-aspect-ratio="37.5" data-block-type="5" data-sqsp-block="image-classic" id="block-yui_3_17_2_1_1563360902516_48932"><div class="sqs-block-content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+  
+    <div
+        class="
+          image-block-outer-wrapper
+          layout-caption-below
+          design-layout-inline
+          combination-animation-none
+          individual-animation-none
+          individual-text-animation-none
+        "
+        data-test="image-block-inline-outer-wrapper"
+        data-sqsp-image-classic-block-layout="inline"
+    >
+
+      
+
+      
+        <figure
+            class="
+              sqs-block-image-figure
+              intrinsic
+            "
+            style="max-width:598px;"
+        >
+          
+        
+        
+
+        
+          
+            
+          <div
+              
+              
+              class="image-block-wrapper"
+              data-animation-role="image"
+              
+  
+
+          >
+            <div data-sqsp-image-classic-block-image-container class="sqs-image-shape-container-element
+              
+          
+        
+              has-aspect-ratio
+            " style="
+                position: relative;
+                
+                  padding-bottom:37.5%;
+                
+                overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);
+              "
+              >
+                
+                
+                
+                
+                
+                
+                
+                <img data-stretch="false" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361002514-JHHD107OOORUOYLVBSAW/inzva" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361002514-JHHD107OOORUOYLVBSAW/inzva" data-image-dimensions="598x282" data-image-focal-point="0.5,0.5" alt="inzva" data-load="false" elementtiming="system-image-block" data-sqsp-image-classic-block-image src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361002514-JHHD107OOORUOYLVBSAW/inzva" width="598" height="282" alt="" sizes="(max-width: 640px) 100vw, (max-width: 767px) 33.33333333333333vw, 33.33333333333333vw" style="display:block;object-fit: cover; width: 100%; height: 100%; object-position: 50% 50%" onload="this.classList.add(&quot;loaded&quot;)" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361002514-JHHD107OOORUOYLVBSAW/inzva?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361002514-JHHD107OOORUOYLVBSAW/inzva?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361002514-JHHD107OOORUOYLVBSAW/inzva?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361002514-JHHD107OOORUOYLVBSAW/inzva?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361002514-JHHD107OOORUOYLVBSAW/inzva?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361002514-JHHD107OOORUOYLVBSAW/inzva?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361002514-JHHD107OOORUOYLVBSAW/inzva?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+            </div>
+          </div>
+        
+          
+        
+
+        
+      
+        </figure>
+      
+
+    </div>
+  
+
+
+  
+
+
+</div></div></div><div class="col sqs-col-2 span-2"><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1563360902516_56276" id="block-yui_3_17_2_1_1563360902516_56276"><div class="sqs-block-content">&nbsp;</div></div></div></div><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text" id="block-yui_3_17_2_1_1563360902516_60994"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <h3 style="text-align:center;white-space:pre-wrap;">PARTNERED WITH</h3>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div><div class="row sqs-row"><div class="col sqs-col-1 span-1"><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1563360902516_70559" id="block-yui_3_17_2_1_1563360902516_70559"><div class="sqs-block-content">&nbsp;</div></div></div><div class="col sqs-col-3 span-3"><div class="sqs-block image-block sqs-block-image" data-aspect-ratio="64.95327102803739" data-block-type="5" data-sqsp-block="image-classic" id="block-yui_3_17_2_1_1563360902516_64590"><div class="sqs-block-content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+  
+    <div
+        class="
+          image-block-outer-wrapper
+          layout-caption-below
+          design-layout-inline
+          combination-animation-none
+          individual-animation-none
+          individual-text-animation-none
+        "
+        data-test="image-block-inline-outer-wrapper"
+        data-sqsp-image-classic-block-layout="inline"
+    >
+
+      
+
+      
+        <figure
+            class="
+              sqs-block-image-figure
+              intrinsic
+            "
+            style="max-width:506px;"
+        >
+          
+        
+        
+
+        
+          <a
+              data-sqsp-image-classic-block-image-link
+              class="
+                sqs-block-image-link
+                
+          
+        
+              "
+              href="https://icpc.baylor.edu/"
+              target="_blank"
+          >
+            
+          <div
+              
+              
+              class="image-block-wrapper"
+              data-animation-role="image"
+              
+  
+
+          >
+            <div data-sqsp-image-classic-block-image-container class="sqs-image-shape-container-element
+              
+          
+        
+              has-aspect-ratio
+            " style="
+                position: relative;
+                
+                  padding-bottom:64.9532699584961%;
+                
+                overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);
+              "
+              >
+                
+                
+                
+                
+                
+                
+                
+                <img data-stretch="false" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405415914-D5BPDKTC8HNT8IC5KUX1/ICPC+Foundation" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405415914-D5BPDKTC8HNT8IC5KUX1/ICPC+Foundation" data-image-dimensions="506x397" data-image-focal-point="0.5,0.5" alt="ICPC Foundation" data-load="false" elementtiming="system-image-block" data-sqsp-image-classic-block-image src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405415914-D5BPDKTC8HNT8IC5KUX1/ICPC+Foundation" width="506" height="397" alt="" sizes="(max-width: 640px) 100vw, (max-width: 767px) 25vw, 25vw" style="display:block;object-fit: cover; width: 100%; height: 100%; object-position: 50% 50%" onload="this.classList.add(&quot;loaded&quot;)" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405415914-D5BPDKTC8HNT8IC5KUX1/ICPC+Foundation?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405415914-D5BPDKTC8HNT8IC5KUX1/ICPC+Foundation?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405415914-D5BPDKTC8HNT8IC5KUX1/ICPC+Foundation?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405415914-D5BPDKTC8HNT8IC5KUX1/ICPC+Foundation?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405415914-D5BPDKTC8HNT8IC5KUX1/ICPC+Foundation?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405415914-D5BPDKTC8HNT8IC5KUX1/ICPC+Foundation?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563405415914-D5BPDKTC8HNT8IC5KUX1/ICPC+Foundation?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+            </div>
+          </div>
+        
+          </a>
+        
+
+        
+      
+        </figure>
+      
+
+    </div>
+  
+
+
+  
+
+
+</div></div><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block" data-aspect-ratio="10.280373831775702" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1563457960489_85681" id="block-yui_3_17_2_1_1563457960489_85681"><div class="sqs-block-content">&nbsp;</div></div></div><div class="col sqs-col-3 span-3"><div class="sqs-block image-block sqs-block-image" data-block-type="5" data-sqsp-block="image-classic" id="block-yui_3_17_2_1_1563360902516_67881"><div class="sqs-block-content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+  
+    <div
+        class="
+          image-block-outer-wrapper
+          layout-caption-below
+          design-layout-inline
+          combination-animation-none
+          individual-animation-none
+          individual-text-animation-none
+        "
+        data-test="image-block-inline-outer-wrapper"
+        data-sqsp-image-classic-block-layout="inline"
+    >
+
+      
+
+      
+        <figure
+            class="
+              sqs-block-image-figure
+              intrinsic
+            "
+            style="max-width:554px;"
+        >
+          
+        
+        
+
+        
+          <a
+              data-sqsp-image-classic-block-image-link
+              class="
+                sqs-block-image-link
+                
+          
+        
+              "
+              href="https://www.metu.edu.tr/"
+              target="_blank"
+          >
+            
+          <div
+              
+              
+              class="image-block-wrapper"
+              data-animation-role="image"
+              
+  
+
+          >
+            <div data-sqsp-image-classic-block-image-container class="sqs-image-shape-container-element
+              
+          
+        
+              has-aspect-ratio
+            " style="
+                position: relative;
+                
+                  padding-bottom:43.682308197021484%;
+                
+                overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);
+              "
+              >
+                
+                
+                
+                
+                
+                
+                
+                <img data-stretch="false" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361057321-F4QS733Q41LE09WP557G/METU" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361057321-F4QS733Q41LE09WP557G/METU" data-image-dimensions="554x242" data-image-focal-point="0.5,0.5" alt="METU" data-load="false" elementtiming="system-image-block" data-sqsp-image-classic-block-image src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361057321-F4QS733Q41LE09WP557G/METU" width="554" height="242" alt="" sizes="(max-width: 640px) 100vw, (max-width: 767px) 25vw, 25vw" style="display:block;object-fit: cover; width: 100%; height: 100%; object-position: 50% 50%" onload="this.classList.add(&quot;loaded&quot;)" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361057321-F4QS733Q41LE09WP557G/METU?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361057321-F4QS733Q41LE09WP557G/METU?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361057321-F4QS733Q41LE09WP557G/METU?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361057321-F4QS733Q41LE09WP557G/METU?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361057321-F4QS733Q41LE09WP557G/METU?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361057321-F4QS733Q41LE09WP557G/METU?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1563361057321-F4QS733Q41LE09WP557G/METU?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+            </div>
+          </div>
+        
+          </a>
+        
+
+        
+      
+        </figure>
+      
+
+    </div>
+  
+
+
+  
+
+
+</div></div></div><div class="col sqs-col-1 span-1"><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1563360902516_78104" id="block-yui_3_17_2_1_1563360902516_78104"><div class="sqs-block-content">&nbsp;</div></div></div></div></div><div class="col sqs-col-2 span-2"><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="567d493b27eaff90c0da" id="block-567d493b27eaff90c0da"><div class="sqs-block-content">&nbsp;</div></div></div></div></div>
+        </div><!--
+        -->
+        
+      </main>
+
+      <div id="preFooter">
+        <div class="pre-footer-inner">
+          <div class="sqs-layout sqs-grid-12 columns-12" data-layout-label="Pre-Footer Content" data-type="block-field" data-updated-on="1770724354979" id="preFooterBlocks"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block newsletter-block sqs-block-newsletter" data-block-type="51" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" data-sqsp-block="newsletter" id="block-yui_3_17_2_1_1524678656840_3991"><div class="sqs-block-content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+<div class="newsletter-form-wrapper
+   newsletter-form-show-name
+  newsletter-form-wrapper--layoutFloat
+  newsletter-form-wrapper--alignCenter
+  
+  "
+  >
+  <form
+     class="newsletter-form"
+     data-form-id="5ae0bfc8f950b7934e5b7991"
+     
+     autocomplete="on"
+     method="POST"
+     novalidate
+     onsubmit="return (function (form) {
+    Y.use('squarespace-form-submit', 'node', function usingFormSubmit(Y) {
+      (new Y.Squarespace.FormSubmit(form)).submit({
+        formId: '5ae0bfc8f950b7934e5b7991',
+        collectionId: '',
+        objectName: 'preFooterBlocks'
+      });
+    });
+    return false;
+  })(this);">
+    <header class="newsletter-form-header">
+      <h2 class="newsletter-form-header-title">Subscribe to our newsletter</h2>
+      <div class="newsletter-form-header-description"><p>Sign up to inzva mailing list to be kept up to date with news, events and more. </p></div>
+    </header>
+    <div class="newsletter-form-body">
+      <div class="newsletter-form-fields-wrapper form-fields" style="vertical-align: middle;">
+        
+          
+            
+          
+            
+              
+              
+              <fieldset id="name-yui_3_17_2_1_1524678656840_3997" class="newsletter-form-name-fieldset form-item fields name required" style="vertical-align: bottom;">
+                
+                  
+                <div class="newsletter-form-field-wrapper field first-name">
+                  <label class="newsletter-form-field-label title">First Name</label>
+                  <input class="newsletter-form-field-element field-element field-control" name="fname" x-autocompletetype="given-name" type="text" spellcheck="false" placeholder="First Name" maxlength="30" data-title="First" />
+                </div>
+              
+                  
+                <div class="newsletter-form-field-wrapper field last-name">
+                  <label class="newsletter-form-field-label title">Last Name</label>
+                  <input class="newsletter-form-field-element field-element field-control" name="lname" x-autocompletetype="surname" type="text" spellcheck="false" placeholder="Last Name" maxlength="30" data-title="Last" />
+                </div>
+              
+                
+              </fieldset>
+            
+          
+        
+        
+          
+            <div id="email-yui_3_17_2_1_1524678656840_3996" class="newsletter-form-field-wrapper form-item field email required" style="vertical-align: bottom;">
+              <label class="newsletter-form-field-label title" for="email-yui_3_17_2_1_1524678656840_3996-field">Email Address</label>
+              <input id="email-yui_3_17_2_1_1524678656840_3996-field" class="newsletter-form-field-element field-element" name="email" x-autocompletetype="email" autocomplete="email" type="email" spellcheck="false" placeholder="Email Address" />
+            </div>
+          
+        
+          
+        
+      </div>
+      <div data-animation-role="button" class="newsletter-form-button-wrapper submit-wrapper" style="vertical-align: middle;">
+        <button
+          class="
+            newsletter-form-button
+            sqs-system-button
+            sqs-editable-button-layout
+            sqs-editable-button-style
+            sqs-editable-button-shape
+            sqs-button-element--primary
+          "
+          type="submit"
+          value="Sign Up"
+        >
+          <span class="newsletter-form-spinner sqs-spin light large"></span>
+          <span class="newsletter-form-button-label">Sign Up</span>
+          <span class="newsletter-form-button-icon"></span>
+        </button>
+      </div>
+      
+        
+        <div class="captcha-container sqs-form-rendered
+          align-left
+          
+          
+          "
+          data-theme="light"
+        ></div>
+        
+      
+    </div>
+    <div class="newsletter-form-footnote"><p>We respect your privacy. Your details will not be shared with any third parties and you can unsubscribe at any time.</p></div>
+    <div class="hidden form-submission-text"><p>Thank you! Stay tuned for hacker driven activities.</p></div>
+    <div class="hidden form-submission-html" data-submission-html=""></div>
+  </form>
+</div>
+</div></div></div></div></div>
+        </div>
+      </div>
+
+      <footer id="footer" role="contentinfo">
+        <div class="footer-inner">
+          <div class="nav-wrapper back-to-top-nav"><nav><div class="back-to-top"><a href="#header">Back to Top</a></div></nav></div>
+          
+
+
+          <div id="siteInfo"><span class="site-address">inzva, Yalıköy, Süreyya İlmen Cad.  No:1/1 34820 Beykoz, istanbul, Turkey</span><a href="mailto:contact@inzva.com" class="site-email"><span>contact@inzva.com</span></a></div>
+          <div class="sqs-layout sqs-grid-12 columns-12" data-layout-label="Footer Content" data-type="block-field" data-updated-on="1770724366207" id="footerBlocks"><div class="row sqs-row"><div class="col sqs-col-12 span-12"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" data-sqsp-block="text" id="block-yui_3_17_2_1_1551210400796_304903"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <p style="text-align:center;white-space:pre-wrap;" class=""><a href="http://www.inzva.com/code-of-conduct">Code of Conduct</a></p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+</div></div><div class="sqs-block website-component-block sqs-block-website-component sqs-block-socialaccountlinks social-account-links-block social-account-links-v2-block" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.socialLinks/7e8a8aa8-b578-4fac-a342-60ec87f8a280_660/website.components.socialLinks.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.socialLinks/7e8a8aa8-b578-4fac-a342-60ec87f8a280_660/website.components.socialLinks.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.socialLinks" data-sqsp-block="social-links" data-website-component-id="yui_3_17_2_2_1510238695472_6034" id="block-yui_3_17_2_2_1510238695472_6034"><div class="sqs-block-content">
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="sqs-block-socialaccountlinks-content">
+  <div class="sqs-svg-icon--outer social-icon-alignment-center social-icons-color-white social-icons-size-small social-icons-style-regular ">
+    <style>
+      
+      #block-yui_3_17_2_2_1510238695472_6034 {
+        --social-icons-justify-content: center;
+        --social-icons-dimension: 20px;--social-icons-gap: 12px;
+        
+      }
+
+      
+      #block-yui_3_17_2_2_1510238695472_6034 .sqs-svg-icon--wrapper {
+        --si-border-radius: 0;--si-scale: 2;--si-box-shadow: none;--si-fill-icon: var(--si-primary);--si-fill-icon-fade: var(--si-primary-faded);--si-fill-icon-hover: var(--si-primary);--si-fill-mask: transparent;--si-fill-mask-fade: transparent;--si-fill-mask-hover: transparent;--si-bg: transparent;--si-bg-fade: transparent;--si-bg-hover: transparent;
+      }
+
+      
+      #block-yui_3_17_2_2_1510238695472_6034 .sqs-svg-icon--list {
+        justify-content: var(--social-icons-justify-content, center);
+        column-gap: var(--social-icons-gap, 12px);
+        row-gap: var(--social-icons-gap, 12px);
+      }
+      #block-yui_3_17_2_2_1510238695472_6034 .sqs-svg-icon--wrapper {
+        width: var(--social-icons-dimension, 20px);
+        height: var(--social-icons-dimension, 20px);
+        margin: 0;
+        border: none; 
+        background-color: var(--si-bg, transparent);
+        box-shadow: var(--si-box-shadow, none);
+        border-radius: var(--si-border-radius, 0);
+      }
+      #block-yui_3_17_2_2_1510238695472_6034 .sqs-svg-icon--wrapper > div {
+        transform: scale(var(--si-scale, 1));
+      }
+      #block-yui_3_17_2_2_1510238695472_6034 .sqs-use--icon {
+        fill: var(--si-fill-icon, transparent);
+      }
+      #block-yui_3_17_2_2_1510238695472_6034 .sqs-use--mask {
+        fill: var(--si-fill-mask, transparent);
+      }
+      #block-yui_3_17_2_2_1510238695472_6034 .sqs-svg-icon--list:hover .sqs-svg-icon--wrapper {
+        background-color: var(--si-bg-fade, var(--si-bg, transparent));
+      }
+      #block-yui_3_17_2_2_1510238695472_6034 .sqs-svg-icon--list:hover .sqs-svg-icon--wrapper .sqs-use--icon {
+        fill: var(--si-fill-icon-fade, var(--si-fill-icon, transparent));
+      }
+      #block-yui_3_17_2_2_1510238695472_6034 .sqs-svg-icon--list:hover .sqs-svg-icon--wrapper .sqs-use--mask {
+        fill: var(--si-fill-mask-fade, var(--si-fill-mask, transparent));
+      }
+      #block-yui_3_17_2_2_1510238695472_6034 .sqs-svg-icon--list:hover .sqs-svg-icon--wrapper:hover {
+        background-color: var(--si-bg-hover, var(--si-bg, transparent));
+      }
+      #block-yui_3_17_2_2_1510238695472_6034 .sqs-svg-icon--list:hover .sqs-svg-icon--wrapper:hover .sqs-use--icon {
+        fill: var(--si-fill-icon-hover, var(--si-fill-icon, transparent));
+      }
+      #block-yui_3_17_2_2_1510238695472_6034 .sqs-svg-icon--list:hover .sqs-svg-icon--wrapper:hover .sqs-use--mask {
+        fill: var(--si-fill-mask-hover, var(--si-fill-mask, transparent));
+      }
+    </style>
+    <nav class="sqs-svg-icon--list">
+      
+        
+          <a
+            href="http://github.com/inzva"
+            target="_blank"
+            class="sqs-svg-icon--wrapper github-unauth"
+            aria-label="GitHub"
+          >
+            <div>
+              <svg class="sqs-svg-icon--social" viewBox="0 0 64 64">
+                <use class="sqs-use--icon" xlink:href="https://inzva.com/universal/svg/social-accounts.svg#github-unauth-icon"></use>
+                <use class="sqs-use--mask" xlink:href="https://inzva.com/universal/svg/social-accounts.svg#github-unauth-mask"></use>
+              </svg>
+            </div>
+          </a>
+        
+      
+        
+          <a
+            href="https://www.youtube.com/channel/UC0gRV-hR7cnmaPenWcJiC3w"
+            target="_blank"
+            class="sqs-svg-icon--wrapper youtube"
+            aria-label="inzva team"
+          >
+            <div>
+              <svg class="sqs-svg-icon--social" viewBox="0 0 64 64">
+                <use class="sqs-use--icon" xlink:href="https://inzva.com/universal/svg/social-accounts.svg#youtube-icon"></use>
+                <use class="sqs-use--mask" xlink:href="https://inzva.com/universal/svg/social-accounts.svg#youtube-mask"></use>
+              </svg>
+            </div>
+          </a>
+        
+      
+        
+          <a
+            href="http://instagram.com/inzva.space"
+            target="_blank"
+            class="sqs-svg-icon--wrapper instagram-unauth"
+            aria-label="Instagram"
+          >
+            <div>
+              <svg class="sqs-svg-icon--social" viewBox="0 0 64 64">
+                <use class="sqs-use--icon" xlink:href="https://inzva.com/universal/svg/social-accounts.svg#instagram-unauth-icon"></use>
+                <use class="sqs-use--mask" xlink:href="https://inzva.com/universal/svg/social-accounts.svg#instagram-unauth-mask"></use>
+              </svg>
+            </div>
+          </a>
+        
+      
+        
+          <a
+            href="http://%20inzva%20|%20LinkedIntr.linkedin.com/company/inzva"
+            target="_blank"
+            class="sqs-svg-icon--wrapper linkedin-unauth"
+            aria-label="LinkedIn"
+          >
+            <div>
+              <svg class="sqs-svg-icon--social" viewBox="0 0 64 64">
+                <use class="sqs-use--icon" xlink:href="https://inzva.com/universal/svg/social-accounts.svg#linkedin-unauth-icon"></use>
+                <use class="sqs-use--mask" xlink:href="https://inzva.com/universal/svg/social-accounts.svg#linkedin-unauth-mask"></use>
+              </svg>
+            </div>
+          </a>
+        
+      
+        
+      
+        
+      
+        
+          <a
+            href=""
+            target="_blank"
+            class="sqs-svg-icon--wrapper dropbox2017"
+            aria-label="inzva hackerspace"
+          >
+            <div>
+              <svg class="sqs-svg-icon--social" viewBox="0 0 64 64">
+                <use class="sqs-use--icon" xlink:href="https://inzva.com/universal/svg/social-accounts.svg#dropbox2017-icon"></use>
+                <use class="sqs-use--mask" xlink:href="https://inzva.com/universal/svg/social-accounts.svg#dropbox2017-mask"></use>
+              </svg>
+            </div>
+          </a>
+        
+      
+        
+      
+    </nav>
+  </div>
+  
+    
+<style id="container-styles">#block-yui_3_17_2_2_1510238695472_6034 {
+    
+    
+    
+  }
+
+  #block-yui_3_17_2_2_1510238695472_6034 .sqs-block-socialaccountlinks-content {
+    
+    }
+
+  #block-yui_3_17_2_2_1510238695472_6034 {
+      mix-blend-mode: var(--tweak-social-links-block-blend);
+      border-radius: var(--tweak-social-links-block-radius);
+  }
+
+  
+  
+
+
+
+  
+  
+
+  
+</style>
+
+<style id="override-container-styles">
+    @media screen and (max-width: 767px) {
+          
+            
+
+#block-yui_3_17_2_2_1510238695472_6034 {
+            
+            }
+        }
+    
+  
+    @media screen and (max-width: 767px) {
+          #block-yui_3_17_2_2_1510238695472_6034 .sqs-block-socialaccountlinks-content {
+            
+            }
+        }
+    
+  @media screen and (max-width: 767px) {
+          
+          
+
+          
+          
+          
+        }</style>
+
+    <style class="transform-overrides-vars">
+  
+</style>
+
+    
+
+
+
+  
+</div>
+</div></div><div class="row sqs-row"><div class="col sqs-col-1 span-1"><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1551210400796_291665" id="block-yui_3_17_2_1_1551210400796_291665"><div class="sqs-block-content">&nbsp;</div></div></div><div class="col sqs-col-10 span-10"><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" data-sqsp-block="text" id="block-yui_3_17_2_1_1551210400796_291009"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <p style="text-align:center;white-space:pre-wrap;" class=""><em>inzva is supported by</em><a href="https://bev.foundation" target="_blank"><em> </em><span style="text-decoration:underline"><strong>BEV Foundation</strong></span></a><em>, an education foundation for the digital native generation which aims to build communities that foster peer-learning and encourage mastery through one-to-one mentorship.</em></p><p style="text-align:center;white-space:pre-wrap;" class=""><a href="mailto:contact@inzva.com" target="">contact@inzva.com</a></p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+</div></div></div><div class="col sqs-col-1 span-1"><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1551210400796_293490" id="block-yui_3_17_2_1_1551210400796_293490"><div class="sqs-block-content">&nbsp;</div></div></div></div><div class="row sqs-row"><div class="col sqs-col-5 span-5"><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1543146433678_12915" id="block-yui_3_17_2_1_1543146433678_12915"><div class="sqs-block-content">&nbsp;</div></div></div><div class="col sqs-col-7 span-7"><div class="row sqs-row"><div class="col sqs-col-2 span-2"><div class="sqs-block image-block sqs-block-image" data-aspect-ratio="30.456852791878177" data-block-type="5" data-sqsp-block="image-classic" id="block-yui_3_17_2_39_1487250484549_4531"><div class="sqs-block-content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+  
+    <div
+        class="
+          image-block-outer-wrapper
+          layout-caption-hidden
+          design-layout-inline
+          combination-animation-none
+          individual-animation-none
+          individual-text-animation-none
+        "
+        data-test="image-block-inline-outer-wrapper"
+        data-sqsp-image-classic-block-layout="inline"
+    >
+
+      
+
+      
+        <figure
+            class="
+              sqs-block-image-figure
+              intrinsic
+            "
+            style="max-width:591px;"
+        >
+          
+        
+        
+
+        
+          <a
+              data-sqsp-image-classic-block-image-link
+              class="
+                sqs-block-image-link
+                
+          
+        
+              "
+              href="https://bev.foundation"
+              target="_blank"
+          >
+            
+          <div
+              
+              
+              class="image-block-wrapper"
+              data-animation-role="image"
+              
+  
+
+          >
+            <div data-sqsp-image-classic-block-image-container class="sqs-image-shape-container-element
+              
+          
+        
+              has-aspect-ratio
+            " style="
+                position: relative;
+                
+                  padding-bottom:30.456851959228516%;
+                
+                overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);
+              "
+              >
+                
+                
+                
+                
+                
+                
+                
+                <img data-stretch="false" data-src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1494565280848-0ODJ9E1AT6KB0LBMDCM4/image-asset.png" data-image="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1494565280848-0ODJ9E1AT6KB0LBMDCM4/image-asset.png" data-image-dimensions="591x183" data-image-focal-point="0.5,0.5" alt="" data-load="false" elementtiming="system-image-block" data-sqsp-image-classic-block-image src="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1494565280848-0ODJ9E1AT6KB0LBMDCM4/image-asset.png" width="591" height="183" alt="" sizes="(max-width: 640px) 100vw, (max-width: 767px) 16.666666666666664vw, 16.666666666666664vw" style="display:block;object-fit: cover; width: 100%; height: 100%; object-position: 50% 50%" onload="this.classList.add(&quot;loaded&quot;)" srcset="https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1494565280848-0ODJ9E1AT6KB0LBMDCM4/image-asset.png?format=100w 100w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1494565280848-0ODJ9E1AT6KB0LBMDCM4/image-asset.png?format=300w 300w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1494565280848-0ODJ9E1AT6KB0LBMDCM4/image-asset.png?format=500w 500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1494565280848-0ODJ9E1AT6KB0LBMDCM4/image-asset.png?format=750w 750w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1494565280848-0ODJ9E1AT6KB0LBMDCM4/image-asset.png?format=1000w 1000w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1494565280848-0ODJ9E1AT6KB0LBMDCM4/image-asset.png?format=1500w 1500w, https://images.squarespace-cdn.com/content/v1/58a59506414fb5112de476f0/1494565280848-0ODJ9E1AT6KB0LBMDCM4/image-asset.png?format=2500w 2500w" loading="lazy" decoding="async" data-loader="sqs">
+
+            </div>
+          </div>
+        
+          </a>
+        
+
+        
+      
+        </figure>
+      
+
+    </div>
+  
+
+
+  
+
+
+</div></div></div><div class="col sqs-col-5 span-5"><div class="sqs-block website-component-block sqs-block-website-component sqs-block-spacer spacer-block sized vsize-1" data-block-css="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.styles.css&quot;]" data-block-scripts="[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.spacer/179b8ac0-e8f3-474e-94b3-4865bebce923_1205/website.components.spacer.visitor.js&quot;]" data-block-type="1337" data-definition-name="website.components.spacer" data-website-component-id="yui_3_17_2_1_1543146433678_13887" id="block-yui_3_17_2_1_1543146433678_13887"><div class="sqs-block-content">&nbsp;</div></div></div></div></div></div><div class="sqs-block html-block sqs-block-html" data-block-type="2" data-border-radii="&#123;&quot;topLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;topRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomLeft&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;,&quot;bottomRight&quot;:&#123;&quot;unit&quot;:&quot;px&quot;,&quot;value&quot;:0.0&#125;&#125;" data-sqsp-block="text" id="block-yui_3_17_2_5_1506193188288_7147"><div class="sqs-block-content">
+
+<div class="sqs-html-content" data-sqsp-text-block-content>
+  <p style="text-align:center;white-space:pre-wrap;" class="">©2026 inzva. All Rights Reserved.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+</div></div></div></div></div>
+        </div>
+      </footer>
+
+    </div>
+
+    
+    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" style="display:none" data-usage="social-icons-svg"><symbol id="github-unauth-icon" viewBox="0 0 64 64"><path d="M32,16c-8.8,0-16,7.2-16,16c0,7.1,4.6,13.1,10.9,15.2 c0.8,0.1,1.1-0.3,1.1-0.8c0-0.4,0-1.4,0-2.7c-4.5,1-5.4-2.1-5.4-2.1c-0.7-1.8-1.8-2.3-1.8-2.3c-1.5-1,0.1-1,0.1-1 c1.6,0.1,2.5,1.6,2.5,1.6c1.4,2.4,3.7,1.7,4.7,1.3c0.1-1,0.6-1.7,1-2.1c-3.6-0.4-7.3-1.8-7.3-7.9c0-1.7,0.6-3.2,1.6-4.3 c-0.2-0.4-0.7-2,0.2-4.2c0,0,1.3-0.4,4.4,1.6c1.3-0.4,2.6-0.5,4-0.5c1.4,0,2.7,0.2,4,0.5c3.1-2.1,4.4-1.6,4.4-1.6 c0.9,2.2,0.3,3.8,0.2,4.2c1,1.1,1.6,2.5,1.6,4.3c0,6.1-3.7,7.5-7.3,7.9c0.6,0.5,1.1,1.5,1.1,3c0,2.1,0,3.9,0,4.4 c0,0.4,0.3,0.9,1.1,0.8C43.4,45.1,48,39.1,48,32C48,23.2,40.8,16,32,16z"/></symbol><symbol id="github-unauth-mask" viewBox="0 0 64 64"><path d="M0,0v64h64V0H0z M37.1,47.2c-0.8,0.2-1.1-0.3-1.1-0.8c0-0.5,0-2.3,0-4.4c0-1.5-0.5-2.5-1.1-3 c3.6-0.4,7.3-1.7,7.3-7.9c0-1.7-0.6-3.2-1.6-4.3c0.2-0.4,0.7-2-0.2-4.2c0,0-1.3-0.4-4.4,1.6c-1.3-0.4-2.6-0.5-4-0.5 c-1.4,0-2.7,0.2-4,0.5c-3.1-2.1-4.4-1.6-4.4-1.6c-0.9,2.2-0.3,3.8-0.2,4.2c-1,1.1-1.6,2.5-1.6,4.3c0,6.1,3.7,7.5,7.3,7.9 c-0.5,0.4-0.9,1.1-1,2.1c-0.9,0.4-3.2,1.1-4.7-1.3c0,0-0.8-1.5-2.5-1.6c0,0-1.6,0-0.1,1c0,0,1,0.5,1.8,2.3c0,0,0.9,3.1,5.4,2.1 c0,1.3,0,2.3,0,2.7c0,0.4-0.3,0.9-1.1,0.8C20.6,45.1,16,39.1,16,32c0-8.8,7.2-16,16-16c8.8,0,16,7.2,16,16 C48,39.1,43.4,45.1,37.1,47.2z"/></symbol><symbol id="youtube-icon" viewBox="0 0 64 64"><path d="M46.7,26c0,0-0.3-2.1-1.2-3c-1.1-1.2-2.4-1.2-3-1.3C38.3,21.4,32,21.4,32,21.4h0 c0,0-6.3,0-10.5,0.3c-0.6,0.1-1.9,0.1-3,1.3c-0.9,0.9-1.2,3-1.2,3S17,28.4,17,30.9v2.3c0,2.4,0.3,4.9,0.3,4.9s0.3,2.1,1.2,3 c1.1,1.2,2.6,1.2,3.3,1.3c2.4,0.2,10.2,0.3,10.2,0.3s6.3,0,10.5-0.3c0.6-0.1,1.9-0.1,3-1.3c0.9-0.9,1.2-3,1.2-3s0.3-2.4,0.3-4.9 v-2.3C47,28.4,46.7,26,46.7,26z M28.9,35.9l0-8.4l8.1,4.2L28.9,35.9z"/></symbol><symbol id="youtube-mask" viewBox="0 0 64 64"><path d="M0,0v64h64V0H0z M47,33.1c0,2.4-0.3,4.9-0.3,4.9s-0.3,2.1-1.2,3c-1.1,1.2-2.4,1.2-3,1.3 C38.3,42.5,32,42.6,32,42.6s-7.8-0.1-10.2-0.3c-0.7-0.1-2.2-0.1-3.3-1.3c-0.9-0.9-1.2-3-1.2-3S17,35.6,17,33.1v-2.3 c0-2.4,0.3-4.9,0.3-4.9s0.3-2.1,1.2-3c1.1-1.2,2.4-1.2,3-1.3c4.2-0.3,10.5-0.3,10.5-0.3h0c0,0,6.3,0,10.5,0.3c0.6,0.1,1.9,0.1,3,1.3 c0.9,0.9,1.2,3,1.2,3s0.3,2.4,0.3,4.9V33.1z M28.9,35.9l8.1-4.2l-8.1-4.2L28.9,35.9z"/></symbol><symbol id="instagram-unauth-icon" viewBox="0 0 64 64"><path d="M46.91,25.816c-0.073-1.597-0.326-2.687-0.697-3.641c-0.383-0.986-0.896-1.823-1.73-2.657c-0.834-0.834-1.67-1.347-2.657-1.73c-0.954-0.371-2.045-0.624-3.641-0.697C36.585,17.017,36.074,17,32,17s-4.585,0.017-6.184,0.09c-1.597,0.073-2.687,0.326-3.641,0.697c-0.986,0.383-1.823,0.896-2.657,1.73c-0.834,0.834-1.347,1.67-1.73,2.657c-0.371,0.954-0.624,2.045-0.697,3.641C17.017,27.415,17,27.926,17,32c0,4.074,0.017,4.585,0.09,6.184c0.073,1.597,0.326,2.687,0.697,3.641c0.383,0.986,0.896,1.823,1.73,2.657c0.834,0.834,1.67,1.347,2.657,1.73c0.954,0.371,2.045,0.624,3.641,0.697C27.415,46.983,27.926,47,32,47s4.585-0.017,6.184-0.09c1.597-0.073,2.687-0.326,3.641-0.697c0.986-0.383,1.823-0.896,2.657-1.73c0.834-0.834,1.347-1.67,1.73-2.657c0.371-0.954,0.624-2.045,0.697-3.641C46.983,36.585,47,36.074,47,32S46.983,27.415,46.91,25.816z M44.21,38.061c-0.067,1.462-0.311,2.257-0.516,2.785c-0.272,0.7-0.597,1.2-1.122,1.725c-0.525,0.525-1.025,0.85-1.725,1.122c-0.529,0.205-1.323,0.45-2.785,0.516c-1.581,0.072-2.056,0.087-6.061,0.087s-4.48-0.015-6.061-0.087c-1.462-0.067-2.257-0.311-2.785-0.516c-0.7-0.272-1.2-0.597-1.725-1.122c-0.525-0.525-0.85-1.025-1.122-1.725c-0.205-0.529-0.45-1.323-0.516-2.785c-0.072-1.582-0.087-2.056-0.087-6.061s0.015-4.48,0.087-6.061c0.067-1.462,0.311-2.257,0.516-2.785c0.272-0.7,0.597-1.2,1.122-1.725c0.525-0.525,1.025-0.85,1.725-1.122c0.529-0.205,1.323-0.45,2.785-0.516c1.582-0.072,2.056-0.087,6.061-0.087s4.48,0.015,6.061,0.087c1.462,0.067,2.257,0.311,2.785,0.516c0.7,0.272,1.2,0.597,1.725,1.122c0.525,0.525,0.85,1.025,1.122,1.725c0.205,0.529,0.45,1.323,0.516,2.785c0.072,1.582,0.087,2.056,0.087,6.061S44.282,36.48,44.21,38.061z M32,24.297c-4.254,0-7.703,3.449-7.703,7.703c0,4.254,3.449,7.703,7.703,7.703c4.254,0,7.703-3.449,7.703-7.703C39.703,27.746,36.254,24.297,32,24.297z M32,37c-2.761,0-5-2.239-5-5c0-2.761,2.239-5,5-5s5,2.239,5,5C37,34.761,34.761,37,32,37z M40.007,22.193c-0.994,0-1.8,0.806-1.8,1.8c0,0.994,0.806,1.8,1.8,1.8c0.994,0,1.8-0.806,1.8-1.8C41.807,22.999,41.001,22.193,40.007,22.193z"/></symbol><symbol id="instagram-unauth-mask" viewBox="0 0 64 64"><path d="M43.693,23.153c-0.272-0.7-0.597-1.2-1.122-1.725c-0.525-0.525-1.025-0.85-1.725-1.122c-0.529-0.205-1.323-0.45-2.785-0.517c-1.582-0.072-2.056-0.087-6.061-0.087s-4.48,0.015-6.061,0.087c-1.462,0.067-2.257,0.311-2.785,0.517c-0.7,0.272-1.2,0.597-1.725,1.122c-0.525,0.525-0.85,1.025-1.122,1.725c-0.205,0.529-0.45,1.323-0.516,2.785c-0.072,1.582-0.087,2.056-0.087,6.061s0.015,4.48,0.087,6.061c0.067,1.462,0.311,2.257,0.516,2.785c0.272,0.7,0.597,1.2,1.122,1.725s1.025,0.85,1.725,1.122c0.529,0.205,1.323,0.45,2.785,0.516c1.581,0.072,2.056,0.087,6.061,0.087s4.48-0.015,6.061-0.087c1.462-0.067,2.257-0.311,2.785-0.516c0.7-0.272,1.2-0.597,1.725-1.122s0.85-1.025,1.122-1.725c0.205-0.529,0.45-1.323,0.516-2.785c0.072-1.582,0.087-2.056,0.087-6.061s-0.015-4.48-0.087-6.061C44.143,24.476,43.899,23.682,43.693,23.153z M32,39.703c-4.254,0-7.703-3.449-7.703-7.703s3.449-7.703,7.703-7.703s7.703,3.449,7.703,7.703S36.254,39.703,32,39.703z M40.007,25.793c-0.994,0-1.8-0.806-1.8-1.8c0-0.994,0.806-1.8,1.8-1.8c0.994,0,1.8,0.806,1.8,1.8C41.807,24.987,41.001,25.793,40.007,25.793z M0,0v64h64V0H0z M46.91,38.184c-0.073,1.597-0.326,2.687-0.697,3.641c-0.383,0.986-0.896,1.823-1.73,2.657c-0.834,0.834-1.67,1.347-2.657,1.73c-0.954,0.371-2.044,0.624-3.641,0.697C36.585,46.983,36.074,47,32,47s-4.585-0.017-6.184-0.09c-1.597-0.073-2.687-0.326-3.641-0.697c-0.986-0.383-1.823-0.896-2.657-1.73c-0.834-0.834-1.347-1.67-1.73-2.657c-0.371-0.954-0.624-2.044-0.697-3.641C17.017,36.585,17,36.074,17,32c0-4.074,0.017-4.585,0.09-6.185c0.073-1.597,0.326-2.687,0.697-3.641c0.383-0.986,0.896-1.823,1.73-2.657c0.834-0.834,1.67-1.347,2.657-1.73c0.954-0.371,2.045-0.624,3.641-0.697C27.415,17.017,27.926,17,32,17s4.585,0.017,6.184,0.09c1.597,0.073,2.687,0.326,3.641,0.697c0.986,0.383,1.823,0.896,2.657,1.73c0.834,0.834,1.347,1.67,1.73,2.657c0.371,0.954,0.624,2.044,0.697,3.641C46.983,27.415,47,27.926,47,32C47,36.074,46.983,36.585,46.91,38.184z M32,27c-2.761,0-5,2.239-5,5s2.239,5,5,5s5-2.239,5-5S34.761,27,32,27z"/></symbol><symbol id="linkedin-unauth-icon" viewBox="0 0 64 64"><path d="M20.4,44h5.4V26.6h-5.4V44z M23.1,18c-1.7,0-3.1,1.4-3.1,3.1c0,1.7,1.4,3.1,3.1,3.1 c1.7,0,3.1-1.4,3.1-3.1C26.2,19.4,24.8,18,23.1,18z M39.5,26.2c-2.6,0-4.4,1.4-5.1,2.8h-0.1v-2.4h-5.2V44h5.4v-8.6 c0-2.3,0.4-4.5,3.2-4.5c2.8,0,2.8,2.6,2.8,4.6V44H46v-9.5C46,29.8,45,26.2,39.5,26.2z"/></symbol><symbol id="linkedin-unauth-mask" viewBox="0 0 64 64"><path d="M0,0v64h64V0H0z M25.8,44h-5.4V26.6h5.4V44z M23.1,24.3c-1.7,0-3.1-1.4-3.1-3.1c0-1.7,1.4-3.1,3.1-3.1 c1.7,0,3.1,1.4,3.1,3.1C26.2,22.9,24.8,24.3,23.1,24.3z M46,44h-5.4v-8.4c0-2,0-4.6-2.8-4.6c-2.8,0-3.2,2.2-3.2,4.5V44h-5.4V26.6 h5.2V29h0.1c0.7-1.4,2.5-2.8,5.1-2.8c5.5,0,6.5,3.6,6.5,8.3V44z"/></symbol></svg>
+
+  </body>
+</html>

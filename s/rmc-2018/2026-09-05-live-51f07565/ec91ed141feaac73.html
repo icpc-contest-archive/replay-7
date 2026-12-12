@@ -1,0 +1,245 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+  <head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://org.coloradomesa.edu/~wmacevoy/rmrc/2018/FAQ.html">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <title>FAQ - Rocky Mountain Regional ACM</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <link rel="stylesheet" href="../../_assets/8e/8e7d61abeed044a3ba3c44892a3f272ccbb3f3f373705238276cf125f7675869.css" type="text/css" />
+    <meta http-equiv="Keywords" content="RMRC, ACM, 2005, FAQ"/>
+  </head>
+<body class="blue">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://org.coloradomesa.edu/~wmacevoy/rmrc/2018/FAQ.html">https://org.coloradomesa.edu/~wmacevoy/rmrc/2018/FAQ.html</a> (live crawl 2026-09-05; website copy, 7 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/rmc-2018.html">rmc-2018</a> &middot; <a href="https://web.archive.org/web/*/https://org.coloradomesa.edu/~wmacevoy/rmrc/2018/FAQ.html">wayback</a> &middot; <a href="https://org.coloradomesa.edu/~wmacevoy/rmrc/2018/FAQ.html">live</a></div>
+
+  <h3 class="blue">FAQ - Rocky Mountain Regional ACM</h3>
+<p class="red">Q. <i>How many people can be on a team?</i></p>
+<ul>
+Three.
+</ul>
+
+<p class="red">Q. <i>What languages & platforms will be used for the contest?</i></p>
+<ul>
+<p>C++ and Java <i>and Python 2/3</i>.  The contest will be judged using 64 bit intel-architecture ubuntu linux servers.  See <a href="284554dab07d1d2e.html">Portability Issues</a> to consider if you are working from some other systems.
+</ul>
+<p class="red">Q. <i>What can we bring?</i></p>
+<ul>
+<p>Books, printouts, scratch paper.  Basically, nothing electronic, or
+  electronically readable media.  <i>This means possesion of cell phones, calculators, tablets, flash drives etc. is not allowed during the contest.</i></p>
+<p>Note you are allowed online access to the following reference sites:  <a href="https://docs.python.org">docs.python.org</a>, <a href="https://cppreference.com">cppreference.com</a>, and <a href="https://docs.oracle.com/javase/8/docs/api">docs.oracle.com/javase/8/docs/api</a>.
+</ul>
+<p class="red">Q. <i>What do you provide?</i></p>
+<ul>
+<p>Site specific, but your team will have a single workstation, be
+fed, and have access to a classroom (or part of one) or similar place
+to work in relative privacy. 
+</ul>
+<p class="red">Q. <i>What problems should we do first?</i></p>
+<ul>
+<p>Since the time penalty for each correct problem is from the start
+of the contest, you should get the easiest problems done first.  Note
+that determining which problems are easy is part of the contest!
+Seeing how other teams are progressing on the problems can help your
+team determine this.
+</ul>
+
+<p class="red">Q. <i>What do we submit?</i></p>
+<ul>
+<p>A <i>single</i> source file which (if correct) solves the problem. With the following conventions. 
+<table>
+    <tr><th style="width:10%">Language</th><th style="width:15%">Convention</th><th style="width:35%">Example</th><th style="width:40%">Build &amp; Run</th></tr>
+    <tr><td valign="top">C++</td><td valign="top">Extension is <b>.cpp</b></td><td valign="top">
+<tt><b>count.cpp</b></tt>:
+<pre>
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+
+using namespace std;
+
+int main(int argc, char *argv[])
+{
+  string line;
+  int lines=0;
+  while (getline(cin,line)) {
+    ++lines;
+  }
+  cout &lt;&lt; lines &lt;&lt; endl;
+  return 0;
+}
+</pre>
+      </td>
+      <td valign="top">
+<p><b><tt>g++ -g -O2 -std=gnu++11 -static -o count count.cpp -lm</b></tt></br>
+<p><b><tt>./count &lt;count.in &gt;count.out</b></tt></br>
+</pre>
+      </td>
+      </tr>
+    <tr><td valign="top">C</td><td valign="top">Extension is <b>.c</b></td><td valign="top">
+<tt><b>count.c</b></tt>:
+<pre>
+#include &lt;stdio.h&gt;
+#include &lt;string&gt;
+
+#define MAX_LINE_LENGTH 100000
+char linebuffer[MAX_LINE_LENGTH+1];
+
+int main()
+{
+  int lines=0;
+  while (fgets(linebuffer,MAX_LINE_LENGTH+1,stdin)!=0) {
+	++lines;
+  }
+  printf("%d\n",lines);
+  return 0;
+}
+</pre>
+      </td>
+      <td valign="top">
+<p><b><tt>gcc -g -O2 -std=gnu99 -static -o count count.c -lm</b></tt></br>
+<p><b><tt>./count &lt;count.in &gt;count.out</b></tt></br>
+</pre>
+      </td>
+      </tr>
+
+    <tr><td valign="top">Java</td><td valign="top">Extension is <b>.java</b> and public class of base name with no (default) package.</td><td valign="top">
+<tt><b>count.java</b></tt>:
+<pre>
+public class count {
+    public static void main(String[] args)
+        throws Exception {
+        String line;
+        int lines=0;
+        java.util.Scanner in=
+            new java.util.Scanner(System.in);
+        while (in.hasNextLine()) {
+            line=in.nextLine();
+            ++lines;
+        }
+        System.out.println(lines);
+    }
+}
+</pre>
+      </td>
+      <td valign="top">
+<p><b><tt>javac -encoding UTF-8 -sourcepath . -d . count.java</b></tt></br>
+<p><b><tt>java -Xss64m count &lt;count.in &gt;count.out</b></tt></br>
+</pre>
+      </td>
+      </tr>
+    <tr><td valign="top">Python 2</td><td valign="top">Extension is <b>.py</b> and shebang (<tt><b>#!</b></tt>) of <tt><b>/usr/bin/python</b></tt>.</td><td valign="top">
+<tt><b>count.py</b></tt>:
+<pre>
+#!/usr/bin/python
+import sys
+print sum(1 for line in sys.stdin)
+</pre>
+      </td>
+      <td valign="top">
+<p><b><tt>chmod +x count.py</tt></br>
+<p><b><tt>./count.py &lt;count.in &gt;count.out</b></tt></br>
+</pre>
+      </td>
+      </tr>
+
+    <tr><td valign="top">Python 3</td><td valign="top">Extension is <b>.py</b> and shebang (<tt><b>#!</b></tt>) of <tt><b>/usr/bin/python3</b></tt>.</td><td valign="top">
+<tt><b>count.py</b></tt>:
+<pre>
+#!/usr/bin/python3
+import sys
+print(sum(1 for line in sys.stdin))
+</pre>
+      </td>
+      <td valign="top">
+<p><b><tt>chmod +x count.py</tt></br>
+<p><b><tt>./count.py &lt;count.in &gt;count.out</b></tt></br>
+</pre>
+      </td>
+      </tr>
+    
+  </table>
+<p>The judging system actually lets you turn in any source file for any problem, but sticking to this convention keeps you from turning a solution to the wrong problem.</p>
+</ul>
+
+<p class="red">Q. <i>How do we edit/compile/run our code?</i></p>
+<ul>
+<p>Again site specific.  Assuming you are using a unix-like operating
+system the least-common-denominator editor is probably <b>pico</b>,
+which you can run by typing
+<ul>
+<br>pico <i>source file name</i>
+</ul>
+<br>
+at the command prompt, although your site probably supports an IDE like elipse or netbeans; or both.  Look at the previous question to see build and run examples.
+</ul>
+<p class="red">Q. <i>How do we test our code?</i></p>
+<ul>
+<p>Here's a test checklist:
+<br>
+<br>
+<li>Does it work correctly agains the sample data?  Use diff (unix)
+<ul>
+<tt>diff myoutputfile.out exampleoutputfile.out</tt>
+</ul>
+or windiff (windows) to make a detailed comparison.  Case and spacing
+matters!
+
+<p>Note that some problems are <i>nondeterministic</i>, in that they
+allow for more than one correct answer for a given input.  
+<b>diff</b> is inadequate for determining the correctness of such
+programs.  The judges, of course, will not use diff to determine the
+correctness of such problems.
+
+<li>Does it work correctly against additional test cases?
+The data set used to judge your problem will almost certainly be more
+complex than the data provided as an example.  The judge data will
+conform to the specifications of the problem, however.  Create other
+data sets to test the correctness of your solution before submitting a
+problem. 
+<li>Does it generate any additional output? Turn off any debugging
+statements before submitting the problem.
+
+<li>Does it read and write the data correctly?  The input is from the console, and the output is to the console.  Use the console i/o to read and write your data.  (in C use scanf/printf, in C++ use cin/cout, and Java use System.in/System.out).</li>
+</ul>
+<p class="red">Q. <i>How do we debug our code?</i></p>
+<ul>
+<p>More site specific.  <b>gdb</b> is the command line debugger for C and
+C++ programs, and you might have <b>ddd</b>, which is a gui-interface
+  for this.  Read the banners and <b>h</b> is for help.  The installed IDE's should support debugging; and otherwise think about print statements with an if (debug) mask.</p>
+
+  <p>In the judge setting, your program will be run with no arguments and the output of STDERR is ignored.  You can use these mechanisms to report debugging information without changing how it behaves during judgement (although creating lots of debugging output that is ignored can hurt how long it takes your program to run).</p>
+</ul>
+
+<p class="red">Q. <i>How do we submit a problem/clarification?</i></p>
+<ul>
+<p>We will be using <a href="http://kattis.com">Kattis</a> for our judge environment this year.  You should have gotten an email about creating a kattis account from your team registration, and you can try the warmup at <a href="https://warmup.kattis.com">https://warmup.kattis.com</a> before the contest at <a href="https://rmc16.kattis.com">https://rmc16.kattis.com</a>.
+  </p>
+</ul>
+<p class="red">Q. <i>How are teams ranked?</i></p>
+<ul>
+<p>Teams are first ranked by number of correct solutions: the more problems which are solved by a team, the higher their rank.
+
+<p>Teams that have finished the same number of problems are then ranked by fewest penalty points: the fewer points, the higher the rank.  The penalty points accrued for your team is the sum of:
+<ul>
+<li>20 points for each incorrect submission <i>before an accepted solution</i>.
+<li>The number of minutes from the start of the contest to the submission time of the correct solution to a problem.
+</ul>
+
+<p>Example: The contest starts at 10:00 am; Team Zorbo, turns in problem 1 correctly at 10:43, makes two incorrect submissions of problem 2 before submitting a correct solution at 12:35, and makes 3 incorrect submissions for problem 3 without ever turning in a correct solution.  The Zorbos would have 225 penalty points, broken down in the following table:
+<br>
+<br>
+<table border=2>
+<tr><td><b>Problem</b> <td>Submission Penalty<td>Time Penalty<td>Total</tr>
+<tr><td>      1        <td>0*20 = 0          <td>0:43 = 43   <td align=right>43</tr>
+<tr><td>      2        <td>2*20 = 40          <td>2:25 = 145   <td align=right>185</tr>
+<tr><td><b>total</b>   <td>2*20 = 40         <td>3:08 = 188    <td align=right><b>225</b></tr>
+</table>
+
+<p>Note that there is no penalty accrued for problem 3, since it was never submitted correctly</p>
+<p>Incidentally, the last tie-breaker rule is the time of the last correct submission.</p>
+</ul>
+
+<p class="red"><b><i>Enjoy the contest!</i></b></p>
+</body>
+</html>

@@ -1,0 +1,333 @@
+@charset "utf-8";
+
+body {
+	margin: 0px;
+	padding: 0px;
+	background: #FFFFFF repeat left top  url(https://web.archive.org/web/20151002172608im_/http://www.nmcabuja.org/images/christmas-background-tiles118.gif);
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #000000;
+	top: 120px;
+}
+#wrapper #banner p 
+}
+
+
+h1, h2, h3, h4, h5 {
+	margin-top: 0px;
+}
+p, ol, ul {
+	margin-top: 0px;
+}
+
+p {
+	line-height: 150%;
+	margin-bottom:0px;
+}
+p {
+}
+
+ul {
+	margin: 0px;
+	padding: 0px;
+	list-style: none;
+}
+
+strong {
+}
+
+a {
+	color: #036;
+}
+
+a:hover {
+	text-decoration: none;
+}
+
+a img {
+	border: none;
+}
+.hr1 {
+	clear: both;
+	margin-top: 5px 0px;
+	border: 1px dashed #608B9F;
+}
+
+.left {
+	float: left;
+	margin-right:5px;
+}
+.right {
+	float: right;
+	margin-left:5px;
+}
+.more {
+	color:#000;
+	font-weight:bold;
+	margin-top:0px;
+	padding:0px;
+	margin-bottom:10px;
+	text-align: right;
+	text-decoration:none;
+	}
+.date {
+	color:#03C;
+	font-family:"Comic Sans MS", cursive;
+	font-weight:bold;
+	font-stretch:narrower;
+	font-size:9px;
+	margin-top:0px;
+	padding:0px;
+	margin-bottom:10px;
+	text-align: left;
+	text-decoration:none;
+	}
+.clear {
+	clear: both;
+}
+
+
+    .blink {
+      animation: blink 1s steps(5, start) infinite;
+      -webkit-animation: blink 1s steps(5, start) infinite;
+    }
+    @keyframes blink {
+      to {
+        visibility: hidden;
+      }
+    }
+    @-webkit-keyframes blink {
+      to {
+        visibility: hidden;
+      }
+    }
+
+
+#wrapper {
+	width: 960px;
+	margin: 20px auto;
+	background:#FFF;
+	}
+/** HEADER */
+
+#header {
+	width: 960px;
+	height: 150px;
+	margin: 5px auto;
+	background: url(https://web.archive.org/web/20151002172608im_/http://www.nmcabuja.org/images/header.png) no-repeat left top;
+
+}
+
+#top{
+	width: 150px;
+	height: 30px;
+	margin: 10px 20px 0px 700px ;
+	position: absolute;
+	background:none;
+}
+
+/** MENU */
+
+#menu {
+	width: 960px;
+	height: 30px;
+	margin: 0px auto;
+	top:120px;
+	position: relative;
+	background:none;
+}
+
+#menu a:hover {
+	text-decoration: none;
+	color: #900;
+}
+
+#menu .first a {}
+#menu .current{}
+
+
+	
+/** BANNER */
+#banner {
+	width: 960px;
+	height: 360px;
+	margin: 5px 0px  auto ;
+	background: #369;
+	color:#FFF;
+	font-weight:bold;
+}
+.banner{
+	position:absolute;
+	z-index:1;
+	height:330px;
+	width:960px;
+	margin:5px auto;
+	background:#369;
+	border:solid 1px #CCC;
+	
+}
+.banner h1{position:absolute;bottom:0px; right:10px; font-style:italic; color:#fff; width:50%; font-size:12px; text-align:right; line-height:100%;}
+.banner h2{position:absolute; bottom:-5px; left:10px; font-style: normal; color:#fff; float: left; width:50%; font-size:12px; text-align: left; line-height:100%;}
+.banner_under{position:absolute; bottom:-10px; z-index:1;}
+#banner1{ background-image: url(https://web.archive.org/web/20151002172608im_/http://www.nmcabuja.org/images/banner1.JPG)}
+#banner2{ background-image: url(https://web.archive.org/web/20151002172608im_/http://www.nmcabuja.org/images/banner2.JPG)}
+#banner3{ background-image: url(https://web.archive.org/web/20151002172608im_/http://www.nmcabuja.org/images/banner3.JPG)}
+#banner4{ background-image: url(https://web.archive.org/web/20151002172608im_/http://www.nmcabuja.org/images/banner4.JPG)}
+#banner5{ background-image: url(https://web.archive.org/web/20151002172608im_/http://www.nmcabuja.org/images/banner5.JPG)}
+#banner6{ background-image: url(https://web.archive.org/web/20151002172608im_/http://www.nmcabuja.org/images/banner6.JPG)}
+#banner7{ background-image: url(https://web.archive.org/web/20151002172608im_/http://www.nmcabuja.org/images/banner7.JPG)}
+
+/** MAIN */
+
+#main {
+	width: 960px;
+	margin: 0px auto;
+	background-color:#fff;
+}
+
+#left {
+	float: left;
+	width: 600px;
+}
+
+#right {
+	float:right;
+	width:350px;
+
+}
+
+#side-left {
+  float: left;
+  width: 300px;
+  padding-left: 15px;
+  padding-bottom: 15px;
+  margin-top: 10px;
+
+}
+#side-right {
+  float: right;
+  color: #000;
+  width: 250px;
+  padding-right: 15px;
+  padding-bottom: 15px;
+  margin-top: 10px;
+}
+#side-right-i {
+  height:300px;
+  overflow: scroll;
+
+}
+
+#side-right-i a {
+	text-decoration:none;
+	font-weight:bold;
+}
+#side-right-ii {
+	color:#300;
+	margin:10px;
+	padding-top:5px;
+}
+#side-right-ii a {
+	text-decoration:none;
+	font-weight:bold;
+	font-size:12px;
+	color:#300;
+}
+
+#side-left a {
+  color: #000;
+}
+
+#side-left h3 {
+  color: #003399;
+  font: 20px "Tahoma", Geneva, sans-serif;
+}
+#side-left h4 {
+  color: #006;
+  font: bold 12px "Tahoma", sans-serif;
+  margin: 5px 0;
+}
+#side-left p {
+  text-align: justify;
+  font-size:11px "Verdana", sans-serif;
+
+}
+
+#side-right h3 {
+  color: #000033;
+  padding-left: 20px;
+  padding-bottom: 5px;
+  font: 20px "Verdana", sans-serif;
+}
+#side-right h4 {
+  color: #660000;
+  font: 11px "Verdana", sans-serif;
+  margin: 10px 0;
+}
+#side-right ul {
+  margin-top: 15px;
+}
+#side-right li {
+  list-style: none;
+  padding-left: 20px;
+}
+#side-right p {
+  margin: 5px 0;
+  font-size:11px "Verdana", sans-serif;
+}
+
+#right-i {
+  padding: 4px 25px 0 20px;
+}
+#right h3 {
+	color: #003399;
+	font: 20px "Verdana", sans-serif;
+	padding-bottom: 5px;
+	margin-bottom: 10px;
+}
+#right h4 {
+  color: #66CCFF;
+  font: bold 11px "Verdana", sans-serif;
+  margin-bottom: 5px;
+  margin-top:0px;
+}
+#right p {
+  margin: 0px;
+  color: #163348;
+  text-align:justify;
+}
+
+#right a {
+  color: #163348;
+  font-weight: bold;
+  text-decoration: none;
+}
+#right a:hover {
+  text-decoration: underline;
+}
+
+/** FOOTER */
+
+#footer {
+	width: 960px;
+	margin: 0px auto;
+	background: #FFF;
+	border:#999 thin solid;
+}
+
+#footer p {
+	margin: 0px;
+	padding: 20px 0px;
+	text-align: center;
+	font-size: 15px;
+}
+
+#footer a {
+	color: #000000;
+	text-decoration:none;
+		
+}
+#wrapper #banner p {
+}
+#wrapper #banner p {
+}

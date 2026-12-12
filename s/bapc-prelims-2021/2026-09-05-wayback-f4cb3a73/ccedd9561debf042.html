@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://2021.bapc.eu/">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="utf-8">
+    
+    
+    <title>BAPC21 - Benelux Algorithm Programming Contest </title>
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+    
+    
+    <link rel="stylesheet" href="https://web.archive.org/web/20211019171411/https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <link rel="stylesheet" crossorigin="anonymous" href="../../_assets/6e/6e10c38ac2087adbb9ce7f261217e011ead643a4f15d14482d7245799136bf63.css" integrity="sha384-ju5MqV+ZiL8dg/RhHnKLpFZayQjdqLmc1ZD8iXY/PfHfuTazeKld9ydWIB1SFCUd">
+    <style media="screen">
+      * {
+    font-family: sans-serif;
+}
+
+pre {
+    font-family: monospace;
+}
+
+h1, h2, h3, h4, h5, h6, h6 {
+    margin-top: 1em;
+}
+.empty-head {
+    margin-top: 2em;
+    line-height: 1.2;
+    margin-bottom: .5rem;
+}
+.sponsor {
+    text-align: center
+}
+
+.platinum img {
+    height: 300px;
+}
+.gold img {
+    height: 300px;
+}
+.silver img {
+    height: 75px;
+}
+
+img {
+    margin: 5px;
+}
+
+#header {
+    height: 300px;
+    background: rgba(230,230,230,1.0) url("../../_assets/70/7088c399f76fde3a78d3314ea8a8024caa184fd666bf5efe49b4d84db0b541a6.svg") no-repeat center;
+    /*opacity: 0.4;*/
+    background-position: 20px 10px;
+    /* Add outline to text to make it more readable */
+    text-shadow:
+            -1px -1px 0 #000,
+            1px -1px 0 #000,
+            -1px  1px 0 #000,
+            1px  1px 0 #000;
+}
+
+#header .row {
+    height: 100%;
+}
+
+#header .row {
+	background-color: rgba(0,137,207,.7);
+    padding: 10px;
+    outline: 1px solid white;
+}
+
+#header h1, span {
+	font-family: 'Cutive Mono', serif;
+	font-weight: bold;
+    text-align: center;
+    display: block;
+}
+
+#header img {
+    display: block;
+    height: 192px;
+    margin: auto;
+}
+
+@media(max-width: 992px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.5rem;
+    }
+
+    #sponsors .spacing-lg {
+        width: 100%;
+        height: 20px;
+    }
+}
+
+@media(min-width: 992px) {
+
+    #header img {
+        height: 100%;
+    }
+
+    #menu .nav-link {
+        min-width: 100px;
+        text-align: center;
+    }
+}
+
+#header > div {
+    padding: 30px;
+    color: white;
+}
+
+#header h1, #header h3 {
+    margin: 0;
+}
+
+#menu {
+    background: #000000;
+}
+
+#menu .nav-link {
+    color: #ffffff;
+}
+
+#menu .nav-link:hover {
+    color: #cccccc;
+}
+
+.no-top {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+th {
+    margin-top: 3em;
+    text-align: left;
+}
+
+.no-bottom {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+#content {
+    padding: 15px;
+}
+
+#content a {
+    color: #0056b3;
+}
+
+#sponsors .spacing {
+        margin-top: 20px;
+}
+
+#sponsors .empty-head {
+    width: 100%;
+    height: 2rem;
+}
+
+#footer {
+    margin-top: 70px;
+}
+
+img {
+    max-width: 100%;
+}
+
+#footer img {
+    display: block;
+    margin-top: -0px;
+    margin-bottom: 30px;
+}
+
+    </style>
+
+    <meta name="viewport" content="width=device-width">
+      
+      
+      
+      <meta name="generator" content="Hugo 0.68.3" />
+  </head>
+
+  <body>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://2021.bapc.eu/">https://2021.bapc.eu/ (2021-10-19 17:14)</a> (Wayback snapshot 2021-10-19 17:14; website copy, 22 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/bapc-prelims-2021.html">bapc-prelims-2021</a> &middot; <a href="https://web.archive.org/web/20211019171411/https://2021.bapc.eu/">wayback</a> &middot; <a href="https://2021.bapc.eu/">live</a></div>
+
+    <div id="header">
+        <div class="container">
+    <div class="row align-items-end">
+        <div class="col-12">
+	    <h1>Benelux Algorithm Programming Contest</h1>
+        <span>30 October 2021 - Onsite</span>
+        </div>
+    </div>
+</div>
+
+    </div>
+    <div id="menu" class='sticky-top'>
+        <div class="container">
+    <div class="row justify-content-md-center">
+        <nav class="navbar navbar-dark navbar-expand-md">
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    
+
+                    <li class="nav-item"><a class="nav-link" href="ccedd9561debf042.html">Home</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="27dfd424b13fc804.html">Jury&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="aa9db5dec9b0f6cd.html">Schedule&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="15d9604ec29bd7af.html">Registration&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="447da60556e2562b.html">Contest&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="ba487f0be702140b.html">Rules&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="c20d72c6b6246bde.html">Help us&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="7297a98e3e6b75ac.html">Company teams&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="b020385d6bc3ca16.html">Special thanks&nbsp;</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="24b88d22f048ae59.html">Contact&nbsp;</a></li>
+                    
+                </ul>
+            </div>
+        </nav>
+    </div>
+</div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-12" id="content">
+                
+    <h1 id="about-the-bapc">About the BAPC</h1>
+<p>The Benelux Algorithm Programming Contest (BAPC) is a contest in which teams from leading universities in Belgium, the Netherlands, and Luxembourg are served a series of algorithmic problems/puzzles. The goal of each team is to solve the most puzzles as possible within the set time limit. Solutions need to be programmed out on a computer and can be submitted to a semi-automated judging system, after which the solution is checked.</p>
+<p>The teams that have solved the most puzzles at the end of the contest qualify for the <a href="https://web.archive.org/web/20211019171411/https://www.nwerc.eu" target="_blank">Northwestern European Regional Contest (NWERC)</a>. In this regional competition the teams can qualify themselves for a ticket to the <a href="https://web.archive.org/web/20211019171411/https://icpc.global" target="_blank">International Collegiate Programming Contest (ICPC)</a>, also known as the World Finals.</p>
+<p>The BAPC 2021 is hosted by <a href="https://web.archive.org/web/20211019171411/https://www.vu.nl/" target="_blank">Vrije Universiteit Amsterdam</a>, and organized by a committee of <a href="https://web.archive.org/web/20211019171411/https://storm.vu" target="_blank">study association STORM</a>.</p>
+<h2 id="previous-contests">Previous contests</h2>
+<table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Organizer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2020</td>
+<td><a href="https://web.archive.org/web/20211019171411/https://2020.bapc.eu" target="_blank">Delft University of Technology</a> (online edition)</td>
+</tr>
+<tr>
+<td>2019</td>
+<td><a href="https://web.archive.org/web/20211019171411/https://2019.bapc.eu" target="_blank">Radboud University Nijmegen</a></td>
+</tr>
+<tr>
+<td>2018</td>
+<td><a href="https://web.archive.org/web/20211019171411/https://2018.bapc.eu" target="_blank">Université catholique de Louvain</a></td>
+</tr>
+<tr>
+<td>2017</td>
+<td><a href="https://web.archive.org/web/20211019171411/https://2017.bapc.eu" target="_blank">University of Amsterdam</a></td>
+</tr>
+<tr>
+<td>2016</td>
+<td><a href="https://web.archive.org/web/20211019171411/https://2016.bapc.eu/en/" target="_blank">Delft University of Technology</a></td>
+</tr>
+<tr>
+<td>2015</td>
+<td><a href="https://web.archive.org/web/20211019171411/https://2015.bapc.eu" target="_blank">Leiden University</a></td>
+</tr>
+<tr>
+<td>2014</td>
+<td><a href="https://web.archive.org/web/20210228085120/http://2014.bapc.eu/" target="_blank">Eindhoven University of Technology</a></td>
+</tr>
+<tr>
+<td>2013</td>
+<td><a href="https://web.archive.org/web/20211019171411/http://2013.bapc.eu" target="_blank">Utrecht University</a></td>
+</tr>
+<tr>
+<td>2012</td>
+<td><a href="https://web.archive.org/web/20211019171411/http://2012.bapc.eu" target="_blank">Utrecht University</a></td>
+</tr>
+<tr>
+<td>2011</td>
+<td><a href="https://web.archive.org/web/20210126050525/http://2011.bapc.eu/" target="_blank">Eindhoven University of Technology</a></td>
+</tr>
+<tr>
+<td>2010</td>
+<td><a href="https://web.archive.org/web/20211019171411/http://2010.bapc.eu" target="_blank">Leiden University</a></td>
+</tr>
+</tbody>
+</table>
+
+
+            </div>
+        </div>
+        <div id="sponsors">
+            <div class="container">
+    <hr/>
+    
+    <div class="row gold sponsor">
+        <div class="col-3 col-lg-3">
+            <h2>Gold sponsors:</h2>
+	        <a target="_blank" rel="noopener disown-opener noreferrer" href="https://web.archive.org/web/20211019171411/https://picnic.app/careers/">
+                <img src="https://web.archive.org/web/20211019171411/https://2021.bapc.eu/img/sponsors/gold_picnic.png" alt="Picnic"/>
+            </a>
+        </div>
+        
+    </div>
+    <div class="spacing"></div>
+    <div class="row sponsor silver">
+        <div class="col-4 col-lg-4">
+            <h3>Silver sponsors:</h3>
+	        <a target="_blank" rel="noopener disown-opener noreferrer" href="https://web.archive.org/web/20211019171411/https://www.imc.com">
+                <img src="https://web.archive.org/web/20211019171411/https://2021.bapc.eu/img/sponsors/silver_IMC.png" alt="IMC"/>
+            </a>
+        </div>
+        <div class="col-3 col-lg-3">
+            <div class="empty-head"></div>
+	        <a target="_blank" rel="noopener disown-opener noreferrer" href="https://web.archive.org/web/20211019171411/https://www.asml.com/en/careers">
+                <img src="https://web.archive.org/web/20211019171411/https://2021.bapc.eu/img/sponsors/silver_asml.png" alt="ASML"/>
+            </a>
+        </div>
+        
+    </div>
+    <hr/>
+</div>
+
+
+        </div>
+    </div>
+  </body>
+</html>

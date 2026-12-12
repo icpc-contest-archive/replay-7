@@ -1,0 +1,75 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+  <head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://org.coloradomesa.edu/~wmacevoy/rmrc/2018/portability.html">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <title>Portability - 2004 Rocky Mountain Regional ACM</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <link rel="stylesheet" href="../../_assets/8e/8e7d61abeed044a3ba3c44892a3f272ccbb3f3f373705238276cf125f7675869.css" type="text/css" />
+    <meta http-equiv="Keywords" content="RMRC, ACM, 2004, Portability"/>
+  </head>
+<body class="blue">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://org.coloradomesa.edu/~wmacevoy/rmrc/2018/portability.html">https://org.coloradomesa.edu/~wmacevoy/rmrc/2018/portability.html</a> (live crawl 2026-09-05; website copy, 7 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/rmc-2018.html">rmc-2018</a> &middot; <a href="https://web.archive.org/web/*/https://org.coloradomesa.edu/~wmacevoy/rmrc/2018/portability.html">wayback</a> &middot; <a href="https://org.coloradomesa.edu/~wmacevoy/rmrc/2018/portability.html">live</a></div>
+
+  <h3 class="blue">Portabilty - 2004 Rocky Mountain Regional ACM</h3>
+<ul>
+
+<h4 class="red">Using the provided examples will save you time and portability
+problems</h4>
+<ul>
+<li>Count in C: <a href="aa1268fb452c4832.html">count.c</a>
+<li>Count in C++: <a href="8af2f68a0e970c4a.html">count.cpp</a>
+<li>Count in Java: <a href="6a41b2be0d2f5cf8.html">count.java</a>
+</ul>
+
+<h4 class="red">Declare main like this:</h4>
+<ul><pre>
+int main(int argc, char *argv[])
+</pre></ul>
+You don't have to use the argc and argv arguments.  <b>But you should
+return an integer instead of nothing</b>:
+<ul><pre>
+return 0;
+</pre></ul>
+
+<h4 class="red">C++: explicitly state "using namespace std":</h4>
+<pre>
+  #include &lt;string&gt;
+  #include &lt;iotream&gt;
+  using namespace std;
+</pre>
+
+<h4 class="red">Microsoft has non-portable rules about the scope of variables
+declared at the beginning of a for loop:</h4>
+<ul><pre>
+for (int i=0; i<10; ++i) {
+  ...
+} 
+<-- i still lives here on a microsoft compiler (which is nonstandard)
+</pre></ul>
+To get a consistent scope for i, 
+<ul><pre>
+{for (int i=0; i<10; ++i) {
+  ...
+}} 
+<-- i is out of scope on microsoft or gcc compiler
+</pre></ul>
+
+
+<h4>64 bit integers have two different declarations between microsoft
+and gcc</h4>
+You can portably do this:
+<ul><pre>
+#ifdef _MSC_VER
+  typedef __int64 int64_t;
+#else
+  typedef long long int64_t;
+#endif
+</pre></ul>
+After this "int64_t" will mean a 64-bit int on either the microsoft or
+gcc compiler.
+</body>
+</html>

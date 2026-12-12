@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   id="svg1"
+   sodipodi:docname="racket.svg"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="13.358265"
+     inkscape:cx="12.015033"
+     inkscape:cy="21.896556"
+     inkscape:window-width="3822"
+     inkscape:window-height="2119"
+     inkscape:window-x="6"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <g
+     id="g1"
+     transform="matrix(0.06321787,0,0,0.06321787,15.109071,15.045853)">
+    <circle
+       id="circle"
+       fill="#ffffff"
+       cx="14.093014"
+       cy="15.093002"
+       r="253.093" />
+    <path
+       id="blue-piece"
+       fill="#3e5ba9"
+       d="m 213.239,171.30401 c 33.792,-43.021 53.946,-97.262 53.946,-156.211 0,-139.779 -113.313,-253.093 -253.093,-253.093 -30.406,0 -59.558,5.367 -86.566,15.197 102.75,53.899 238.664,229.749 285.713,394.107 z" />
+    <path
+       id="left-red-piece"
+       fill="#9f1d20"
+       d="m -22.156,-76.55599 c -39.481,-42.533 -83.695,-76.312 -130.523,-98.715 -52.907,46.389 -86.321,114.47 -86.321,190.364 0,63.814 23.626,122.104 62.597,166.623 34.355,-103.217 98.941,-202.702 154.247,-258.272 z" />
+    <path
+       id="bottom-red-piece"
+       fill="#9f1d20"
+       d="m 24.479,-19.16599 c -54.792,59.051 -109.392,162.422 -129.152,257.794 35.419,18.857 75.84,29.559 118.766,29.559 44.132,0 85.618,-11.306 121.74,-31.163 -20.821,-96.205 -60.124,-184.313 -111.354,-256.19 z" />
+  </g>
+</svg>

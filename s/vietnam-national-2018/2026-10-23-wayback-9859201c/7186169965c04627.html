@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vietnam-national18.kattis.com/contests/vietnam-national18/problems">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <!-- Load sentry as early as possible -->
+        
+    
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Problems &ndash; Kattis, 2018 ICPC Vietnam National Programming Contest</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    
+    
+
+    <!-- Timezone Cookie -->
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+            <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+            <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+            <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+                <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+            <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+            <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+            <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+    
+    <!-- DateRangePicker CSS -->
+    <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/assets/8246f431af854978f542058be67e1a1f/select2/dist/css/select2.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="../../_assets/ca/cab195e4614fb17b85996f5e9772a024270facd29fed48d56676a2dc984d9721.ico" />
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/css/style.css?944db1=">
+    <style type="text/css">           :root {
+                      --branding-border: linear-gradient(to left, #e7b763 0%, #e47f43 38%);
+              }
+
+         </style>
+
+    
+
+    
+     
+ 
+    
+
+    
+</head>
+
+<body >
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://vietnam-national18.kattis.com/contests/vietnam-national18/problems">https://vietnam-national18.kattis.com/contests/vietnam-national18/problems (2022-06-29 16:29)</a> (Wayback snapshot 2022-06-29 16:29; website copy, 143 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/vietnam-national-2018.html">vietnam-national-2018</a> &middot; <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems">wayback</a> &middot; <a href="https://vietnam-national18.kattis.com/contests/vietnam-national18/problems">live</a></div>
+
+
+
+
+
+<header class="l-page_header">
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="f0bf591711732b41.html">
+                <img class="logo" src="../../_assets/67/67ad70d4e26732c522c22808e1eb0c774dfbc51cd74ffd21f8edb57550e0a958.png" alt="2018 ICPC Vietnam National Programming Contest logo" />
+            </a>
+            <h4 class="logo-container-text">2018 ICPC Vietnam National Programming Contest</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav>
+                <ul class="main_menu">
+                                                                    <li>
+                            <a href="aabda340d651ddf3.html" class="main_menu-item main_menu-item_link  ">
+                                                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                                                Standings
+                            </a>
+                        </li>
+                                                                    <li>
+                            <a href="7186169965c04627.html" class="main_menu-item main_menu-item_link  is-main_menu-item-active">
+                                                                    <i class="fas fa-brain main_menu-item_icon"></i>
+                                                                Problems
+                            </a>
+                        </li>
+                                                                    <li>
+                            <a href="2826a9dc2eaab92b.html" class="main_menu-item main_menu-item_link  ">
+                                                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                                                Documentation
+                            </a>
+                        </li>
+                                    </ul>
+            </nav>
+            
+        </div>
+    </div>
+</header>
+
+
+
+<main class="l-offset_main">
+    
+
+<div class="top_bar">
+    
+    <div class="branding_border"></div>
+            <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <div class="breadcrumb top_bar-item">
+                                                                        <a href="f88dd740eb839356.html" class="breadcrumb-link">Contests</a><span class="breadcrumb-divider">/</span>
+                                                    <a href="b93fca6035757d3f.html" class="breadcrumb-link">2018 ICPC Vietnam National Programming Contest</a><span class="breadcrumb-divider">/</span>
+                                                                                    <span class="breadcrumb-current">
+                                                    Problems
+                                            </span>
+                </div>
+
+                
+            </div>
+
+            <div class="top_bar-section tooltip-right-container top_bar-section-small">
+
+                
+                                    <a href="5cbd1b76011dfca6.html" class="button button-primary button-small">Log in</a>
+                            </div>
+        </div>
+    </div>
+
+                
+
+
+
+
+
+            
+    
+    
+
+        
+    
+    
+                    <div class="l-strip_list l-strip_list-gap">
+                <div class="strip strip-item">
+                    <div id="contest_time" data-props="{&quot;has_start&quot;:true,&quot;elapsed_seconds&quot;:115226940,&quot;total_seconds&quot;:&quot;18000&quot;,&quot;refresh_at_start&quot;:true}">
+    <div class="contest-progress session-finished">
+        <div class="info upper">
+            <div class="contest-start">
+                <h4>Start</h4>
+                2018-11-04 02:00 CET
+            </div>
+            <div class="contest-title">
+                <h2 class="title text-center mb-2">2018 ICPC Vietnam National Programming Contest</h2>
+            </div>
+            <div class="contest-end">
+                <h4>End</h4>
+                2018-11-04 07:00 CET
+            </div>
+        </div>
+        <div class="progress">
+                                                                <div class="progress-bar" style="width: 100.00%"></div>
+            <div class="progress-status nearend">
+                The end is near!            </div>
+
+            <div class="progress-status finished">
+                Contest is over.            </div>
+
+            <div class="progress-status nostart">
+                Not yet started.            </div>
+
+            <div class="progress-status notstarted">
+                Contest                is starting in                <span class="countdown">-1333 days 15:29:00</span>
+            </div>
+        </div>
+
+        <div class="info only_in_contest">
+            <div class="time-elapsed">
+                <h4>Time elapsed</h4>
+                <span class="count_elapsed">5:00:00</span>
+            </div>
+            <div class="time-remaining">
+                <h4>Time remaining</h4>
+                <span class="count_remaining">0:00:00</span>
+            </div>
+        </div>
+    </div>
+</div>
+                </div>
+            </div>
+            
+
+    
+    <section class="l-strip_list l-strip_list-limit_width">
+        <div class="strip-plain">
+            
+            
+        <nav class="tab-nav" data-mobile-select-classes="hide@md">
+            <a class="tab-nav-item " href="b93fca6035757d3f.html">Contest</a><a class="tab-nav-item " href="aabda340d651ddf3.html">Standings</a><a class="tab-nav-item active" href="7186169965c04627.html">Problems</a>
+                        
+        </nav>
+    
+        </div>
+        <div class="strip">
+            <div class="strip-item strip-item-vertical strip-item-align-start">
+                <h1>Problems</h1>
+                                    
+                                                                <table class="table2 mt-3">
+                            <thead>
+                                <tr>
+                                    <th>&nbsp;</th>
+                                    <th>Name</th>
+
+                                                                            <th title="number of teams that solved problem / number of attempts (successful and failed)">Solved / Tries</th>
+                                                                            <th title="number of attempts / teams attempting problem">Average tries</th>
+                                                                            <th title="number of attempts needed to solve problem / number of teams solving problem">Average tries to solve</th>
+                                                                    </tr>
+                            </thead>
+                            <tbody>
+                                                                    <tr>
+                                                                                <th>A</th>
+                                        <td>
+                                            <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems/adventurebegins">
+                                                Adventure Begins
+                                            </a>
+                                        </td>
+                                                                                    <td>14/61 (23%)</td>
+                                                                                    <td>2.90</td>
+                                                                                    <td><span class="no-pad">3.00</span></td>
+                                                                            </tr>
+                                                                    <tr>
+                                                                                <th>B</th>
+                                        <td>
+                                            <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems/battleofpokenom">
+                                                Battle of Pokenom
+                                            </a>
+                                        </td>
+                                                                                    <td>28/558 (5%)</td>
+                                                                                    <td>4.16</td>
+                                                                                    <td><span class="no-pad">3.68</span></td>
+                                                                            </tr>
+                                                                    <tr>
+                                                                                <th>C</th>
+                                        <td>
+                                            <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems/communicatingstrategy">
+                                                Communicating The Strategy
+                                            </a>
+                                        </td>
+                                                                                    <td>13/17 (76%)</td>
+                                                                                    <td>1.31</td>
+                                                                                    <td><span class="no-pad">1.31</span></td>
+                                                                            </tr>
+                                                                    <tr>
+                                                                                <th>D</th>
+                                        <td>
+                                            <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems/dreamer">
+                                                Dreamer
+                                            </a>
+                                        </td>
+                                                                                    <td>174/406 (43%)</td>
+                                                                                    <td>2.22</td>
+                                                                                    <td><span class="no-pad">2.15</span></td>
+                                                                            </tr>
+                                                                    <tr>
+                                                                                <th>E</th>
+                                        <td>
+                                            <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems/evolutions">
+                                                Evolutions
+                                            </a>
+                                        </td>
+                                                                                    <td>6/45 (13%)</td>
+                                                                                    <td>2.81</td>
+                                                                                    <td><span class="no-pad">3.00</span></td>
+                                                                            </tr>
+                                                                    <tr>
+                                                                                <th>F</th>
+                                        <td>
+                                            <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems/forestofcelery">
+                                                Forest of Celery
+                                            </a>
+                                        </td>
+                                                                                    <td>1/7 (14%)</td>
+                                                                                    <td>2.33</td>
+                                                                                    <td><span class="no-pad">3.00</span></td>
+                                                                            </tr>
+                                                                    <tr>
+                                                                                <th>G</th>
+                                        <td>
+                                            <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems/gottacatchemall">
+                                                Gotta Catch Em All!
+                                            </a>
+                                        </td>
+                                                                                    <td>6/318 (2%)</td>
+                                                                                    <td>3.46</td>
+                                                                                    <td><span class="no-pad">4.17</span></td>
+                                                                            </tr>
+                                                                    <tr>
+                                                                                <th>H</th>
+                                        <td>
+                                            <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems/howtopaint">
+                                                How to Paint?
+                                            </a>
+                                        </td>
+                                                                                    <td>1/3 (33%)</td>
+                                                                                    <td>1.00</td>
+                                                                                    <td><span class="no-pad">1.00</span></td>
+                                                                            </tr>
+                                                                    <tr>
+                                                                                <th>I</th>
+                                        <td>
+                                            <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems/iwannabe">
+                                                I Wanna Be The Very Best
+                                            </a>
+                                        </td>
+                                                                                    <td>216/556 (39%)</td>
+                                                                                    <td>2.42</td>
+                                                                                    <td><span class="no-pad">2.28</span></td>
+                                                                            </tr>
+                                                                    <tr>
+                                                                                <th>J</th>
+                                        <td>
+                                            <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems/joylessgame">
+                                                Joyless Game
+                                            </a>
+                                        </td>
+                                                                                    <td>179/442 (40%)</td>
+                                                                                    <td>2.11</td>
+                                                                                    <td><span class="no-pad">1.66</span></td>
+                                                                            </tr>
+                                                                    <tr>
+                                                                                <th>K</th>
+                                        <td>
+                                            <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems/keepthemseparated">
+                                                Keep Them Separated
+                                            </a>
+                                        </td>
+                                                                                    <td>13/98 (13%)</td>
+                                                                                    <td>2.88</td>
+                                                                                    <td><span class="no-pad">2.31</span></td>
+                                                                            </tr>
+                                                                    <tr>
+                                                                                <th>L</th>
+                                        <td>
+                                            <a href="https://web.archive.org/web/20220629162900/https://vietnam-national18.kattis.com/contests/vietnam-national18/problems/likenooneeverwas">
+                                                Like No One Ever Was
+                                            </a>
+                                        </td>
+                                                                                    <td>4/14 (29%)</td>
+                                                                                    <td>2.00</td>
+                                                                                    <td><span class="no-pad">2.00</span></td>
+                                                                            </tr>
+                                                            </tbody>
+                        </table>
+                                                </div>
+        </div>
+    </section>
+
+
+
+
+    
+
+
+
+
+</main>
+
+
+
+    
+
+
+
+
+
+
+
+
+</body>
+</html>

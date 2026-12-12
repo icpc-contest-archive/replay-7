@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vietnam-national20.kattis.com/help/javascriptspidermonkey">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Language: JavaScript (SpiderMonkey) &ndash; Kattis, ICPC Vietnam National Programming Contest 2020</title>
+
+    <link href="https://web.archive.org/web/20210305110930/https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/base/jquery-ui.min.css" rel="stylesheet">
+
+    
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://web.archive.org/web/20210305110930/https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <link href="https://web.archive.org/web/20210305110930/https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,800,700italic,800italic%7CMerriweather:400,400italic,700" rel="stylesheet" type="text/css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://web.archive.org/web/20210305110930/https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap datetimepicker CSS-->
+    <link href="https://web.archive.org/web/20210305110930/https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datetimepicker/4.17.47/css/bootstrap-datetimepicker.min.css" rel="stylesheet">
+
+    <!-- DateRangePicker CSS -->
+    <link href="https://web.archive.org/web/20210305110930/https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://web.archive.org/web/20210305110930/https://cdnjs.cloudflare.com/ajax/libs/select2/3.5.4/select2.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="../../_assets/ca/cab195e4614fb17b85996f5e9772a024270facd29fed48d56676a2dc984d9721.ico" />
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="https://web.archive.org/web/20210305110930/https://vietnam-national20.kattis.com/css/system.css?03bf93=">
+    <style type="text/css">
+          .header {
+         background-color: #9a9a9a;
+     }
+     .header .main-nav > ul > li.current:before {
+         border-bottom-color: #9a9a9a;
+     }
+
+         </style>
+
+    
+
+    
+    
+
+    
+
+    
+
+    
+</head>
+
+<body class="page-master-layout  page-contest">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://vietnam-national20.kattis.com/help/javascriptspidermonkey">https://vietnam-national20.kattis.com/help/javascriptspidermonkey (2021-03-05 11:09)</a> (Wayback snapshot 2021-03-05 11:09; website copy, 96 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/vietnam-national-2020.html">vietnam-national-2020</a> &middot; <a href="https://web.archive.org/web/20210305110930/https://vietnam-national20.kattis.com/help/javascriptspidermonkey">wayback</a> &middot; <a href="https://vietnam-national20.kattis.com/help/javascriptspidermonkey">live</a></div>
+
+
+
+<div id="wrapper">
+    <header class="header">
+    <div class="background">
+        
+        <div class="wrap">
+            <div class="fl">
+                                    <a href="ecbef9e852dae5dd.html"><img class="logo" src="../../_assets/67/67ad70d4e26732c522c22808e1eb0c774dfbc51cd74ffd21f8edb57550e0a958.png" alt="" /></a>
+                                <div class="title-wrapper">
+                    <div class="header-title">ICPC Vietnam National Programming Contest 2020</div>
+                    <nav class="main-nav">
+                        <ul>
+                                                                                            
+                                <li class=""><a href="cf6fe05d0042de94.html">Standings</a></li>
+                                                                                            
+                                <li class=""><a href="6932d9d45f0fa779.html">Problems</a></li>
+                                                                                            
+                                <li class="current"><a href="0ca9632304c09987.html">Documentation</a></li>
+                            
+                                                    </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="user-side fr">
+
+                <nav class="user-nav">
+                    <ul class="user-nav-ul">
+                        
+                                                                                    <li><a class="btn dark-bg" href="51cfdf96f63ad271.html">Log in</a></li>
+                                                                        </ul>
+
+                </nav>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!--[if IE]>    <div class="alert alert-warning" role="alert">
+        <strong>You are using an outdated browser!</strong> Some features might not look or work like expected. Kattis supports the last two versions of major browsers. Please consider upgrading to a recent version!    </div>
+    <![endif]-->
+
+    
+    
+            <div class="wrap">
+                
+
+
+
+
+
+                </div>
+    
+    
+
+    <div class="wrap">
+        
+
+        
+                            <div class="page-content boxed clearfix">
+                    <section class="box clearfix main-content">
+                            <div id="contest_time" data-props="{&quot;has_start&quot;:true,&quot;elapsed_seconds&quot;:9540570,&quot;total_seconds&quot;:&quot;18000&quot;,&quot;refresh_at_start&quot;:true}">
+    <div class="contest-progress session-finished">
+            <div class="info upper">
+                <div class="col-md-3 text-left no-pad">
+                    <h4>Start</h4>
+                                2020-11-14 16:00 AKST
+                </div>
+                <div class="col-md-6 text-center">
+                    <h2 class="title">ICPC Vietnam National Programming Contest 2020</h2>
+                </div>
+                <div class="col-md-3 text-right no-pad">
+                    <h4>End</h4>
+                                2020-11-14 21:00 AKST
+                </div>
+            </div>
+            <div class="progress">
+                                                                    <div class="progress-bar" style="width: 100.00%">
+                <div class="nearend">
+                    The end is near!                </div>
+
+                <div class="finished">
+                    Contest is over.                </div>
+
+                <div class="nostart">
+                    Not yet started.                </div>
+
+                <div class="notstarted">
+                    Contest                    is starting in                    <span class="countdown">-110 days 10:09:30</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="info only_in_contest">
+            <div class="fl">
+                <h4>Time elapsed</h4>
+                <span class="count_elapsed">5:00:00</span>
+            </div>
+
+            <div class="fr">
+                <h4>Time remaining</h4>
+                <span class="count_remaining">0:00:00</span>
+            </div>
+        </div>
+    </div>
+
+    </div>
+                    </section>
+                </div>
+                    
+
+        
+                
+
+        
+
+            <div class="page-top clearfix">
+            <a href="0ca9632304c09987.html"><i class="fa fa-chevron-left"></i>Back to overview</a>
+        </div>
+    
+    <div class="page-content boxed clearfix">
+        <section class="box clearfix main-content">
+
+            <div class="page-headline clearfix">
+                <div class="fl">
+                    <h1>Language: JavaScript (SpiderMonkey)</h1>
+                </div>
+            </div>
+
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<ul>
+    <li><a href="#general">General information</a></li>
+    <li><a href="#solving">Solving a problem</a></li>
+    <li><a href="#faq">FAQ</a></li>
+</ul>
+
+
+<hr>
+
+
+<h2 id="general">General information</h2>
+
+<p>
+            You start out by finding a suitable problem to solve.
+        Then you write code to solve the problem. After this, you
+        submit the code to us for review. We will then compile your code and run it
+        on some secret input.  After some careful deliberation, you will get a
+        <a href="f025ccb8f4847c54.html">judgement</a> informing you whether your code behaved as expected or not.
+    </p>
+<h4>Input/Output</h4>
+<p>Your program should read its input from standard input and produce output on standard output.
+This can for instance be done using <span class="monospace">readline() / print()</span>.<p>
+    Input will always follow the input specification (so you do not need to validate the input). Your output must follow the output specification.
+</p>
+
+<h4>Compiler settings</h4>
+
+<p>For JavaScript (SpiderMonkey), we use SpiderMonkey version JavaScript-C68.6.0 with the following flags: <span class="monospace">-c {files}</span>.</p>
+
+
+
+
+<h4>System libraries</h4>
+<p>You are allowed to use all standard libraries
+included with JavaScript (SpiderMonkey).</p>
+
+<h4>Hardware</h4>
+
+<p>We are currently using <a href="https://web.archive.org/web/20210305110930/http://www.dell.com/us/enterprise/p/poweredge-r230/pd">Dell PowerEdge R230</a> servers for judging. These are equipped with an Intel Xeon E3-1220V6 CPU running at 3.0 GHz and 8 GB RAM. A 64-bit Linux kernel is used.</p>
+
+
+<h4>Exiting</h4>
+<p>We will inspect the exit code of your program. If it is non-zero, we will judge your submission as Run Time Error.</p>
+
+
+
+<hr>
+
+<h2 id="solving">Solving a problem</h2>
+<p>Now lets get down to business and write some code. The short tutorial below goes through the solution of     <strong>A Different Problem</strong>.
+    </p>
+<ol>
+    <li> <a href="#step1">The problem</a></li>
+    <li> <a href="#step2">Reading the input</a></li>
+    <li> <a href="#step3">Computing the answer</a></li>
+    <li> <a href="#step4">The solution</a></li>
+</ol>
+
+<h4 id="step1">Step 1: The problem</h4>
+<p>You are tasked with writing a program that
+    computes the difference between integers.  Sounds
+    simple, doesn't it?  Well, as we will see, the problem
+    still holds some small difficulties.</p>
+
+<h4 id="step2">Step 2: Reading the input</h4>
+<p>One thing to note is that the integers can be
+    fairly large, as large as 10<sup>15</sup>. Luckily,
+    JavaScript's, <span class="monospace">number</span> is large enough.</p>
+
+<p>Now that we have determined a suitable type, we just
+    have to read the data. Reading is done from standard
+    input. In this problem, we should read until the end
+    of the file (in other problems, there might be an
+    integer at the beginning of the input, specifying how
+    much to read, or there might be a special indicator
+    denoting that there is nothing more to read). Using
+    <span class="monospace">readline()</span>, this can be done as below:</p>
+<div class="source-highlight" data-language="JavaScript">var line;
+while (line = readline()) {
+    var nums = line.split(' ');
+    var a = parseInt(nums[0]);
+    var b = parseInt(nums[1]);
+    /*Solve the test case and output the answer*/</div>
+
+<h4 id="step3">Step 3: Computing the answer</h4>
+<p>Now that we've read the input, it's time to actually
+    solve the problem.  Since 0 ≤ <span class="monospace">a, b</span> ≤
+    10<sup>15</sup>, we have that &#8722;(10<sup>15</sup>)
+    ≤ <span class="monospace">a</span>&#8722;<span class="monospace">b</span> ≤ 10<sup>15</sup>,
+    which means that there is no danger of overflow
+    involved in just subtracting the two numbers
+    <span class="monospace">a</span> and <span class="monospace">b</span>.  Then, we can
+    just take the absolute value by using the <span class="monospace">Math.abs</span> function.<p>
+
+<p>Finally, it's time to print the result.  Using
+    <span class="monospace">print</span> (assuming the
+    <span class="monospace">int</span> variable
+    <span class="monospace">res</span> holds the result):</p>
+<div class="source-highlight" data-language="JavaScript">print(res);</div>
+
+<h4 id="step4">Step 4: The solution</h4>
+
+<p>Now we are basically done, all that remains is to combine the above parts.</p>
+<p><a href="https://web.archive.org/web/20210305110930/https://vietnam-national20.kattis.com/download/different/differentspidermonkey.js?ef562f=">differentspidermonkey.js</a></p>
+
+<hr>
+
+
+
+
+
+<h2 id="faq">Frequently asked questions</h2>
+
+<ul>
+    <li><a href="#faq_judging">Judging</a></li>
+    <li><a href="#faq_interact">Interacting with the judge system</a></li>
+</ul>
+
+<h3 id="faq_judging">Judging</h3>
+
+<h4>I keep getting rejected but my solution works on the provided cases</h4>
+
+<p>The sample data provided in the problem statement is just there to
+help you make sure you understood what the problem asks for, and the
+input/output format.  When you submit your solution, we will run it on
+an extensive set of additional test data to verify that it
+solves the problem correctly and efficiently.  </p>
+
+<p>When we run your solution, the first case(s) are always the sample case(s).
+If you fail on these, make sure that:
+<ol>
+<li> You are not printing any output other than the one specified in the problem.
+<li> You have not misspelled any part of the output (copy-paste is your friend).
+<li> You are printing real-valued numbers with the precision requested in the problem.
+</ol>
+If this does not help you get past the sample cases, make sure that
+there isn't a difference in <a href="#general">system and compiler</a>
+that causes your solution to behave differently when run on the judge machine.
+</p>
+
+<h4>I keep failing on testcase X. Can you please share it with me?</h4>
+<p>
+Sorry, no. We can't share the secret testdata.
+</p>
+
+<h4>There is an error in the sample data of the problem, can you please fix it?</h4>
+<p>
+The sample data is used to illustrate and clarify the problem. If you believe
+there is an error in the sample data, your interpretation of the problem is probably
+wrong. Consider if there is an alternative interpretation which matches the sample data.
+</p>
+
+<h4>How does judging work, and what do the different judgements mean, precisely?</h4>
+
+See the <a href="f025ccb8f4847c54.html">judgements</a> page.
+
+<h3 id="faq_interact">Interacting with the judge system</h3>
+
+<h4>Can I test my solution before I submit?</h4>
+
+<p>No, however we allow you to submit your solution multiple times so you can test your way to the right solution.</p>
+
+<h4>Do you store my submissions?</h4>
+<p>Yes, we store your submissions. Occasionally a problem is found with one of the problems
+(no pun intended) or a time limit is changed (this should not happen frequently) and then we need to
+rejudge all submissions on that problem. We also use the code to check for plagiarism.</p>
+
+<h4>I found a bug? / I have a question that is not answered in the documentation. / I think this or that would be much better if it worked like this instead. </h4>
+<p>Please <a href="335ffdde680f79a2.html">contact</a> us and tell us about it.</p>
+
+
+
+
+<hr>
+
+
+    
+
+
+
+
+
+        </section>
+    </div>
+
+
+    </div>
+
+
+</div>
+
+
+<div id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-info col-md-2 ">
+                
+                            </div>
+            <div class="footer-powered col-md-8">
+                <h4>
+                                    Powered by&nbsp;Kattis                                  </h4>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

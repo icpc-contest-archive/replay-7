@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="client-nojs">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://acm.cs.up.ac.za/docs/cpp/c.html">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<title>C reference - cppreference.com</title>
+<meta charset="UTF-8">
+<meta name="generator" content="MediaWiki 1.21.2">
+<link rel="shortcut icon" href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/favicon.ico">
+<link rel="stylesheet" href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/common/ext.css">
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/common/site_modules.css">
+<style>a:lang(ar),a:lang(ckb),a:lang(fa),a:lang(kk-arab),a:lang(mzn),a:lang(ps),a:lang(ur){text-decoration:none}#toc{display:none}.editsection{display:none}
+/* cache key: mwiki1-mwiki_en_:resourceloader:filter:minify-css:7:472787eddcf4605d11de8c7ef047234f */</style>
+
+
+
+
+<!--[if lt IE 7]><style type="text/css">body{behavior:url("https://web.archive.org/web/20190629112655im_/http://acm.cs.up.ac.za:80/mwiki/skins/cppreference2/csshover.min.htc")}</style><![endif]--></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-c skin-cppreference2 action-view cpp-navbar">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="http://acm.cs.up.ac.za/docs/cpp/c.html">http://acm.cs.up.ac.za/docs/cpp/c.html (2019-06-29 11:26)</a> (Wayback snapshot 2019-06-29 11:26; website copy, 34 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/south-africa-2019.html">south-africa-2019</a> &middot; <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za/docs/cpp/c.html">wayback</a> &middot; <a href="http://acm.cs.up.ac.za/docs/cpp/c.html">live</a></div>
+
+        <!-- header -->
+        <!-- /header -->
+        <!-- content -->
+        <div id="cpp-content-base">
+            <div id="content">
+                <a id="top"></a>
+                <div id="mw-js-message" style="display:none;"></div>
+                                <!-- firstHeading -->
+                <h1 id="firstHeading" class="firstHeading">C reference</h1>
+                <!-- /firstHeading -->
+                <!-- bodyContent -->
+                <div id="bodyContent">
+                                        <!-- tagline -->
+                    <div id="siteSub">From cppreference.com</div>
+                    <!-- /tagline -->
+                                        <!-- subtitle -->
+                    <div id="contentSub"></div>
+                    <!-- /subtitle -->
+                                                            <!-- bodycontent -->
+                    <div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="t-navbar" style=""><div class="t-navbar-sep"> </div><div class="t-navbar-head"><strong class="selflink"> C</strong><div class="t-navbar-menu"><div><div><table class="t-nv-begin" cellpadding="0" style="line-height:1.1em;">
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/language.1.html" title="c/language"> Language</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/header.html" title="c/header"> headers</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/types.html" title="c/types"> Type support</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/memory.html" title="c/memory"> Dynamic memory management</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/error.html" title="c/error"> Error handling</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/program.html" title="c/program"> Program utilities</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/variadic.html" title="c/variadic"> Variadic function support</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/chrono.html" title="c/chrono"> Date and time utilities</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/string.html" title="c/string"> Strings library</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/algorithm.html" title="c/algorithm"> Algorithms</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/numeric.html" title="c/numeric"> Numerics</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/io.html" title="c/io"> Input/output support</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/locale.html" title="c/locale"> Localization support</a> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/thread.html" title="c/thread"> Thread support</a> <span class="t-mark-rev t-since-c11">(C11)</span> </td></tr>
+<tr class="t-nv"><td colspan="5"> <a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/atomic.html" title="c/atomic"> Atomic operations</a> <span class="t-mark-rev t-since-c11">(C11)</span> </td></tr>
+<tr class="t-nv"><td colspan="5"><div class="t-nv-ln-table"><div><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/experimental.html" title="c/experimental"><span class="t-lines"><span>Technical Specifications</span></span></a></div></div></td></tr>
+</table></div><div></div></div></div></div><div class="t-navbar-sep"> </div></div>
+<table cellpadding="5" style="font-size: 120%;">
+
+<tr valign="top">
+<td>
+<p><b><a href="https://web.archive.org/web/20190629112655/http://en.cppreference.com/w/Cppreference:FAQ" title="Cppreference:FAQ">FAQ</a></b>
+</p><p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/language.1.html" title="c/language"> Language</a></b>
+</p>
+<div class="mainpagediv">
+<p><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/preprocessor.html" title="c/preprocessor"> Preprocessor</a><br>
+<a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/keyword.html" title="c/keyword"> Keywords</a><br>
+<a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/language/operator_precedence.html" title="c/language/operator precedence"> Operator precedence</a><br>
+<a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/language/escape.html" title="c/language/escape"> Escape sequences</a><br>
+<a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/language/ascii.html" title="c/language/ascii"> ASCII chart</a>
+</p>
+</div>
+<p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/header.html" title="c/header"> Headers</a></b>
+</p><p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/types.html" title="c/types"> Type support</a></b>
+</p><p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/memory.html" title="c/memory"> Dynamic memory<br> management</a></b>
+</p>
+</td>
+<td>
+<p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/error.html" title="c/error"> Error handling</a></b>
+</p><p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/program.html" title="c/program"> Program utilities</a></b>
+</p><p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/variadic.html" title="c/variadic"> Variadic functions</a></b>
+</p><p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/chrono.html" title="c/chrono"> Date and time utilities</a></b>
+</p><p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/string.html" title="c/string"> Strings library</a></b>
+</p>
+<div class="mainpagediv">
+<p><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/string/byte.html" title="c/string/byte"> Null-terminated byte strings</a><br>
+<a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/string/multibyte.html" title="c/string/multibyte"> Null-terminated multibyte strings</a><br>
+<a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/string/wide.html" title="c/string/wide"> Null-terminated wide strings</a>
+</p>
+</div>
+<p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/algorithm.html" title="c/algorithm"> Algorithms</a></b>
+</p><p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/io.html" title="c/io"> Input/output support</a></b>
+</p>
+</td>
+<td>
+<p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/numeric.html" title="c/numeric"> Numerics</a></b>
+</p>
+<div class="mainpagediv">
+<p><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/numeric/math.html" title="c/numeric/math"> Mathematical functions</a><br>
+<a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/numeric/fenv.html" title="c/numeric/fenv"> Floating-point environment</a><br>
+<a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/numeric/random.html" title="c/numeric/random"> Pseudo-random number generation</a><br>
+<a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/numeric/complex.html" title="c/numeric/complex"> Complex number arithmetic</a><br>
+<a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/numeric/tgmath.html" title="c/numeric/tgmath"> Type-generic math</a>
+</p>
+</div>
+<p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/locale.html" title="c/locale"> Localization support</a></b>
+</p><p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/atomic.html" title="c/atomic"> Atomic operations library</a></b> <span class="t-mark-rev t-since-c11">(since C11)</span>
+</p><p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/thread.html" title="c/thread"> Thread support library</a></b> <span class="t-mark-rev t-since-c11">(since C11)</span>
+</p><p><b><a href="https://web.archive.org/web/20190629112655/http://acm.cs.up.ac.za:80/docs/cpp/c/experimental.html" title="c/experimental"> Technical Specifications</a></b>
+</p>
+</td></tr></table>
+
+<!-- 
+NewPP limit report
+Preprocessor visited node count: 250/1000000
+Preprocessor generated node count: 1974/1000000
+Post‐expand include size: 11578/2097152 bytes
+Template argument size: 1009/2097152 bytes
+Highest expansion depth: 13/40
+Expensive parser function count: 0/100
+-->
+
+<!-- Saved in parser cache with key mwiki1-mwiki_en_:pcache:idhash:5742-0!*!0!*!*!*!* and timestamp 20160125083010 -->
+</div>                    <!-- /bodycontent -->
+                                        <!-- printfooter -->
+                    <div class="printfooter">
+                    Retrieved from "<a href="https://web.archive.org/web/20190629112655/http://en.cppreference.com/mwiki/index.php?title=c&amp;oldid=83215">http://en.cppreference.com/mwiki/index.php?title=c&amp;oldid=83215</a>"                    </div>
+                    <!-- /printfooter -->
+                                                            <!-- catlinks -->
+                    <div id="catlinks" class="catlinks catlinks-allhidden"></div>                    <!-- /catlinks -->
+                                                            <div class="visualClear"></div>
+                    <!-- debughtml -->
+                                        <!-- /debughtml -->
+                </div>
+                <!-- /bodyContent -->
+            </div>
+        </div>
+        <!-- /content -->
+        <!-- footer -->
+        <!-- /footer -->
+        
+
+
+
+<!-- Served in 0.057 secs. -->
+	</body>
+<!-- Cached 20160125083100 -->
+</html>

@@ -1,0 +1,369 @@
+
+
+/********************************************/
+/*			���� ��������					*/
+/********************************************/
+
+.Content
+{
+	width: auto;
+	vertical-align: top;
+}
+
+.Content td
+{
+	vertical-align: top;
+}
+
+.Content p
+{
+	
+	text-indent: 14px;
+	margin: 4px 0px 4px 0px;
+}
+
+.Content ul,
+.Content ol
+{
+	margin-left: 20px;
+}
+
+
+.Content a,
+.Content a:link,
+.Content a:visited,
+.Content a:active,
+.Content a:hover
+{
+	color: blue !important;
+	text-decoration: none;
+}
+
+.ContentSystem a,
+.ContentSystem a:link,
+.ContentSystem a:visited,
+.ContentSystem a:active,
+.ContentSystem a:hover
+{
+	color: #182876 !important;
+	text-decoration: none;
+}
+
+.ContentSystem a:hover
+{
+	text-decoration: underline;
+}
+
+/********************************************/
+/*			������� ����					*/
+/********************************************/
+.Way
+{
+	padding: 0px 0px 0px 0px;
+}
+
+.WayTD
+{
+	height: 41px;
+	background: #F7F6FA url(https://web.archive.org/web/20200906040608im_/http://fpmi.bsu.by/ImgFpmi/way.png) repeat-x 0px 0px;
+	vertical-align: middle;
+}
+
+
+.WayL
+{
+	background: transparent url(https://web.archive.org/web/20200906040608im_/http://fpmi.bsu.by/ImgFpmi/way.png) repeat-x 0px 0px;
+	height: 41px;
+	margin-left: 8px;
+	width: 12px;
+}
+
+.WayR
+{
+	background: transparent url(https://web.archive.org/web/20200906040608im_/http://fpmi.bsu.by/ImgFpmi/way.png) repeat-x 0px 0px;
+	height: 41px;
+	width: 12px;
+}
+
+
+
+.Way a,
+.Way a:link,
+.Way a:visited,
+.Way a:active,
+.Way a:hover
+{
+	color: #6b7883 !important;
+	text-decoration: none;
+	font-size: 12px;
+	display: inline-block;
+}
+
+
+/********************************************/
+/*			����� �����						*/
+/********************************************/
+.MapSite td 
+{
+	white-space: normal !important;
+	vertical-align: top;
+}
+
+/********************************************/
+/*			����������					*/
+/********************************************/
+
+
+.SubClassifier a,
+.SubClassifier a:link,
+.SubClassifier a:visited,
+.SubClassifier a:active,
+.SubClassifier a:hover
+{
+	background-color: #f5f5f5;
+	border: 1px solid #b7c4ca;
+	margin: 0px 4px 0px 4px;
+	display: block;
+	text-decoration: none;
+	padding: 4px 4px 4px 4px;
+	margin: 2px 0px 2px 0px;
+	color: black
+	
+}
+
+.SubClassifier a[href="#"]
+{
+	background-color: #b7c4ca;
+}
+
+
+/********************************************/
+/*			����� ��������					*/
+/********************************************/
+.Map 
+{
+	width: 120px;
+	vertical-align: top;
+}
+
+
+.arxiv div
+{
+}
+
+
+/********************************************/
+/*			���������					*/
+/********************************************/
+.documentList
+{
+	border-bottom: 1px dashed silver;
+}
+
+.documentList a,
+.documentList a:link,
+.documentList a:visited,
+.documentList a:active,
+.documentList a:hover 
+{
+	color: #3c3c3c !important;
+	text-decoration: none;
+	padding: 6px 4px 6px 18px;
+	border-top: 1px dashed silver;
+	display: block;
+	background: transparent url(https://web.archive.org/web/20200906040608im_/http://fpmi.bsu.by/ImgFpmi/download.png) no-repeat 0px 4px;
+	background-color: #F1F3F5;
+}
+
+
+
+/********************************************/
+/*			������-�����					*/
+/********************************************/
+.QA_add td
+{
+	vertical-align: top;
+}
+
+.QA_add textarea,
+.QA_add input[type="text"]
+{
+	width: 600px;
+	border: 1px solid silver;
+}
+
+.QA_add input[type="button"]
+{
+	width: 91px;
+	background-image: url(https://web.archive.org/web/20200906040608im_/http://fpmi.bsu.by/ImgFpmi/buttons/btn_bg_91.gif);
+	height: 21px;
+	margin: 0px;
+	padding: 0px;
+	border: 0px solid white;
+}
+
+/********************************************/
+/*			����������� ����				*/
+/********************************************/
+#PinManager{
+	border: 1px solid #0f2143;
+	background-color: #800000;
+	margin: 4px;
+	padding: 4px;
+	-khtml-border-radius: 6px;
+	-o-border-radius: 6px;
+	-moz-border-radius: 6px;
+	border-radius: 6px;
+	width: 240px;
+	color: white;
+} 
+ 
+#PinManager #pmgtext
+{
+	margin-top: 2px;
+	display: block;
+	width: 196px !important;
+	border:1px solid #BEBEBE;
+}
+
+#PinManager #PinRefresh
+{
+	cursor: pointer; 
+	float: right;
+}
+
+
+/********************************************/
+/*			�����������						*/
+/********************************************/
+.FotoGallary
+{
+	width: 100%;
+}
+
+.FotoGallary .Preview
+{
+	width: 160px;
+	padding: 2px;
+	vertical-align: top;
+	background-color: #f5f5f5;
+	border: 1px solid #b7c4ca;
+}
+
+.FotoGallary .photo_img_select
+{
+	margin: 2px;
+}
+.FotoGallary .photo_img_noselect
+{
+	margin: 2px;
+	cursor: pointer;
+	filter: alpha(opacity=60);
+	opacity: 0.6;
+}
+
+.FotoGallary .photo_img_noselect:hover
+{
+	filter: alpha(opacity=100);
+	opacity: 1;
+}
+
+.FotoGallary .MainPhoto
+{
+	width: auto;
+	padding: 2px;
+	background-color: #f5f5f5;
+	border: 1px solid #b7c4ca;
+	text-align: center;
+}
+
+.FotoGallary .MainPhoto img
+{
+	max-width: 700px;
+}
+
+.FotoGallary .MainPhoto div
+{
+	text-align: center;
+}
+
+
+/********************************************/
+/*			�����						*/
+/********************************************/
+.FoundYes
+{
+	padding: 6px 0px 0px 4px;
+}
+
+.FoundNo
+{
+	padding: 6px 0px 0px 10px;
+	color: #800000;
+}
+
+.pages
+{
+	text-align: right;
+}
+
+
+.pages a,
+.pages a:link,
+.pages a:visited,
+.pages a:active,
+.pages a:hover,
+.pages span
+{
+	color: #182876 !important;
+	text-decoration: none;
+	font-size: 12px;
+	display: inline-block;
+	width: 26px;
+	height: 16px;
+	text-align: center;
+	margin-right: 4px;
+	border: 1px solid #b7c4ca;
+}
+
+.pages span
+{
+	background-color: #f5f5f5;
+}
+
+.search_go input[type="submit"]
+{
+	width: 91px;
+	background-image: url(https://web.archive.org/web/20200906040608im_/http://fpmi.bsu.by/ImgFpmi/buttons/btn_bg_91.gif);
+	height: 21px;
+	margin: 0px;
+	padding: 0px;
+	border: 0px solid white;
+
+}
+
+
+.BB
+{
+	width: 91px;
+	background-image: url(https://web.archive.org/web/20200906040608im_/http://fpmi.bsu.by/ImgFpmi/buttons/btn_bg_91.gif);
+	height: 19px;
+	margin: 0px;
+	padding: 0px;
+	border: 0px solid white;
+	display: inline-block;
+	text-align: center;
+	padding: 2px 0px 0px 0px;
+}
+
+
+
+
+#NotReady
+{
+	font-size: 14px;
+	font-weight: bold;
+	color: blue;
+	
+	
+}

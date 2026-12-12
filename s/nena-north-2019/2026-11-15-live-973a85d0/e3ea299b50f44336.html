@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://mcgill19.kattis.com/contests/mcgill19/problems/paranoid">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <!-- Load sentry as early as possible -->
+    
+
+    
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Paranoid &ndash; Kattis, 2019 ICPC NENA (Qubec) Regional Qualifier</title>
+
+    <!-- Jquery and Jquery-ui -->
+    <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/jquery-ui-dist/jquery-ui.theme.min.css" rel="stylesheet">
+    
+    
+
+    <!-- Timezone Cookie -->
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/merriweather/300.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/merriweather/300-italic.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/merriweather/400.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/merriweather/400-italic.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/merriweather/700.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/merriweather/700-italic.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/300.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/300-italic.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/400.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/400-italic.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/500.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/500-italic.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/700.css" rel="stylesheet">
+        <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/@fontsource/ubuntu/700-italic.css" rel="stylesheet">
+
+    <!-- DateRangePicker CSS -->
+    <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://mcgill19.kattis.com/assets/02c0af251acfefea5bbe78ff39b3e835/select2/dist/css/select2.css" rel="stylesheet">
+
+        <link rel="apple-touch-icon-precomposed" sizes="57x57"   href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-114x114.png">
+        <link rel="apple-touch-icon-precomposed" sizes="72x72"   href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-144x144.png">
+        <link rel="apple-touch-icon-precomposed" sizes="60x60"   href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-60x60.png">
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-120x120.png">
+        <link rel="apple-touch-icon-precomposed" sizes="76x76"   href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-76x76.png">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="https://mcgill19.kattis.com/images/favicon/apple-touch-icon-152x152.png">
+        <link rel="icon" type="image/png" href="https://mcgill19.kattis.com/images/favicon/favicon-196x196.png" sizes="196x196">
+        <link rel="icon" type="image/png" href="https://mcgill19.kattis.com/images/favicon/favicon-96x96.png"   sizes="96x96">
+        <link rel="icon" type="image/png" href="https://mcgill19.kattis.com/images/favicon/favicon-32x32.png"   sizes="32x32">
+        <link rel="icon" type="image/png" href="https://mcgill19.kattis.com/images/favicon/favicon-16x16.png"   sizes="16x16">
+        <link rel="icon" type="image/png" href="https://mcgill19.kattis.com/images/favicon/favicon-128.png"     sizes="128x128">
+        <link rel="shortcut icon"         href="https://mcgill19.kattis.com/images/favicon/favicon.ico">
+        <meta name="application-name"                content="Kattis, 2019 ICPC NENA (Qubec) Regional Qualifier">
+        <meta name="msapplication-TileColor"         content="#FFFFFF">
+        <meta name="msapplication-TileImage"         content="/images/favicon/mstile-144x144.png">
+        <meta name="msapplication-square70x70logo"   content="/images/favicon/mstile-70x70.png">
+        <meta name="msapplication-square150x150logo" content="/images/favicon/mstile-150x150.png">
+        <meta name="msapplication-wide310x150logo"   content="/images/favicon/mstile-310x150.png">
+        <meta name="msapplication-square310x310logo" content="/images/favicon/mstile-310x310.png">
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="https://mcgill19.kattis.com/css/732c7f633c3b18d7213de5628759f98c/style.css">
+    <style type="text/css"> 
+     :root {
+             --branding-border: linear-gradient(to left, #e7b763 0%, #e47f43 38%);
+     }
+
+    </style>
+
+    
+
+    <meta name="robots" content="noindex">
+
+
+
+    
+</head>
+
+<body class="header-collapsed l-body_grid"  >
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://mcgill19.kattis.com/contests/mcgill19/problems/paranoid">https://mcgill19.kattis.com/contests/mcgill19/problems/paranoid</a> (live crawl 2026-11-16; website copy, 24 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/nena-north-2019.html">nena-north-2019</a> &middot; <a href="https://web.archive.org/web/*/https://mcgill19.kattis.com/contests/mcgill19/problems/paranoid">wayback</a> &middot; <a href="https://mcgill19.kattis.com/contests/mcgill19/problems/paranoid">live</a></div>
+
+
+<header class="l-page_header">
+    <div class="page_header-arrow_expand_collapse">
+        <i class="page_header-arrow_expand_collapse-arrow"></i>
+    </div>
+    <div class="page_header-wrapper">
+        <div class="logo-container">
+            <a class="logo-link" href="https://mcgill19.kattis.com/" title="2019 ICPC NENA (Qubec) Regional Qualifier">
+                <img class="logo" src="https://mcgill19.kattis.com/images/site-logo?v=200f9ac2e8f894fa7119399bfd31094d" alt="2019 ICPC NENA (Qubec) Regional Qualifier logo" />
+            </a>
+            <h4 class="logo-container-text">2019 ICPC NENA (Qubec) Regional Qualifier</h4>
+            <button class="menu_mobile_link" >
+                <i class="fas fa-bars menu_mobile_link_icon"></i>
+            </button>
+            
+        </div>
+        <div class="branding_border"></div>
+        <div class="page_header-content">
+            <nav aria-label="Main" class="main_menu">
+                <ul>
+                        <li>
+                            <a  href="e19ba57ccbc32f2a.html" class="main_menu-item main_menu-item_link " aria-current="true" title="Standings">
+                                    <i class="fas fa-award main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Standings</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="13dbc82e14cda92c.html" class="main_menu-item main_menu-item_link " aria-current="true" title="Problems">
+                                    <i class="fas fa-puzzle-piece main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Problems</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="https://mcgill19.kattis.com/info" class="main_menu-item main_menu-item_link "  title="Info">
+                                    <i class="fas fa-info main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Info</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a  href="https://support.kattis.com" class="main_menu-item main_menu-item_link "  title="Help">
+                                    <i class="fas fa-question main_menu-item_icon"></i>
+                                <span class="main_menu-item_name ">Help</span>
+                            </a>
+                        </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+
+<div class="top_bar ">
+    
+    <div class="branding_border"></div>
+        <div class="top_bar-content-wrapper">
+            <div class="top_bar-section top_bar-section-large">
+                <nav aria-label="Breadcrumbs" class="breadcrumbs top_bar-item">
+                    <ol>
+                            <li class="breadcrumb"><a href="https://mcgill19.kattis.com/contests">Contests</a></li>
+                            <li class="breadcrumb"><a href="9cdeebadaeb3f609.html">2019 ICPC NENA (Quebec) Regional Qualifier</a></li>
+                            <li class="breadcrumb"><a href="13dbc82e14cda92c.html">Problems</a></li>
+                        <li class="breadcrumb">Paranoid</li>
+                    </ol>
+                </nav>
+
+            </div>
+
+            <div class="top_bar-section collapsible-menu-group-right top_bar-section-small items-center">
+
+    <div id="contest_time" data-props="&#123;&quot;has_start&quot;:true,&quot;elapsed_seconds&quot;:222710250,&quot;total_seconds&quot;:21600,&quot;refresh_at_start&quot;:true}" class="top_bar-item top_bar-item-right top_bar-item-button flex items-center text-xs">
+        <div class="contest-progress collapsible-menu-container session-finished">
+            <div class="py-2 top_bar-button" data-open-collapsible-menu-id="top_contest_menu">
+                <div class="only_in_contest flex gap-2 items-center">
+                    <i class="fa fa-stopwatch text-gray-200"></i>
+                    <div class="time-remaining whitespace-nowrap">
+                        <span class="count_remaining" >0:00:00</span>
+                    </div>
+                    <i class="fas fa-chevron-down top_bar-button-chevron_down"></i>
+                    <i class="fas fa-chevron-up top_bar-button-chevron_up"></i>
+                </div>
+                <div class="only_before_contest flex gap-2 items-center">
+                    <i class="fa fa-hourglass-start text-gray-200"></i>
+                        <div class="starts-in whitespace-nowrap">
+                            <span class="countdown">-2577 days 15:57:30</span>
+                        </div>
+                    <i class="fas fa-chevron-down top_bar-button-chevron_down"></i>
+                    <i class="fas fa-chevron-up top_bar-button-chevron_up"></i>
+                </div>
+                <div class="finished flex gap-2 items-center">
+                    <i class="fa fa-calendar-times text-gray-200"></i>
+                    <div class="time-remaining whitespace-nowrap">
+                        Contest is over
+                    </div>
+                    <i class="fas fa-chevron-down top_bar-button-chevron_down"></i>
+                    <i class="fas fa-chevron-up top_bar-button-chevron_up"></i>
+                </div>
+            </div>
+
+            <div id="top_contest_menu" class="collapsible-menu">
+                <span class="collapsible-menu-arrow"></span>
+                <div class="collapsible-menu-content">
+                    <h2 class="mb-2">2019 ICPC NENA (Quebec) Regional Qualifier</h2>
+                    <hr>
+                    <div class="only_in_contest">
+                        <div class="time-elapsed flex justify-between mb-2">
+                            <h4>Time elapsed</h4>
+                            <span class="count_elapsed text-right">6:00:00</span>
+                        </div>
+                        <div class="time-remaining flex justify-between">
+                            <h4>Time Remaining</h4>
+                            <span class="count_remaining text-sm">0:00:00</span>
+                        </div>
+                        <hr>
+                    </div>
+                    <div class="only_before_contest">
+                            <div class="starts-in flex justify-between mb-2">
+                                <h4>Starts in</h4>
+                                <span class="countdown">-2577 days 15:57:30</span>
+                            </div>
+                            <div class="time-remaining flex justify-between">
+                                <h4>Ends in</h4>
+                                <span class="count_until_end">-2577 days 9:57:30</span>
+                            </div>
+                        <hr>
+                    </div>
+                    <div>
+                        <div class="contest-start flex justify-between mb-2">
+                                    <h4>Start</h4>
+            2019-10-26 15:00 CEST
+                        </div>
+                        <div class="contest-end flex justify-between">
+                                <h4>End</h4>
+            2019-10-26 21:00 CEST
+                        </div>
+                    </div>
+                    <hr>
+                    <a href="e19ba57ccbc32f2a.html" class="font-bold">Visit Scoreboard</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <form method="post" style="display: inline">
+<input type="hidden" name="csrf_token" value="redacted" />        <button type="submit" name="login_and_return" class="button button-primary button-small">Log in</button>
+    </form>
+            </div>
+        </div>
+
+
+
+
+
+</div>
+
+    <main class="flex flex-col grow content_padding">
+        <div class="alerts-container">
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="l-book">
+    <div class="book-container">
+        <div id="bookmark" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="instruction-bookmark">
+                View problem statement: <span class="book-bookmark-text-subtext">Paranoid</span><i class="fas fa-chevron-left book-bookmark-text-icon"></i>
+            </div>
+        </div>
+        <div id="instructions-container" class="book-page-container grow book-page-fixed_width h-max-content">
+            <article class="book-page">
+                <div class="book-page-fixed_width">
+                    <button type="button" id="instructions-close" class="button button-inverted button-inline button-secondary book-close"><i class="fas fa-chevron-left book-close-icon"></i>Hide</button>
+                    <h1 class="book-page-heading">Problem B<br/>Paranoid</h1>
+                        
+  <div class="problembody">
+    <p>Either you are paranoid, or the CIA is sending you hidden
+    messages in the newspaper. Every day you find an article that
+    has a message hidden by separating its characters with other
+    letters. You go through the article, circling every few
+    characters, until the message is revealed. However, this is a
+    tedious process, so you would love to write a program to ease
+    the burden.</p>
+    <p>You are given a text and a target string (the hidden
+    message). You must write a program that finds the shortest
+    substring of characters in the text that contains the target
+    string as a (not necessarily contiguous) subsequence.</p>
+    <h2>Input</h2>
+    <p>The input consists of some number of pairs of texts and
+    targets, each on their own line. The end of the file indicates
+    the end of the input. The text and target are separated by an
+    equals sign (<span class="tex2jax_process">$=$</span>). The
+    target will always appear in the text. The text will contain at
+    most <span class="tex2jax_process">$10\, 000$</span>
+    characters.</p>
+    <h2>Output</h2>
+    <p>For each text/target pair, you should output the start and
+    end indices, separated by a space, of the shortest substring of
+    the text that contains the target as a (not necessarily
+    contiguous) subsequence. Indices into the text start at
+    <span class="tex2jax_process">$0$</span>. If the target appears
+    more than once with the same length subsequence, you should
+    output the indices of the first appearance.</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>HATCATBAT=CAT
+HATCTABTA=CAT
+don't forget dozens of hotdogs=food
+ZABCDEFGAABAABFGZERARBR=ABG
+this is not a conspiracy theory "at the moment".=tin hat
+</pre>
+        </td>
+        <td>
+          <pre>3 5
+3 7
+6 26
+12 15
+0 34
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+                </div>
+            </article>
+        </div>
+
+        <div id="editor-container" class="book-page-container grow static-fixed-parent" data-problem-name="paranoid" data-duplicate-file-action="https://mcgill19.kattis.com/contests/mcgill19/problems/ask"
+                                                                                        data-submit-url="/contests/mcgill19/problems/paranoid/submit"
+                                                                                        data-sourcelim="131072"
+                                                                                        data-may-submit="false"
+                                                                                        
+                                                                                        data-csrf-token="redacted"
+                                                                                        
+                                                                                        data-current-tab="edit-and-submit-tab"
+                                                                                        data-default-tab="edit-and-submit-tab">
+            <div class="tab static-fixed-content l-strip_list-flex">
+    <div class="strip-item-plain problem-view-tab-nav-container">
+        <div role="tablist" tabindex="-1" class="tab-nav problem-view-tab-nav" data-mobile-select-classes="is-hidden@md tab-select-js" data-active-page="edit-and-submit-tab">
+    <button role="tab" type="button" aria-selected="true" tabindex="0" aria-controls="edit-and-submit-tab" id="edit-and-submit-tab-link" class="tab-nav-item tab-nav-js" title="Edit &amp; Submit">Edit &amp; Submit</button>
+    <button role="tab" type="button" aria-selected="false" tabindex="-1" aria-controls="metadata-tab" id="metadata-tab-link" class="tab-nav-item tab-nav-js" title="Metadata">Metadata</button>
+    <button role="tab" type="button" aria-selected="false" tabindex="-1" aria-controls="submissions-tab" id="submissions-tab-link" class="tab-nav-item tab-nav-js" title="My Submissions">My Submissions</button>
+        </div>
+        <button type="button" class="button button-inverted button-inline button-secondary book-close-tabs">Hide <i class="fas fa-chevron-right book-close-icon"></i></button>
+    </div>
+                    <div role="tabpanel" id="edit-and-submit-tab" class="overflow-y-auto grow"  tabindex="0" aria-labelledby="edit-and-submit-tab-link" data-tabs-container="#editor-container">
+                            <div id="editor-container-intro" class="editor-container-content">
+                                <div class="editor-container-intro-half">
+                                    <div class="editor-container-intro-half-content">
+                                        <div class="editor-container-intro-content">
+                                            <p class="editor-container-intro-text">
+                                                    Please log in to submit a solution to this problem
+                                            </p>
+    <form method="post" style="display: inline" class="w-full text-center">
+<input type="hidden" name="csrf_token" value="redacted" />        <button type="submit" name="login_and_return" class="button button-primary button-medium editor-container-intro-button">Log in</button>
+    </form>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="editor-drag_highlight is-hidden">
+                                </div>
+                            </div>
+                    </div>
+                    <div role="tabpanel" id="metadata-tab" class="scrollable-container" hidden tabindex="0" aria-labelledby="metadata-tab-link" data-tabs-container="#editor-container">
+                        <div class="overflow-y-auto metadata-grid-container">
+                            <div class="metadata-grid">
+                                    <div class="card my-0 gap-3 metadata-cpu-card">
+        <i class="fas fa-tachometer-alt text-3xl self-center" style="color: #ced5e4;"></i>
+        <div class="flex flex-col gap-2 self-center">
+            <span class="info_label">CPU Time limit</span>
+            <span class="text-lg font-bold text-link">9 seconds</span>
+        </div>
+    </div>
+     <div class="card my-0 gap-3 metadata-memory-card">
+        <i class="fas fa-memory text-3xl self-center" style="color: #ced5e4;"></i>
+        <div class="flex flex-col gap-2 self-center">
+            <span class="info_label">Memory limit</span>
+            <span class="text-lg font-bold text-link">1024 MB</span>
+        </div>
+    </div>
+     <div class="card my-0 gap-3 metadata-difficulty-card">
+        <span class="self-center whitespace-nowrap difficulty_number difficulty_number-problem_view difficulty_not available">
+            ?
+        </span>
+        <div class="flex flex-col gap-2 self-center">
+            <span class="info_label">Difficulty</span>
+            <span class="text-lg font-bold text-link">Not Available</span>
+        </div>
+    </div>
+
+                                    <div class="card my-0 metadata-links-card">
+        <div class="flex flex-col gap-3">
+            <span class="info_label">Links</span>
+                <em>No links available</em>
+
+
+        </div>
+    </div>
+         <div class="card my-0 metadata-downloads-card">
+        <div class="flex flex-col gap-3">
+            <span class="info_label">Downloads</span>
+                <a href="https://mcgill19.kattis.com/contests/mcgill19/problems/paranoid/file/statement/samples.zip" class="flex gap-3" download="paranoid.zip">
+                    <i class="fas fa-file-arrow-down text-light-blue self-center"></i>
+                    Sample data files
+                </a>
+        </div>
+    </div>
+        <div class="card my-0 metadata-license-card">
+        <div class="flex flex-col gap-3">
+            <span class="info_label">Source &amp; License</span>
+                <span>
+                    <i class="fas fa-feather-pointed text-gray-200 self-center mr-1" title="Author"></i>
+                        
+                            Tom Helmuth
+                        
+                </span>
+
+
+                <span class="flex gap-3">
+                    <a rel="license" href="https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;">
+                            <img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://licensebuttons.net/l/by-sa/3.0/80x15.png" />
+                    </a>
+                </span>
+
+
+
+        </div>
+    </div>
+
+                            </div>
+                        </div>
+                    </div>
+                        <div role="tabpanel" id="submissions-tab" class="book-page static-fixed-content-no-expand" hidden tabindex="0" aria-labelledby="submissions-tab-link" data-tabs-container="#editor-container">
+                            <p align="center">
+                                You haven't made any submissions on this problem yet.
+                            </p>
+                        </div>
+            </div>
+        </div>
+        <div id="bookmark-editor" class="book-bookmark is-hidden">
+            <div class="book-bookmark-text" data-cy="editor-bookmark">
+                Editor &amp; Metadata<i class="fas fa-chevron-right book-bookmark-text-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+    </main>
+
+
+
+
+    <footer class="l-footer">
+        <nav aria-label="Footer links" class="text-center text-sm">
+            <ul class="divider-separated-list">
+                <li><a href="https://mcgill19.kattis.com/contact">Contact</a></li>
+                <li><a href="https://status.kattis.com">System Status</a></li>
+                <li><a rel="terms-of-service" href="https://mcgill19.kattis.com/contracts/current/tos">Terms of Service</a></li>
+                <li><a rel="privacy-policy" href="https://mcgill19.kattis.com/contracts/current/privacy_policy">Privacy Policy</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+
+    
+
+
+
+
+
+    
+
+</body>
+</html>

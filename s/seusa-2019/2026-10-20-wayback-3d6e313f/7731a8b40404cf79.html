@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<meta charset="utf-8">
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://ser.cs.fit.edu/ser2019/fee.php">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <title>Fee Payment</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge;" />
+    <link rel="icon" type="images/gif" href="https://web.archive.org/web/20191116215600/https://ser.cs.fit.edu/graphics/icon-icpc.gif">
+
+    
+    
+
+      <!--  style elements -->
+      <style type="text/css">
+         body      {font-family: sans-serif; margin-top:0; margin-left:5%; margin-right:5% }
+         pre       {font-family: monospace }  /* some browsers forget */
+         tt        {font-family: monospace }
+         .large    {color: black; font-size: 120%; font-weight: bold }
+         .right    {text-align: right }
+         .new      {color: darkblue; font-weight: bold; font-style: italic }
+         .hilite   {background-color: yellow}
+         .float    {float:right}
+         div.insert {float:left; text-align:center; width:160px}
+         p.item     {clear:left}
+         h.center   {text-align:center}
+         #customButton {color: green; font-size: 120%; font-weight: bold }
+      </style>
+
+      <style type="text/css" media="print">
+          .donotprint { display: none; }
+      </style>
+   </head>
+
+<body onload="showTheTotal()">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://ser.cs.fit.edu/ser2019/fee.php">https://ser.cs.fit.edu/ser2019/fee.php (2019-11-16 21:56)</a> (Wayback snapshot 2019-11-16 21:56; website copy, 3 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/seusa-2019.html">seusa-2019</a> &middot; <a href="https://web.archive.org/web/20191116215600/https://ser.cs.fit.edu/ser2019/fee.php">wayback</a> &middot; <a href="https://ser.cs.fit.edu/ser2019/fee.php">live</a></div>
+
+
+
+
+<!--
+Omit navigations links to save space and fit on one page?
+-->
+
+<h2 align="center">Fee Payment</h2>
+
+
+<em>Instructions:</em> Please <b>fill-in</b> the information requested in this form.
+Furthermore, registration at
+<a href="https://web.archive.org/web/20191116215600/http://icpc.baylor.edu">ICPC WWW site</a> is <b>required</b> for participation.
+Team composition can be indicated later at the ICPC WWW site, but early payment of
+the number of people coming is appreciated.
+Do <b>not</b> bring payment to the contest sites.
+Pay by credit card or mail a check to the address below.
+Use this form more than once, if paying by separate means.
+Address questions or problems to
+<tt>ser&#64;cs&#46;fit&#46;edu</tt>
+
+<p>
+<form id="registrationForm" name=people method=post onsubmit="return validateForm()" action="https://web.archive.org/web/20191116215600/https://ser.cs.fit.edu/ser2019/submit.php">
+<input type="hidden" name="subject" value="SER2019 registration">
+<p>
+<b>Your E-mail:</b>  <input type=text id="email" name="email" size="45" placeholder="you@example.com"><br>
+
+<p>
+<b>Institution:</b>
+
+
+&nbsp;&nbsp;
+<b>
+<font color="red">
+Division:
+</font></b>
+<select name="division">
+  <option value="none" selected>please select division 1 or 2
+  <option value="division1 (harder problem set)">division 1 (harder problem set)
+  <option value="division2 (easier problem set)">division 2 (easier problem set)
+</select>.
+<br>
+Teams from the same institution <b>must</b> compete in the same division.
+
+<p>
+  <b>Fee:</b>
+  <select name="fee" onchange="showTheTotal()">
+    <!-- four weeks before the competiton   -->
+    <option value="50">$50 per person, registration before Sat, 12 Oct 2019
+    <option value="60" selected>$60 per person, registration after Sat, 12 Oct 2019
+  </select> &nbsp;
+Today is
+.
+We try hard to accomodate all teams wanting to particiate in SER2019
+no matter how late they reigster,
+but our options deteriorate after the deadline and after other teams have made plans.
+
+<p>
+<b>Attendees:</b>
+<select name="teams" onchange="showTheTotal()">
+  <option>0
+  <option selected>1
+  <option>2
+  <option>3
+  <option>4
+  <option>5
+  <option>6
+  <option>7
+  <option>8
+  <option>9
+  <option>10
+</select>
+teams of three,
+<select name="coaches" onchange="showTheTotal()">
+  <option>0
+  <option selected>1
+  <option>2
+  <option>3
+  <option>4
+  <option>5
+  <option>6
+  <option>7
+  <option>8
+  <option>9
+  <option>10
+  <option>11
+</select>
+coaches or assistant coaches,
+<select name="reserves" onchange="showTheTotal()">
+  <option>-1
+  <option selected>0
+  <option>1
+  <option>2
+  <option>3
+  <option>4
+  <option>5
+  <option>6
+  <option>7
+</select>
+total reserves (for all teams), and
+<select name="guests" onchange="showTheTotal()">
+  <option selected>0
+  <option>1
+  <option>2
+  <option>3
+  <option>4
+  <option>5
+  <option>6
+  <option>7
+</select>
+total additional attendees or guests (for all teams).
+Teams of three are required by ICPC rules.
+Total number of attendees and the total fee:
+<b><input class="large" type=text name=showTotal readonly size="30"></b>.
+
+<p>
+<b>Contest site:</b>
+<select name="site">
+  <option selected value="none">select contest site ...</option>
+  <option value="College of Charleston">College of Charleston in Charleston, South Carolina</option>
+  <option value="Florida International University, Miami, Florida">Florida International University, Miami, Florida</option>
+  <option value="Kennesaw State University, Marietta, Georgia">Kennesaw State University, Marietta, Georgia</option>
+  <option value="UWF, Pensacola">University of West Florida in Pensacola, Florida</option>
+</select>
+
+<p>
+<center>
+<button id="customButton">Pay by Credit Card!</button>
+</center>
+
+
+
+<p class="donotprint">
+<em>Remember:</em> Create teams at the <a href="https://web.archive.org/web/20191116215600/http://icpc.baylor.edu">ICPC WWW site</a>.
+<select name="test">
+  <option selected>Huh?!
+  <option>Yes, we have.
+  <option>No, but we will right away.
+</select>  &nbsp;
+All individuals (team members, coaches, etc.)
+must be completely registered with the ICPC,
+but they may be added later.
+
+<p class="donotprint">
+<em>Optional:</em>  Nominating a contest site and site director for SER 2020.  Let us have a site in every state!<br>
+Person:  <input type=text id='director' name="director" size="32">.
+E-mail:  <input type=text name="director email" size="30">.
+
+<p class="donotprint">
+The teams' most favored Unix IDE:
+<input type=text id='ide' name="ide" size="18">;
+programming language:  <input type=text id=pl name="pl" size="15">.<br>
+
+
+<!--If not paying by credit card, -->
+<h2>Pay by Check</h2>
+If you don't wish to pay by credit card, 
+you may pay by check.
+Make the check for
+<input class="large right"  type=text name="total" readonly size=4> dollars,
+and payable to:
+<font color=maroon>
+ACM Southeast Region of ICPC.
+</font>
+(The federal tax id is 27-2121960.)
+Print this form and mail with the check to:
+
+<p>
+<table style='color:maroon'>
+<tr><td width="300px">ACM Southeast Region of ICPC</td></tr>
+<tr><td width="500px">Attn: R Stansifer, Computer Engineering and Sciences</td></tr>
+<tr><td>Florida Institute of Technology</td></tr>
+<tr><td>150 West University Blvd.</td></tr>
+<tr><td>Melbourne, FL 32901-6975</td></tr>
+</table>
+
+<div class="donotprint">
+<p>
+Click
+on this button to <input type="submit" value="send the data">
+on this page just to be sure we know the check is coming as soon as possible.
+</div>
+</form>
+
+</body>
+</html>
+

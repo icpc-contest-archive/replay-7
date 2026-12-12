@@ -1,0 +1,166 @@
+<html>
+<head>
+<meta charset="utf-8">
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://hc3.seas.harvard.edu/hc3/bospre/bospre-rules-2019.html">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+  <meta http-equiv="Cache-Control" content="no-store">
+  <meta http-equiv="Pragma" content="no-cache">
+  <title>ACM Boston Preliminary (BOSPRE 2019) Programming Contest Rules</TITLE>
+  <link rel=StyleSheet href="https://web.archive.org/web/20240728103109/https://hc3.seas.harvard.edu/hc3/bospre/bospre.css" type="text/css" media=screen>
+</head>
+<body bgcolor="#000000">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://hc3.seas.harvard.edu/hc3/bospre/bospre-rules-2019.html">https://hc3.seas.harvard.edu/hc3/bospre/bospre-rules-2019.html (2024-07-28 10:31)</a> (Wayback snapshot 2024-07-28 10:31; website copy, 9 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/nena-east-2019.html">nena-east-2019</a> &middot; <a href="https://web.archive.org/web/20240728103109/https://hc3.seas.harvard.edu/hc3/bospre/bospre-rules-2019.html">wayback</a> &middot; <a href="https://hc3.seas.harvard.edu/hc3/bospre/bospre-rules-2019.html">live</a></div>
+
+  <CENTER><H1>ACM Boston Preliminary (BOSPRE 2019)
+      <BR>Programming Contest Rules</H1></CENTER>
+  <ul><FONT SIZE="4">
+  <li> <font COLOR="blue"> So far these rules have NOT
+       changed from last year.</font>
+  <li> The rules for BOSPRE are the
+       <A HREF="https://web.archive.org/web/20240728103109/https://www.cs.rit.edu/~icpc/rules.html">
+       Northeast North America Regional Rules</A>
+       unless specified otherwise in the following.
+  </ul>
+
+  <CENTER><H2>Conduct</H2></CENTER>
+
+  <ul>
+  <li> TEAM LEADER: Each team must have a team leader who is responsible
+       for enforcing the following:
+       <ul>
+       <li> During the contest the team may use only one computer to
+            access their contest account, and at most one separate
+	    computer to browse the web.
+       <li> The team may NOT browse the web from the computer they
+            use to access their contest account.
+       <li> The team may NOT upload or download files into their
+            contest account, either directly, or by using cut-and-paste.
+       <li> The team may NOT access videos on the web (to avoid overloading
+            the WIFI).
+       <li> The team may NOT print web pages (to avoid overloading
+            the printer).
+       </ul>
+       These rules are also monitored by the host site management.
+  <li> PRINTED MATERIALS:
+       Teams are permitted to bring and use printed materials.
+  <li> NOTE ON REGIONAL CONTEST DIFFERENCES:
+       Regional and World Final Contests only allow you
+       to bring and use a 25 page
+       <A HREF="https://web.archive.org/web/20240728103109/https://icpc.baylor.edu/worldfinals/on-site-registration">
+       Team Reference Document</A> and prohibit internet access.
+  </ul>
+
+  <CENTER><H2>Computers</H2></CENTER>
+
+  <ul>
+  <li> LAPTOPS: You must use your own laptops during the contest.
+       You may bring mice and keyboards to attach to your laptops,
+       but you may NOT bring displays (as some teams travel by
+       subway and cannot easily carry a display).
+  <li> TERMINAL:
+       The laptop you use to access your contest account (your `terminal')
+       CANNOT be used for ANY other internet access.
+  <li> BROWSING WEB:
+       You may use a SECOND laptop during the contest to browse the web.
+       This laptop MUST NOT be used to access the contest account.
+       You should use the second laptop ONLY to find information you
+       need to solve contest problems, least you overload the WiFi
+       or internet services.  You SHOULD NOT print web pages, least
+       you overload the printer.
+  <li> BOSPRE USB: You SHOULD use the
+       <A HREF="https://web.archive.org/web/20240728103109/https://hc3.seas.harvard.edu/hc3/bospre/usb/bospre-usb-download.html">
+       BOSPRE USB `live usb' flash drive operating system</A>
+       for both your terminal and web browsing laptops.
+       <UL>
+       <LI>
+       Its up to your coach whether or not you are REQUIRED to use
+       BOSPRE USB.<BR>Coaches whose schools are likely to qualify for regionals
+       are strongly encouraged to use BOSPRE USB.
+       <LI>
+       If BOSPRE USB does not work for you, you may use your own
+       software on your laptop (be prepared), but after the contest
+       help us fix BOSPRE USB so it will work for everyone.
+       </UL>
+  </ul>
+
+  <CENTER><H2>Programming Environment</H2></CENTER>
+
+  <ul>
+  <li> CONTEST SERVER AND ACCOUNTS:
+       All work is done on a contest server which is a very large
+       computer in the cloud.  A few days before the contest teams
+       are given their contest accounts and team coaches are given
+       passwords to these accounts.  Teams should verify that their
+       laptops can access these accounts BEFORE the teams come to BOSPRE.
+  <li> PROGRAMMING ENVIRONMENT: The programming environment is the
+       <A HREF="https://web.archive.org/web/20240728103109/https://icpc.baylor.edu/worldfinals/programming-environment">
+       World Finals Programming Environment</A>, except that all work
+       is done on a central server and:
+       <ul>
+       <li> Makefile, sample.in, and sample.test files are provided for testing.
+       <li> The ONLY editors are vi/vim, nano, gedit, and emacs.
+       <li> NO IDE's are provided (they are too slow over internet).
+       <li> C is compiled with -g and -Dinline=static instead of -O2.
+       <li> C++ is compiled with -g and -std=gnu++11 instead of -O2
+            and -std=gnu++14.  C++ files must have .cc extension.
+       <li> JAVA is executed with the -ea flag added.
+       <li> Python2 is used for both compilation and interpretation of PYTHON.
+       <li> The operating system is CentOS 7 instead of UBUNTU.
+       </ul>
+  </ul>
+
+  <CENTER><H2>Scoring</H2></CENTER>
+
+  <ul>
+  <li> JUDGE'S TEST CASE FEEDBACK:
+       For the 3 easiest problems, in the event of an incorrect
+       solution the autojudge will provide feedback by email of
+       the first failed test case input and output.
+  <li> NO TIME PENALTY: There is no time penalty for an incorrect solution.
+       (Note that Regional and World Final Contests have a 20 minute time
+       penalty for each incorrect submission.)
+  <li> FORMAT ERRORS SCORED AS INCORRECT OUTPUT:
+       Output Format Errors will be scored as
+       Incorrect Output (aka Wrong Answer)
+       unless they involve only spacing and capitalization.
+  <li> PRACTICE PROBLEMS: To allow teams unfamiliar with the programming
+       environment to get up to speed,
+       there is a set of
+       practice problems in addition to the regular contest problems.
+       Practice problems are just like regular contest problems EXCEPT:
+       <UL>
+       <LI> they the DO NOT COUNT in the contest scoring
+       <LI> they DO NOT appear on the regular scoreboard
+       <LI> they may be done DURING OR BEFORE the contest
+       <LI> host site management can give help on ANY aspect of a PRACTICE
+       problem, including details of algorithm design and code
+       </UL>
+       See the
+       <A HREF="https://web.archive.org/web/20240728103109/https://hc3.seas.harvard.edu/hc3/bospre/help/common/practice">Practice Problems Help File</A>
+       for details.
+  <li> SCORING DETAILS:
+       Problem scores are first computed by the autojudge.  Correct scores are
+       considered final, while incorrect scores are
+       confirmed by the human judge, who may change the score if there
+       is an error in scoring.
+       Scores might also change if a systemic scoring error is
+       discovered and all submissions for a particular problem
+       are re-scored.  Completely Correct scores might be changed to
+       incorrect during systemic re-scoring, but this is extremely unusual
+       and has never happened
+       during a BOSPRE contest.
+       By rule, a Completely Correct score will NOT BE CHANGED during the last
+       2 hours of the contest.
+       The time of a submission is NOT adjusted for a re-scored problem.
+       Scoring changes are reported to teams via email, and a summary of
+       scores is reported on the scoreboard.
+       Scoring errors are considered to be `luck of the contest events',
+       and it is the responsibility of the judge to ensure that they
+       are rare and free of intentional bias.
+  <li> See <A HREF="73e8ec1a078f2cbf.html">Help Files</A> for more details.
+  </FONT></ul>
+</body>
+</html>

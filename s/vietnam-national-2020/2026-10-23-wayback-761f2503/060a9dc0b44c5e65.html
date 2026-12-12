@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vietnam-national20.kattis.com/problems/greatestpair">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Greatest Pair &ndash; Kattis, ICPC Vietnam National Programming Contest 2020</title>
+
+    <link href="https://web.archive.org/web/20210305103825/https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/base/jquery-ui.min.css" rel="stylesheet">
+
+    
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://web.archive.org/web/20210305103825/https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <link href="https://web.archive.org/web/20210305103825/https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,800,700italic,800italic%7CMerriweather:400,400italic,700" rel="stylesheet" type="text/css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://web.archive.org/web/20210305103825/https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap datetimepicker CSS-->
+    <link href="https://web.archive.org/web/20210305103825/https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datetimepicker/4.17.47/css/bootstrap-datetimepicker.min.css" rel="stylesheet">
+
+    <!-- DateRangePicker CSS -->
+    <link href="https://web.archive.org/web/20210305103825/https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://web.archive.org/web/20210305103825/https://cdnjs.cloudflare.com/ajax/libs/select2/3.5.4/select2.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="../../_assets/ca/cab195e4614fb17b85996f5e9772a024270facd29fed48d56676a2dc984d9721.ico" />
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="https://web.archive.org/web/20210305103825/https://vietnam-national20.kattis.com/css/system.css?03bf93=">
+    <style type="text/css">
+          .header {
+         background-color: #9a9a9a;
+     }
+     .header .main-nav > ul > li.current:before {
+         border-bottom-color: #9a9a9a;
+     }
+
+         </style>
+
+    
+
+    
+    
+
+    
+    <meta name="robots" content="noindex">
+    
+
+
+
+
+
+    
+
+    
+    <style type="text/css">
+        .header { margin-bottom: 0; }
+        .page-content.single { padding: 0; }
+        .problem-headline h1 { margin-top: 0; }
+    </style>
+
+</head>
+
+<body class="page-master-layout page-problem page-problem-layout page-contest">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://vietnam-national20.kattis.com/problems/greatestpair">https://vietnam-national20.kattis.com/problems/greatestpair (2021-03-05 10:38)</a> (Wayback snapshot 2021-03-05 10:38; website copy, 96 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/vietnam-national-2020.html">vietnam-national-2020</a> &middot; <a href="https://web.archive.org/web/20210305103825/https://vietnam-national20.kattis.com/problems/greatestpair">wayback</a> &middot; <a href="https://vietnam-national20.kattis.com/problems/greatestpair">live</a></div>
+
+
+
+<div id="wrapper">
+    <header class="header">
+    <div class="background">
+        
+        <div class="wrap">
+            <div class="fl">
+                                    <a href="ecbef9e852dae5dd.html"><img class="logo" src="../../_assets/67/67ad70d4e26732c522c22808e1eb0c774dfbc51cd74ffd21f8edb57550e0a958.png" alt="" /></a>
+                                <div class="title-wrapper">
+                    <div class="header-title">ICPC Vietnam National Programming Contest 2020</div>
+                    <nav class="main-nav">
+                        <ul>
+                                                                                            
+                                <li class=""><a href="cf6fe05d0042de94.html">Standings</a></li>
+                                                                                            
+                                <li class=""><a href="6932d9d45f0fa779.html">Problems</a></li>
+                                                                                            
+                                <li class=""><a href="0ca9632304c09987.html">Documentation</a></li>
+                            
+                                                    </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="user-side fr">
+
+                <nav class="user-nav">
+                    <ul class="user-nav-ul">
+                        
+                                                                                    <li><a class="btn dark-bg" href="51cfdf96f63ad271.html">Log in</a></li>
+                                                                        </ul>
+
+                </nav>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!--[if IE]>    <div class="alert alert-warning" role="alert">
+        <strong>You are using an outdated browser!</strong> Some features might not look or work like expected. Kattis supports the last two versions of major browsers. Please consider upgrading to a recent version!    </div>
+    <![endif]-->
+
+    
+    
+            <div class="wrap">
+                
+
+
+
+
+
+                </div>
+    
+    
+
+    <div class="container" style="width: 1170px!important">
+        
+    
+    
+
+
+        
+                            <div class="page-content boxed clearfix contest-header">
+                    <section class="box clearfix main-content">
+                            <div id="contest_time" data-props="{&quot;has_start&quot;:true,&quot;elapsed_seconds&quot;:9538705,&quot;total_seconds&quot;:&quot;18000&quot;,&quot;refresh_at_start&quot;:true}">
+    <div class="contest-progress session-finished">
+            <div class="info upper">
+                <div class="col-md-3 text-left no-pad">
+                    <h4>Start</h4>
+                                2020-11-14 16:00 AKST
+                </div>
+                <div class="col-md-6 text-center">
+                    <h2 class="title">ICPC Vietnam National Programming Contest 2020</h2>
+                </div>
+                <div class="col-md-3 text-right no-pad">
+                    <h4>End</h4>
+                                2020-11-14 21:00 AKST
+                </div>
+            </div>
+            <div class="progress">
+                                                                    <div class="progress-bar" style="width: 100.00%">
+                <div class="nearend">
+                    The end is near!                </div>
+
+                <div class="finished">
+                    Contest is over.                </div>
+
+                <div class="nostart">
+                    Not yet started.                </div>
+
+                <div class="notstarted">
+                    Contest                    is starting in                    <span class="countdown">-110 days 9:38:25</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="info only_in_contest">
+            <div class="fl">
+                <h4>Time elapsed</h4>
+                <span class="count_elapsed">5:00:00</span>
+            </div>
+
+            <div class="fr">
+                <h4>Time remaining</h4>
+                <span class="count_remaining">0:00:00</span>
+            </div>
+        </div>
+    </div>
+
+    </div>
+                    </section>
+                </div>
+                    
+
+        
+        <div class="col-xs-9" style="padding: 0">
+            <div class="page-content single clearfix">
+                <section class="box clearfix main-content">
+                    
+                    
+
+<div class="problem-wrapper" data-copied-to-clipboard-text="Copied!">
+
+    <div class="problem-headline clearfix">
+        <div class="headline-wrapper"><h1>Problem G<br/>Greatest Pair</h1></div>
+    </div>
+
+            
+  <div class="problembody">
+    <p>You are given a tree with <span class=
+    "tex2jax_process">$n$</span> vertices. Each edge has a
+    <b class="bfseries">weight</b>, and each vertex has a <b class=
+    "bfseries">label</b>. We denote the label of vertex
+    <span class="tex2jax_process">$i$</span> as <span class=
+    "tex2jax_process">$label(i)$</span>.</p>
+    <p>A simple path from vertex <span class=
+    "tex2jax_process">$s$</span> to vertex <span class=
+    "tex2jax_process">$t$</span> is defined as an ordered sequence
+    of vertices <span class="tex2jax_process">$v_0 \rightarrow v_1
+    \rightarrow v_2 \rightarrow \ldots \rightarrow v_ k$</span>,
+    where <span class="tex2jax_process">$v_0 = s, v_ k = t$</span>,
+    and all <span class="tex2jax_process">$v_ i$</span> are unique.
+    For each valid index <span class="tex2jax_process">$i$</span>,
+    <span class="tex2jax_process">$v_ i$</span> and <span class=
+    "tex2jax_process">$v_{i+1}$</span> are connected directly by an
+    edge. Note that there exists a simple path between every pair
+    of vertices in a tree.</p>
+    <p>We define:</p>
+    <ul class="itemize">
+      <li>
+        <p><span class="tex2jax_process">$dist(u, v)$</span> as the
+        sum of the <b class="bfseries">weight</b> of all edges on
+        the simple path from <span class=
+        "tex2jax_process">$u$</span> to <span class=
+        "tex2jax_process">$v$</span>.</p>
+      </li>
+      <li>
+        <p><span class="tex2jax_process">$greatness(u, v) = dist(u,
+        v) \cdot gcd(label(u), label(v))$</span>.</p>
+      </li>
+    </ul>
+    <p>Please find the two different vertices <span class=
+    "tex2jax_process">$u$</span> and <span class=
+    "tex2jax_process">$v$</span> with maximum <span class=
+    "tex2jax_process">$greatness(u, v)$</span>.</p>
+    <h2>Input</h2>
+    <p>The input contains multiple test cases, each test case is
+    presented as below:</p>
+    <ul class="itemize">
+      <li>
+        <p>The first line contains a single integer <span class=
+        "tex2jax_process">$n$</span> <span class=
+        "tex2jax_process">$(2 \le n \le 10^5)$</span>. The sum of
+        <span class="tex2jax_process">$n$</span> among all test
+        cases does not exceed <span class=
+        "tex2jax_process">$10^5$</span>.</p>
+      </li>
+      <li>
+        <p>The second line contains <span class=
+        "tex2jax_process">$n$</span> integers, the <span class=
+        "tex2jax_process">$i$</span>-th integer is <span class=
+        "tex2jax_process">$label(i)$</span> <span class=
+        "tex2jax_process">$(1 \le label(i) \le 5 \cdot
+        10^5)$</span>.</p>
+      </li>
+      <li>
+        <p>In the next <span class="tex2jax_process">$n-1$</span>
+        lines, each line contains three integers <span class=
+        "tex2jax_process">$u$</span>, <span class=
+        "tex2jax_process">$v$</span> and <span class=
+        "tex2jax_process">$w$</span> <span class=
+        "tex2jax_process">$(1 \le u, v \le n, 1 \le w \le
+        10^6)$</span> describing an edge of weight <span class=
+        "tex2jax_process">$w$</span> connecting two vertices
+        <span class="tex2jax_process">$u$</span> and <span class=
+        "tex2jax_process">$v$</span>.</p>
+      </li>
+    </ul>
+    <p>The input ends with a line containing a single <span class=
+    "tex2jax_process">$0$</span> which is not a test case.</p>
+    <h2>Output</h2>
+    <p>For each test case, print a single line containing the
+    maximum value of <span class="tex2jax_process">$greatness(u,
+    v)$</span>.</p>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>2
+10 10
+1 2 10
+0
+</pre>
+        </td>
+        <td>
+          <pre>100
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+    
+</div>
+
+
+                </section>
+            </div>
+        </div>
+        <div class="col-xs-3" style="padding-right: 0; width: 285px!important">
+            
+<div class="page-content single clearfix">
+    <section class="box clearfix main-content" style="padding: 15px">
+        <div class="problem-sidebar sidebar-info"><div class="alt-buttons"><a style="width: 242px"href="https://web.archive.org/web/20210305103825/https://vietnam-national20.kattis.com/problems/greatestpair/submit"class="kat-button kat-primary small"data-toggle="tooltip"data-placement="top"title="Submit"><i class="fa fa-upload"></i> Submit</a></div><div class="sidebar-info"><div class="problem-button-wrap"><div class="btn-group btn-group-sm btn-group-justified"></div></div></div><div class="sidebar-info"><p><strong>Problem ID: </strong> greatestpair</p><p><strong>CPU Time limit: </strong> 5 seconds</p><p><strong>Memory limit: </strong> 1024 MB</p><div class="problem-download"><p><strong>Download: </strong><br><a href="https://web.archive.org/web/20210305103825/https://vietnam-national20.kattis.com/problems/greatestpair/file/statement/samples.zip"download="greatestpair.zip"}>Sample data files</a><br></p></div></div></div>
+    </section>
+</div>
+
+<div class="page-content single clearfix" style="margin-top: -15px">
+    <section class="box clearfix main-content problem-sidebar" style="padding: 5px 15px">
+        <div class="sidebar-info">
+            
+                            <p>
+                    <strong>Source:</strong>
+                                            The 2020 ICPC Vietnam National Contest
+                                    </p>
+            
+                            <p>
+                    <strong>License:</strong>
+                                            <a rel="license" href="https://web.archive.org/web/20210305103825/https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;">
+                                                                <img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://web.archive.org/web/20210305103825/https://licensebuttons.net/l/by-sa/3.0/80x15.png" />
+                                                                </a>
+                                    </p>
+            
+            
+            
+                    </div>
+    </section>
+</div>
+
+
+        </div>
+    </div>
+
+
+</div>
+
+
+<div id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-info col-md-2 ">
+                
+                            </div>
+            <div class="footer-powered col-md-8">
+                <h4>
+                                    Powered by&nbsp;Kattis                                  </h4>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.comp.nus.edu.sg/~acmicpc/">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <title>2018 ICPC Asia Singapore Regional Contest</title>
+    <meta charset="UTF-8"/>
+    <meta name="description" content="This webpage contains information about the 2018 ICPC Asia Singapore Regional Contest sponsored by ICPC Foundation and hosted by School of Computing, National University of Singapore. It starts with the Online Preliminary contest on Saturday, 15 September 2018, 10AM-3PM SGT followed by the Onsite contest for 60 advancing teams on 12-13-14 December 2018.">
+    <meta name="keywords" content="2018 ICPC Asia Singapore Regional Contest Online Preliminary SoC School of Computing NUS National University of Singapore Steven Halim">
+    <link rel="icon" href="https://www.comp.nus.edu.sg/~acmicpc/images/icpc.png">
+
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.11.2/themes/smoothness/jquery-ui.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css">
+
+    <style>
+      html {
+        background-color: black;
+        overflow: -moz-scrollbars-vertical; 
+        overflow-y: scroll;
+      }
+
+      #rcdcontact {
+        position: fixed;
+        top: 0px;
+        right: 0px;
+        opacity: 0.5;
+      }
+
+      #rcdcontact:hover { opacity: 1.0; }
+
+      div.row {
+        padding-top: 100px;
+        padding-bottom: 100px;
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+
+      div.sponsor {
+        background-color: white;
+        padding-top: 10px;
+        padding-bottom: 10px;
+      }
+
+      div.tab-pane {
+        padding-top: 10px;
+      }
+
+      div.topside {
+        padding-top: 150px;
+        padding-bottom: 0px;
+        padding-left: 0px; /* special */
+        padding-right: 0px;
+        background-color: white;
+        color: black;
+      }
+
+      div.topside a {
+        color: #003D7C;
+        text-decoration: none;
+      }
+
+      div.choice {
+        padding: 20px;
+        background-color: #183765;
+      }
+
+      td.choice {
+        background-color: darkgrey;
+        cursor: pointer;
+      }
+
+      table.highlight td.choice:hover {
+        background-color: khaki;
+        color: black;
+      }
+
+      table.highlight a:hover { color: #003D7C; }
+
+      div.prelim {
+        background-color: #EF7C00; /* NUS Orange */
+        color: white;
+        padding-top: 100px;
+        padding-bottom: 100px;
+      }
+
+      #prel-registration a.btn-primary {
+        background-color: #003D7C;
+      }
+
+      #prel-faq dt { padding-top: 10px; }
+
+      blockquote {
+        font-size: 90%;
+        font-weight: normal;
+      }
+
+      #prel-faq dd { padding-bottom: 10px; }
+
+      div.prelim a { color: Silver; }
+
+      #reg-registration a.btn-primary {
+        background-color: #003D7C;
+      }
+
+      div.comm {
+        background-color: #003D7C; /* NUS Blue */
+        padding-top: 40px;
+        padding-bottom: 40px;
+        color: white;
+      }
+
+      div.comm a { color: LightGray; }
+
+      .dl-horizontal dt {
+        white-space: normal;
+        width: 200px; 
+      }
+
+      .dl-horizontal dd {
+        margin-left: 220px;
+        margin-bottom: 10px;
+      }
+
+      .beige { background-color: beige; }
+      .bisque { background-color: bisque; }
+      .blue { color: blue; }
+      .red { background-color: red; color: white; }
+      .centercontent { text-align: center; }
+    </style>
+  </head>
+
+  <body>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://www.comp.nus.edu.sg/~acmicpc/">https://www.comp.nus.edu.sg/~acmicpc/</a> (live crawl 2026-12-10; website copy, 1 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/singapore-2018.html">singapore-2018</a> &middot; <a href="https://web.archive.org/web/*/https://www.comp.nus.edu.sg/~acmicpc/">wayback</a> &middot; <a href="https://www.comp.nus.edu.sg/~acmicpc/">live</a></div>
+
+    <nav class="navbar navbar-default navbar-fixed-top">
+      <div class="container-fluid">
+        <div class="row sponsor">
+          <div class="col-lg-4 col-md-5 col-sm-7 col-xs-7 centercontent">
+            <h4>Diamond Sponsors</h4>
+            <span style="display: none;">Diamond</span>&nbsp;<a href="https://www.indeed.com.sg/" target="_blank" title="We help people get jobs"><img alt="Indeed" id="indeed" class="gold" src="https://www.comp.nus.edu.sg/~acmicpc/images/Indeed_Logo_RGB.png" height="60">&nbsp;&nbsp;&nbsp;</a><a href="https://www.seagroup.com/home" target="_blank" title="connecting the dots"><img alt="Sea" id="sea" class="gold" src="https://www.comp.nus.edu.sg/~acmicpc/images/Sea_Logo_Design_horizontal.png" height="60"></a>
+          </div>
+
+          <div class="col-lg-3 col-md-4 col-sm-5 col-xs-5 centercontent">
+            <h4>Bronze Sponsors</h4>
+            <span style="display: none;">Bronze</span>&nbsp;
+            <a href="https://www.jumptrading.com/" target="_blank" title=""><img alt="Jump Trading"  class="bronze" id="jump" src="https://www.comp.nus.edu.sg/~acmicpc/images/jump.svg" height="50"></a>&nbsp;
+            <a href="https://drw.com/" target="_blank" title=""><img alt="DRW" class="bronze" id="drw" src="https://www.comp.nus.edu.sg/~acmicpc/images/DRW_logo_RGB_DarkBlue_LightBlue.png" height="30"></a>&nbsp;
+            <a href="https://www.kattis.com" target="_blank" title="We Help You Hire Great Technical Talent"><img alt="Kattis" class="bronze" src="https://www.comp.nus.edu.sg/~acmicpc/images/kattis.png" height="70"></a>
+          </div>
+
+          <div class="col-lg-2 col-md-3 hidden-sm hidden-xs centercontent">
+            <h4>Tools</h4>
+            <span style="display: none;">Tools</span>&nbsp;
+            <img alt="JetBrains" class="bronze" src="https://www.comp.nus.edu.sg/~acmicpc/images/JB-sponsor-logo_JB-zag-full-color-on-light.png" height="70">
+          </div>
+
+          <div id="host" class="col-lg-3 hidden-md hidden-sm hidden-xs centercontent">
+            <h4>Host</h4>
+            <a href="http://www.comp.nus.edu.sg" target="_blank"><img alt="NUS SoC" class="gold" src="https://www.comp.nus.edu.sg/~acmicpc/images/nussoc.png" height="70"></a>
+          </div>
+
+          <a id="rcdcontact" class="btn btn-primary" href="#committees">Contact RCD</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-fluid">
+      <div class="row topside centercontent">
+        <a href="https://icpc.baylor.edu" target="_blank"><img class="img img-responsive" src="https://www.comp.nus.edu.sg/~acmicpc/images/20181010-ACM-ICPC-web-banner.png" alt="2018 ICPC Asia Singapore Regional Contest"></a>
+      </div>
+
+      <div class="row choice">
+        <center>
+          <table class="highlight" width="95%">
+            <tr>
+              <td class="choice" width="48%" align="center" style="border: 1px #183765; border-style: solid; border-radius: 15px; padding: 5px" onclick="$('#prel').trigger('click');">
+                <h2><a id="prel" href="#preliminary" target="_blank">Preliminary Contest<br>(Online, The Contest is Over)</a></h2>
+                <h3>Sat, 15 Sep 2018, 10AM-3PM SGT</h3>
+              </td>
+              <td width="4%"><h1 align="center">&rightarrow;</h1>
+              </td>
+              <td class="choice" width="48%" align="center" style="border: 1px #183765; border-style: solid; border-radius: 15px; padding: 5px" onclick="$('#reg').trigger('click');">
+                <h2><a id="reg" href="#regional" target="_blank">Regional Contest<br>(Onsite)</a></h2>
+                <h3>Wed-Thu-Fri, 12-13-14 Dec 2018</h3>
+              </td>
+            </tr>
+          </table>
+        </center>
+      </div>
+
+      <div class="row prelim" id="preliminary">
+        <div class="centercontent">
+          <h1>2018 ICPC Asia Singapore Preliminary Contest (Online)</h1>
+          <h3>Saturday, 15 September 2018, 10AM-3PM SGT (GMT+8) <i><span id="days1"> (999 days to go)</span></i></h3>
+        </div>
+
+        <div role="tabpanel">
+          <ul id="tab-preliminary" class="nav nav-tabs" role="tablist">
+            <li role="presentation" class="active"><a href="#prel-about">About</a></li>
+            <li role="presentation"><a href="#prel-rules">Rules</a></li>
+            <li role="presentation"><a href="#prel-registration">Registration</a></li>
+            <li role="presentation"><a href="#prel-faq">FAQ</a></li>
+            <li role="presentation"><a href="#prel-contest">Contest Info</a></li>
+            <li role="presentation"><a href="#prel-scoreboard">Scoreboard</a></li>
+            <li role="presentation"><a href="#prel-rcdreport">RCD Report</a></li>
+          </ul>
+
+          <div class="tab-content">
+            <!-- <div role="tabpanel" class="tab-pane active" id="prel-splash">
+              <h3><span class="blue">The details of the Preliminary Contest is temporarily hidden in order to focus on the upcoming Regional Contest below. You can still view the details of the completed Preliminary Contest by clicking the respective tabs.</span></h3>
+            </div> -->
+            
+            <div role="tabpanel" class="tab-pane active" id="prel-about">
+              <ul>
+                <li>The ICPC (International Collegiate Programming Contest) is a programming championship held annually under the auspices of ICPC Foundation.</li>
+
+                <li>NUS School of Computing is pleased to welcome the participation of <a href="https://icpc.baylor.edu/download/regionals/rules/EligibilityDecisionTree-2018.pdf" target="_blank">all eligible students in Asian universities</a>, especially those in the <a href="https://icpc.baylor.edu/regionals/finder/apsep-2018" target="_blank">Asia Southeast and Pacific sub-region</a>, i.e. South Korea, Japan, Taiwan, Vietnam, Thailand, Malaysia, Philippines, Indonesia, Cambodia, Myanmar, Singapore, Laos, and Brunei Darussalam.</li>
+
+                <li>NUS School of Computing last held ICPC Asia Singapore back in <a href="https://www.comp.nus.edu.sg/~acmicpc/2015/">2015</a> and 2007.</li>
+
+                <li>The 2018 ICPC Asia Singapore Regional has been started with this Preliminary Contest (online) and will be followed by the <a href="#regional">Regional Contest (onsite)</a>.</li>
+
+                <li>The Preliminary Contest has been held <a href="#preliminary" onclick="$('#tab-preliminary li:eq(4) a').tab('show');">online</a> on <a href="https://www.timeanddate.com/worldclock/fixedtime.html?iso=20180915T0200" target="_blank">Saturday, 15 September 2018, 10AM-3PM SGT (GMT+8)</a>. This timing is convenient for most time zones in Asia Southeast and Pacific (GMT+6.30 to GMT+9).</li>
+
+                <li>The official page of this contest at ICPC website can be found <a href="https://icpc.baylor.edu/regionals/finder/singapore-preliminary-2018" target="_blank">here</a>.</li>
+
+                <li>Registration has been closed by 10 September 2018, 23:59 SGT (GMT+8). You can see the <a class="btn btn-primary" href="https://icpc.baylor.edu/regionals/finder/singapore-preliminary-2018/teams" target="_blank">List of Registered Teams</a>.</li>
+
+                <li>There are 158 Accepted teams from 33 different Universities and 9 different countries/regions in this Preliminary Contest.</li>
+
+                <li>The final standing for this online contest can be found at <a href="https://asiasg18-prelim.kattis.com/standings" target="_blank">https://asiasg18-prelim.kattis.com/standings</a>.<!--  All information has been emailed to the coaches of Accepted teams. If you are the coach of these Accepted teams, please check your mailbox. --></li>
+
+                <li>Unofficial teams was given option to join this prelim contest 15m after the actual one starts via this URL: <a href="https://open.kattis.com/contests/asiasg18-prelim-open" target="_blank">https://open.kattis.com/contests/asiasg18-prelim-open</a></li>
+
+                <li>After doing plagiarism checks and checking contest photo proof submissions, 13 out of 23 local teams and 24 out of 135 foreign teams from this Preliminary Contest have been advanced to the <a href="#regional">2018 ICPC Asia Singapore Regional Contest</a>, at the National University of Singapore, 12-14 December 2018, for a chance to win <a id="showprizes" href="#regional" onclick="$('#tab-regional li:eq(1) a').tab('show');">S$5,000 worth of cash prizes and qualify for the ICPC World Finals Porto 2019</a>.</li>
+
+                <li>Click <a href="https://www.comp.nus.edu.sg/~acmicpc/rcdreport-preliminarycontest.pdf" target="_blank">here</a> to see the RCD report with detailed problemset analysis.</li>
+
+                <li>Click <a href="https://www.facebook.com/media/set/?set=a.10155746944362304&amp;type=1&amp;l=a511e1d72f" target="_blank">here</a> to see the contest photos.</li>
+              </ul>
+            </div>
+
+            <div role="tabpanel" class="tab-pane" id="prel-rules">
+              <ul>
+                <li>The basic Preliminary Contest rules are detailed at the sites below:
+                <ol>
+                  <li><a href="https://icpc.baylor.edu/regionals/rules" target="_blank">ICPC Regional Rules</a></li>
+                  <li><a href="http://blog.sina.com.cn/cjhwang" target="_blank">ICPC Asia Director Blog</a></li>
+                </ol>
+                </li>
+
+                <li>Additional rules specific to this Online Preliminary Contest are as follow:
+                <ol>
+                  <li><a href="https://icpc.baylor.edu/regionals/finder/singapore-prel-2018/teams" target="_blank">Accepted teams</a> are allowed to attempt this online contest from anywhere with Internet Access.
+                    <ol type="a">
+                      <li>Recommended: TeamS from the same University are encouraged to do this online contest at the same venue.</li>
+                      <li>Optional: If possible, firewall the computer network so that only <a href="https://asiasg18-prelim.kattis.com/" target="_blank">https://asiasg18-prelim.kattis.com/</a> is accesible during the contest.</li>
+                    </ol>
+                  </li>
+                  <li>Each coach (a faculty member of that team's University) is strongly recommended to supervise his/her team(s) during the 5-hours online contest so that ICPC rules are respected, especially on these three important points:<br>
+                    <ol type="a">
+                      <li>The usage of <b>only one</b> computer per team of three students.</li>
+                      <li>The usage of <b>only hard copy</b> reference materials, up to 25 pages single-sided, letter or A4 size.</li>
+                      <li>The member of each team can only discuss the problemset <b>among the three of them</b> during that 5-hours. This includes <b>not searching</b> the Internet for solution/reference source code</li>
+                    </ol>
+                  </li>
+                  <li>Coach is strongly encouraged to take photos of their team(s) working on the preliminary contest before/around the start of the contest and right after the end of the preliminary contest. Submit these photos (properly labeled with appropriate team name) to the RCD (<a href="mailto:stevenha@comp.nus.edu.sg">email: stevenha@comp.nus.edu.sg</a>) for documentation and verification purposes as soon as the prelim contest ends.</li>
+                  <li>The result of this online Preliminary Contest is not final until the organizers perform random checks on code submitted by top 60 qualified teams.</li>
+                </ol>
+              </ul>
+            </div>
+
+            <div role="tabpanel" class="tab-pane" id="prel-registration">
+              <ul>
+                <li>Participation in this <b>online</b> Preliminary Contest is free of charge.</li>
+
+                <li>All participants must register for this Preliminary Contest at the official ICPC website.</li>
+
+                <li>Registration has been closed by Monday, 10 September 2018, 23:59 SGT (GMT+8).</li>
+              </ul>
+
+              <p><!-- <a class="btn btn-primary" href="https://icpc.baylor.edu/regionals/finder/singapore-preliminary-2018" target="_blank">Register @ ICPC website</a> -->
+              <a class="btn btn-primary" href="https://icpc.baylor.edu/regionals/finder/singapore-preliminary-2018/teams" target="_blank">List of Registered Teams</a>
+              </p>
+            </div>
+
+            <div role="tabpanel" class="tab-pane" id="prel-faq">
+              <h4>Frequently Asked Questions (FAQ)</h4>
+
+              <dl>
+                <dt><b>Q</b>: Can teams register for the <a href="#regional">Regional Contest</a> if they do not participate in this Preliminary Contest?</dt>
+                <dd><b>A</b>: No. Doing well in this Preliminary Contest is the pre-requisite to advance to the Regional Contest.<br>
+                However, <b>a small number of wildcard slots</b> are reserved for teams from foreign Universities who missed this Preliminary Contest date.<br>
+                Such wildcard slots are given by the RCD to such teams on special case basis.<br>
+                Priorities will be given to teams from Universities with prior history in past ICPCs.<br>
+                If your team falls into this category, i.e. your team miss the Saturday, 15 September 2018 preliminary contest and your University has prior history in past ICPCs, please contact the RCD directly.
+                </dd>
+
+                <dt><b>Q</b>: Will foreign teams be allowed to appeal to compete in the Regional Contest even if they are not one of the top 45 foreign teams?</dt>
+                <dd><b>A</b>: Due to <a href="#regional" onclick="$('#tab-regional li:eq(3) a').tab('show');">space limitations</a>, we can only accommodate 60 teams (15 local/45 foreign) of 3 students on the contest floor.<br>
+                However, if some of the top 60 teams from this preliminary contest are unable to compete onsite, we will offer their places to the next best ranked foreign teams.
+                </dd>
+
+                <dt><b>Q</b>: Can (strong) teams participate in this Preliminary Contest for practice, eligible to advance (be in the top 15 local/45 foreign teams), but subsequently not joining the associated <a href="#regional">Regional Contest</a> with intention to join <b>two other</b> Asia Regional Contests this year?</dt>
+                <dd><b>A</b>: Please refer to <a href="http://blog.sina.com.cn/s/blog_b946da100102v2ui.html" target="_blank">ICPC Asia Director Blog (2014), point no 6.a.</a>. The key points are copied below. The RCD suggests that team with such intention to just practice with the Preliminary Contest problems, which will be made available to public, after 15 September 2018.<br>
+    <blockquote>
+    ... An Asia Regional Contest Site includes both the On-site Regional contest (tier-2) and the (tier 3) First Round Online Regional Sub-Contest(s). The registration limit of two sites per year per student applies to both Asia Regional Site and their associated Online Regional Sub-contest. Both tier form one Asia regional site...
+    </blockquote>
+                </dd>
+              </dl>
+            </div>
+
+            <div role="tabpanel" class="tab-pane" id="prel-contest">
+              <ul>
+                <li>All registered teams must use accounts in <a href="https://www.kattis.com/" target="_blank">Kattis</a> to compete in this Preliminary Contest.</li>
+
+                <li>Programming languages that are allowed for this Preliminary Contest are all languages that are supported by Kattis, including Python 2 and Python 3. However, the Scientific Committees only ensure that all problems are solvable with C++ and Java.</li>
+
+                <li>The result of Preliminary Contest will only be made official after we perform random plagiarism checks to code submitted by top 45 foreign teams and top 15 local teams. Teams that are proven to plagiarize will be automatically disqualified.</li>
+
+                <li>Contestants may register for a free account at <a href="https://open.kattis.com" target="_blank">Kattis</a> to become familiar with the judging system that will be used in this contest. Contestants should read the <a href="https://open.kattis.com/help" target="_blank">Kattis documentation</a> prior to joining the contest.</li>
+
+                <li>Registered NUS teams are invited to compete onsite at NUS School of Computing, refreshments are provided and the details have been announced separately to these NUS teams.</li>
+              </ul>
+            </div>
+
+            <div role="tabpanel" class="tab-pane" id="prel-scoreboard">
+              <p>This is the <a href="https://asiasg18-prelim.kattis.com/standings" target="_blank">link to the Preliminary Contest scoreboard that includes the problemset</a>.</p>
+
+              <p>Coaches and the more technically gifted spectators can join the <a href="https://open.kattis.com/contests/asiasg18-prelim-open" target="_blank">public, open contest</a> instead (that will start 15m after the official one starts).
+              </p>
+
+              <p>Afterwards, future contestants can train with this problemset at <a href="https://open.kattis.com/problem-sources/ICPC%20SG%20Preliminary%20Contest%202018" target="_blank">Kattis</a>.
+              </p>
+            </div>
+
+            <div role="tabpanel" class="tab-pane" id="prel-rcdreport">
+              <p>
+                The detailed RCD report with full problem set pre-contest prediction and post-contest analysis can be found <a href="https://www.comp.nus.edu.sg/~acmicpc/rcdreport-preliminarycontest.pdf" target="_blank">here</a>.
+              </p>
+
+              <p>Contest photos submitted by various teams can be found in this <a href="https://www.facebook.com/media/set/?set=a.10155746944362304&amp;type=1&amp;l=a511e1d72f" target="_blank">public Facebook album</a>.
+              </p>
+
+    <!--           <p>Writeups about this Preliminary Contest:
+              </p>
+              <ol>
+                <li><a href="https://www.facebook.com/jonathanirvings/posts/10204768945849459" target="_blank">Official live commentary during the first four hours of the contest</a>.</li>
+                <li><a href="http://ayazdzulfikar.blogspot.co.id/2015/09/penyisihan-icpc-regional-singapore-2015.html" target="_blank">Blog by Muhammad Ayaz Dzulfikar from team SlowBro, University of Indonesia</a> (in Indonesian, use <a href="https://translate.google.com/translate?hl=en&amp;sl=auto&amp;tl=en&amp;u=http%3A%2F%2Fayazdzulfikar.blogspot.co.id%2F2015%2F09%2Fpenyisihan-icpc-regional-singapore-2015.html" target="_blank">Google Translate</a> to read the text in (broken) English).</li>
+                <li><a href="https://kisekitech.wordpress.com/2015/09/16/acm-icpc-singapore-regionals-preliminary-roundjustbrowsing/" target="_blank">Blog by Qua Zi Xian from team JustBrowsing, National University of Singapore</a>.</li>
+                <li>Please notify the RCD if any of your team member has written another writeup (in any language).</li>
+              </ol>
+              </p> -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row" id="regional">
+        <center>
+          <h1>2018 ICPC Asia Singapore Regional Contest (Onsite)</h1>
+          <h3>Wednesday, 12<sup>th</sup> - Friday, 14<sup>th</sup> December 2018<i><span id="days2"> (999 days to go)</span></i></h3>
+        </center>
+
+        <div role="tabpanel">
+          <ul id="tab-regional" class="nav nav-tabs" role="tablist">
+            <li role="presentation" class="active"><a href="#reg-about">About</a></li>
+            <li role="presentation"><a href="#reg-prizes">Prizes</a></li>
+            <li role="presentation"><a href="#reg-rules">Rules</a></li>
+            <li role="presentation"><a href="#reg-schedule">Schedule</a></li>
+            <li role="presentation"><a href="#reg-registration">Registration</a></li>
+            <li role="presentation"><a href="#reg-logistics">Travel &amp; Accommodation</a></li>
+            <li role="presentation"><a href="#reg-contest">Contest Info</a></li>
+            <li role="presentation"><a href="#reg-scoreboard">Scoreboard</a></li>
+            <li role="presentation"><a href="#reg-rcdreport">RCD Report</a></li>
+          </ul>
+
+          <div class="tab-content">
+            <div role="tabpanel" class="tab-pane active" id="reg-about">
+              <ul>
+                <li>NUS School of Computing is pleased to have hosted the <a href="https://icpc.baylor.edu/regionals/finder/asia-singapore-2018" target="_blank">2018 ICPC Asia Singapore Regional Contest</a> at the National University of Singapore Kent Ridge campus<!-- , and welcomes contestants from the other parts of the region, as well as from other Universities in Singapore -->.</li>
+
+                <li>The official page of this contest at ICPC website can be found <a href="https://icpc.baylor.edu/regionals/finder/asia-singapore-2018" target="_blank">here</a>.</li>
+
+                <li>To advance to the official Regional Contest, teams must first qualify during the <a href="#preliminary">Preliminary Contest</a> held on Saturday, 15 September 2018. <b>THIRTEEN (13)</b> local teams and <b>TWENTY FIVE (25)</b> foreign teams, totalling <b>THIRTY-SEVEN (37)</b> teams managed to do so.</li>
+
+                <li>Additionally, <b>THIRTEEN (13)</b> wildcard slots have been given to the following Universities who have written to the RCD (constraints relaxed).</li>
+
+                <li>As of registration deadline of Saturday, 27 October 2018, there are <b>FIFTY (50)</b> Accepted teams. The list of Accepted teams is shown below (or at <a href="https://icpc.baylor.edu/regionals/finder/asia-singapore-2018/teams" target="_blank">ICPC site</a>):<br>
+                  <img src="https://www.comp.nus.edu.sg/~acmicpc/images/teams2018.png">
+<!--                   <ol>
+                    <li>University of Aizu, Coach: Associate Professor Yutaka Watanabe (<b>1 team: Return_ZUKKY</b>): Miss prelim registration deadline. <a href="http://static.kattis.com/icpc/wf2016/" target="_blank">Rank 77 in ICPC World Finals 2016</a> and <a href="http://static.kattis.com/icpc/wf2017/" target="_blank">Rank 59 in ICPC World Finals 2017</a>.</li>
+                    <li>University of Indonesia, Coach: Dr Denny (<b>1 team: mad as rabbits</b>): Excused from prelim contest. <a href="https://asiasg15.kattis.com/standings" target="_blank">Rank 6 in ICPC Asia Singapore 2015</a>.</li>
+                    <li>National University of Singapore, Coach: Dr Zhao Jin (<b>1 team: 414</b>): <a href="https://asiasg18-prelim.kattis.com/standings" target="_blank">rank 22 in Prelim 2018</a>.</li>
+                    <li>National University of Singapore, Coach: Dr Zhao Jin (<b>1 team: Illumina</b>): <a href="https://asiasg18-prelim.kattis.com/standings" target="_blank">rank 23 in Prelim 2018</a>; Two local team slots are released as of Monday, 01 October 2018.</li>
+                    <li>Hanoi University of Science and Technology (Vietnam), Coach: Dinh Viet Sang (<b>1 team: amazingbamboo_with_coccoc</b>): Miss prelim registration deadline. <a href="https://hochiminh17.kattis.com/standings" target="_blank">Rank 9 in ICPC Asia Ho Chi Minh City 2017</a>.</li>
+                    <li>National Taiwan University (Taiwan), coach/co-coach: Associate Professor Pu-Jen Cheng, Ting-Wei Lin (<b>1 team: OAO</b>): Excused from this preliminary contest as it clashes with their own Taipei site preliminary contest. <a href="https://asiasg15.kattis.com/standings" target="_blank">Runner-up in ICPC Asia Singapore 2015</a>.</li>
+                    <li>Tianjin University, Coach: Zhao Mankun (<b>1 team, TJU_valderField</b>): Miss prelim registration deadline. <a href="http://static.kattis.com/icpc/wf2016/" target="_blank">Rank 33 in ICPC World Finals 2016</a>.</li>
+                    <li>Chinese University of Hong Kong, Coach: Chan Siu On (<b>1 team, CUHK 4</b>). <a href="https://asiasg15.kattis.com/standings" target="_blank">Rank 16 in ICPC Asia Singapore 2015</a>.</li>
+                    <li>National University of Singapore, Coach: Dr Zhao Jin (<b>1 team: lorem ipsum</b>, renamed to <b>Dolor Sit Amet</b>): <a href="https://asiasg18-prelim.kattis.com/standings" target="_blank">rank 29 in Prelim 2018</a>.</li>
+                    <li>National University of Singapore, Coach: Dr Zhao Jin (<b>1 team: ICanProgramC++</b>): <a href="https://asiasg18-prelim.kattis.com/standings" target="_blank">rank 30 in Prelim 2018</a>; Two more local team slots are released as of Friday, 12 October 2018.</li>
+                    <li>Singapore Management University, Coach: Dr Dai Bing Tian (1 team: <b>softmax</b>), personal invitation from the RCD.</li>
+                    <li>Singapore Management University, Coach: Dr Dai Bing Tian (1 team: <b>support</b>), personal invitation from the RCD.</li>
+                    <li>Ajou University, Coach: Dr Sangyoon Oh (1 team: <b>DID_YOU_TEST_N=1?</b>).</li>
+                  </ol>
+ --> 
+                </li>
+
+                <!-- <li>There are a few more teams with pending payments. Team status will be changed from Pending to Accepted after payment has been received  by Friday, 02 November 2018. If payment is not received by this deadline, the RCD will have to cancel those teams.</li> -->
+
+                <!-- <li>Assuming no team is cancelled, there are currently <b>150 contestants in 50 teams from 25 Universities and 10 countries/regions</b> in this Regional Contest.</li>
+     -->
+                <!-- <li>Anyone else in the world can join the open version of this Regional Contest @ Kattis (<a href="https://open.kattis.com/contests/asiasg18open" target="_blank">https://open.kattis.com/contests/asiasg18open</a>) &mdash; this open contest scoreboard was not accessible by the official contestants.</li> -->
+
+                <li>Non-NUS teams have been given free copies of the <a href="https://cpbook.net" target="_blank">Competitive Programming 3 book (2018 revised edition, not available for public yet)</a> courtesy of <a href="https://www.tezos.org.sg/" target="_blank">Tezos Southeast Asia.
+                <img src="https://i2.wp.com/www.tezos.org.sg/wp-content/uploads/tezos-logo-blue-horizontal-transparent-400x150-c.png" width="200px"></a>
+                </li>
+
+                <!-- <li>There are <b>at least</b> 11 problems and <b>at most</b> 13 problems with varying types and levels of difficulty to ensure that all contestants, from novice to the more experienced, are suitably challenged.</li> -->
+
+                <li>The final scoreboard can be found at <a href="https://asiasg18.kattis.com/standings" target="_blank">https://asiasg18.kattis.com/standings</a>.<!--  and the official standing is at <a href="https://icpc.baylor.edu/regionals/finder/asia-singapore-2015/standings" target="_blank">https://icpc.baylor.edu/regionals/finder/asia-singapore-2015/standings</a> --> The final official standings (University rankings) <a href="https://icpc.baylor.edu/regionals/finder/Asia-Singapore-2018/standings" target="_blank">can be found here</a>.</li>
+
+                <li>Open contest result is available at <a href="https://open.kattis.com/contests/asiasg18open" target="_blank">https://open.kattis.com/contests/asiasg18open</a><!-- , same day, similar timing, just 15m delay compared to the official contest -->.</li>
+
+                <li>A few ex-contestants (Jonathan, Wiwit, Luqman) have done live stream of their simulated contest attempt of this contest: <a href="https://www.youtube.com/user/jonathanirvings/live" target="_blank">https://www.youtube.com/user/jonathanirvings/live</a>.</li>
+
+                <li>The winning teams are:<br>
+                  <ol>
+                    <li><b>Champion</b>: Platelet (Shanghai Jiao Tong University), also the first to solve problem <b>G</b></li>
+                    <li><b>Runner-up</b>: Send Bobs to Alice (National University of Singapore)</li>
+                    <li><b>Second Runner-up</b>: amazingbamboo_with_coccoc (Hanoi University of Science and Technology), also the first to solve problem <b>A</b></li>
+                    <li><b>Third Runner-up</b>: Bitset (University of Engineering and Technology - Vietnam National University)</li>
+                    <li><b>First Team to Solve Any Problem</b>, problem <b>J</b>: 414 (National University of Singapore)</li>
+                    <li>Other <b>First Team to Solve</b> Awards:<br>
+                        <b>B</b>: Pandamiao (National University of Singapore),<br>
+                        <b>C</b>: Dolor Sit Amet (National University of Singapore),<br>
+                        <b>D</b> and <b>H</b>: ReFreshPHD (National University of Singapore),<br>
+                        <b>F</b>: 3NationsIOI (National University of Singapore),<br>
+                        <b>I</b>: Skyrim (Shanghai Jiao Tong University),<br>
+                        <b>K</b>: ICanProgramC++ (National University of Singapore),<br>
+                        <b>L</b>: 1T (Nanyang Technological University),<br>
+                    </li>
+                    <li><b>Last Team to Solve A Problem</b>, problem <b>J</b> (minute 299): Made in Abyss(Jinkela) (National Tsing Hua University)</li>
+                  </ol>
+                </li>
+
+<!--                 <li>In 2015, the top teams were:<br>
+                  <ol>
+                    <li><b>Champion</b>: Opportunity (Korea University), also the first to solve problem <b>G</b> and <b>I</b></li>
+                    <li><b>Runner-up</b>: bcw0x1bd2 (National Taiwan University), also the first to solve problem <b>D</b></li>
+                    <li><b>Second Runner-up</b>: RRwatameda (National University of Singapore), also the first to solve problem <b>H</b></li>
+                    <li><b>Best Team not in Top 3</b>: HalimArmyPlatoon1 (National University of Singapore)</li>
+                    <li><b>Best Newcomer</b>: Spear (Zaman University)</li>
+                    <li><b>First Team to Solve Any Problem</b>, problem <b>F</b>: NoPassPort (The Chinese University of Hong Kong)</li>
+                    <li>Other <b>First Team to Solve</b> Awards:<br>
+                        <b>A</b>: MEGABYTE (University of Engineering and Technology - Vietnam National University),<br>
+                        <b>C</b>: JustBrowsing (National University of Singapore),<br>
+                        <b>E</b>: Terharu :') (University of Indonesia),<br>
+                        <b>J</b>: Hydrogenous Prominence (Shanghai Jiao Tong University)
+                    </li>
+                  </ol>
+                </li>
+ -->
+                <!-- <li>In 2018, who will be the champions? (notice the plural form)</li> -->
+
+    <!--             <li>Past contestants and coaches have provided <b>live</b> online commentary and updates during the contest. The live online commentary channels are as follows:
+                <ol>
+                  <li><a href="https://www.youtube.com/watch?v=o7z0IZMvpaQ" target="_blank">https://www.youtube.com/watch?v=o7z0IZMvpaQ</a> (the recorded live commentary from the previously live stream <a href="https://www.youtube.com/user/jonathanirvings/live" target="_blank">https://www.youtube.com/user/jonathanirvings/live</a>, contains solutions for the first five easiest problems)</li>
+                  <li><a href="https://twitter.com/hashtag/ICPCSG?f=tweets" target="_blank">https://twitter.com/hashtag/ICPCSG</a></li>
+                </ol>
+                </li> -->
+
+                <!-- <li>In 2015, the authors and judges of the contest problems have discussed solutions to all problems with all contestants at the end of the contest. <a href="https://www.comp.nus.edu.sg/~acmicpc/ACM2015_ans.pdf" target="_blank">Click to see the solution file by the Head of Scientific Committee for the last six hardest problems</a> during the Closing and Prize Giving ceremony.</li> -->
+
+                <li>Solution discussion slides will be uploaded soon.</li>
+
+                <li>See the <a id="showrcdreport" href="#regional" onclick="$('#tab-regional li:eq(8) a').tab('show');">RCD Report</a> to see the memories of the 2018 edition of this regional contest</li>
+              </ul>
+            </div>
+
+            <div role="tabpanel" class="tab-pane" id="reg-prizes">
+              <ul>
+                <li>Top Asia Southeast and Pacific sub-region team(s) from this Regional Contest will advance to the 2019 ICPC World Finals in Porto (31 March-05 April 2019)..</li>
+
+                <li>We have prepared these set of trophies and cash prizes worth exactly S$5,000 for the following categories:
+                  <ol>
+                    <li><b>"Champion"</b>, <b>"Runner-up"</b>, <b>"Second Runner-up"</b>, and <b>"Third Runner-up"</b><br>
+                        The "Champion", "Runner-up", "Second Runner-up", and "Third Runner-up" teams must come from FOUR (4) different Universities.<br>
+                        In another word, the top FOUR (4) teams from FOUR (4) different Universities will get the prizes.<br>
+                        
+                        The "Champion" team will receive S$1,500.<br>
+
+                        The "Runner-up" team will receive S$1,200.<br>
+
+                        The "Second Runner-up" team will receive S$900.<br>
+
+                        The "Third Runner-up" team will receive S$600.<br>
+                    </li>
+
+                    <li><b>"First Team to Solve a Problem"</b> as recorded by Kattis.<br>
+                      The First Team to solve any problem will receive S$50.<br>
+                      Remarks: This is a risky prize as some teams may submit without actually test first...
+                    </li>
+
+                    <li><b>"First Team to Solve Problem [A/B/C/D/E/F/G/H/I/J/K/L]"</b> as recorded by Kattis.<br>
+                      There are N=12 problems posed in this Regional Contest and the first team (from any University) to solve each problem will get a prize.<br>
+                      The First Team to solve a problem <b>X</b> where <b>X &in; [A/B/C/D/E/F/G/H/I/J/K/L]</b> will receive S$50.<br>
+                      There is no limit on how many "First to Solve" prize that a single team can win.<br>
+                      Therefore, the <b>"First Team to Solve a Problem"</b> will actually get S$50+S$50 = S$100.<br>
+                    </li>
+
+                    <li><b>"Last Team to Solve a Problem"</b> as recorded by Kattis.<br>
+                      The Last Team to solve any problem just before the end of contest (e.g. AC at minute 299, as recorded by Kattis, just before 'End of Contest' signal) will receive S$150.<br>
+                      Remarks: This is a very risky prize...
+                    </li>
+                  </ol>
+                </li>
+              </ul>
+
+              <img class="img img-responsive" src="https://www.comp.nus.edu.sg/~acmicpc/images/trophies2018.png" alt="Trophies 2018">
+            </div>
+
+            <div role="tabpanel" class="tab-pane" id="reg-rules">
+              <ul>
+                <li>Teams that qualify from the <a href="#preliminary">Preliminary Contest in September 2018</a> may participate in this Regional Contest.</li>
+
+                <li>Additionally, a few wildcard slots will be approved by the RCD on case by case basis.</li>
+
+                <li>The same rules that were applicable to the Preliminary Contest also apply to the Regional Contest, and are detailed in the following sites:
+                <ol>
+                  <li><a href="https://icpc.baylor.edu/regionals/rules" target="_blank">ICPC Regional Rules</a></li>
+                  <li><a href="http://blog.sina.com.cn/cjhwang" target="_blank">ICPC Asia Director Blog</a></li>
+                </ol>
+                </li>
+
+                <li>Additional rules specific to this Regional Contest are as follow:
+                <ol>
+                  <li>Contestants cannot bring any electronic device inside the contest floor (including calculator and gadget like Apple Watch)</li>
+                  <li>Teams are generally <b>NOT</b> allowed to bring external keyboard/mouse for this contest. We have provided a Full HD laptop, good keyboard, and good external gaming mouse by default. Of course, if your team member has specific special needs, you have to contact the RCD separately and such request will be handled on case by case basis.</li>
+                  <li>Papers and basic stationeries are provided so teams do not have to bring those inside the contest floor</li>
+                  <li>Contestants are not allowed to access other webpages other than <a href="https://asiasg18.kattis.com" target="_blank">https://asiasg18.kattis.com</a>, access to the public <a href="https://open.kattis.com" target="_blank">https://open.kattis.com</a> and other Kattis subdomains will be blocked from contest floor</li>
+                  <li>Only hard copy reference material is allowed (<b>one set of up to 25 single-sided A4 pages of any font size per team</b>) &mdash; this material will be verified during registration and after practice session</li>
+                  <li>Each team can bring <b>one</b> printed English dictionary without any annotation and such dictionary will also be verified during registration and after practice session</li>
+                  <li>Each team is entitled to bring (reasonably small) mascot (e.g. soft toy, rubber duck, etc) &mdash; this will be verified during registration and after practice session</li>
+                  <li>The member of each team can only discuss the problemset among the three of them during the 5-hours contest</li>
+                </ol>
+              </ul>
+            </div>
+
+            <div role="tabpanel" class="tab-pane" id="reg-schedule">
+              <p>The 2018 ICPC Asia Singapore Regional Contest will use the following venues:
+              </p>
+
+              <ul>
+                <li>Opening and Closing Ceremonies @ LT15 (<a href="http://map.nus.edu.sg/#page=map&amp;long=103.7733560000000000&amp;lat=1.2955005280000000" target="_blank">map</a>),</li>
+
+                <li>Contest @ <a href="https://www.comp.nus.edu.sg/maps/COM1_L2.html" target="_blank">COM1 Seminar Room 1</a> (<a href="http://map.nus.edu.sg/#page=map&amp;long=103.7739567000000000&amp;lat=1.2948966020000000" target="_blank">map</a>),<br>
+    <!--             <img src="https://www.comp.nus.edu.sg/~acmicpc/images/contestfloor.png"> -->
+                </li>
+
+                <li>Campus Accommodation @ <a href="http://sheares.nus.edu.sg/" target="_blank">Sheares Hall</a> (<a href="http://map.nus.edu.sg/#page=map&amp;long=103.7756714000000000&amp;lat=1.2910741950000000" target="_blank">map</a>).</li>
+
+                <li>Excursion @ <a href="https://www.sentosa.com.sg/" target="_blank">Sentosa.</a></li>
+              </ul>
+
+              <p><b>Final</b> 2018 Schedule:
+              </p>
+
+              <center>
+                <table border="1" style="border-collapse:collapse" cellpadding="3">
+                <thead>
+                <tr bgcolor="lightgrey">
+                  <th width="90px">Time</th>
+                  <th width="430px">Event</th>
+                  <th width="250px">Venue</th>
+                </tr>
+                </thead>
+
+                <tbody>
+                <tr class="beige">
+                  <td colspan="3" align="center"><b>Tuesday, 11 December 2018 ([2..6]PM only)</b></td>
+                </tr>
+                <tr class="beige">
+                  <td>Pre Event</td>
+                  <td>Travel to NUS<br>
+                  <i>(teams can use <b>public transport</b> from Singapore Changi airport<br>
+                  to NUS Sheares Hall or to your chosen hotel)<br>
+                  <br>
+                  For those staying in NUS Sheares Hall,<br>
+                  Accommodation IC will find you at hall lobby<br>
+                  Address of Sheares Hall: <a href="https://gothere.sg/maps#q:from%20changi%20airport%20to%20119618" target="_blank">20 Heng Mui Keng Terrace, S119618</a><br>
+                  Please check-in on Tuesday, 11 December 2018, around 2-6pm SGT<br>
+                  <!-- Contact the RCD if your arrival time is <span class="red">outside this time window</span><br> -->
+                  We will give you early welcome pack</i>
+                  </td>
+                  <td>Singapore Changi Airport &rightarrow;<br>NUS Sheares Hall/your chosen hotel</td>
+                </tr>
+                <tr class="bisque">
+                  <td colspan="3" align="center"><b>Wednesday, 12 December 2018 (PM only)</b></td>
+                </tr>
+                <tr class="bisque">
+                  <td>12.00-13.00</td>
+                  <td>Travel to NUS Lecture Theatre LT15<br>
+                  <i>(NUS Student Ambassadors will find you in Sheares Hall lobby,<br>
+                  and escort you to NUS LT15; However, teams who stay in hotel<br>
+                  outside campus and teams who arrive on Wed, 12 Dec morning<br>
+                  will have to find their way to reach NUS LT15 by themselves,<br>
+                  look for various ICPC banners, signs, and people with ICPC T-shirts)</i>
+                  </td>
+                  <td>NUS Sheares Hall/your chosen hotel</td>
+                </tr>
+                <tr class="bisque">
+                  <td>13.00-14.00</td>
+                  <td><b>Registration</b><br>
+                  <i>Enjoy Welcome Tea, meet and greet other teams, or<br>
+                  visit donor desks (for extra swags etc), while waiting for your turn:<br>
+                  <br>
+                  The registration steps:<br>
+                  a. Verification of contestant details (Phan Ying Ling):<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;(show your student/staff card, preferred; or passport),<br>
+                  b. Collection of welcome pack (Adi Yoga):<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;ICPC Singapore site T-shirts (3 pinks and 1++ blue(s)),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;Badges (name tags+schedule) with lanyards (3 and 1++),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;NUS co-op 10% discount vouchers (3 and 1++),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;Exactly 4 Sentosa excursion tickets <u>per foreign team</u>,<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;Certificates of Participation (Honorable Mention) (3 and 1++),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;NUS Computing Power Up cables (iPhone/Android) (3 and 1++),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;NUS_Guest Wifi Accounts (3 and 1++),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;PS: We do <span class="red">NOT</span> issue printed registration receipts anymore,<br>
+                  c. Exactly 3 free copies of CP3.18b books <u>per non-NUS team</u> (Felix),<br>
+                  d. Verification of team's reference/dictionary/mascot (Suhendry),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;Initial check only, one more time after practice<br>
+                  e. Team by team photo taking (with the T-shirts as the outer layer),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;(AV team and Prof Tan Sun Teck),<br>
+                  <br>
+                  The registration time will be staggered as follows:<br>
+                  13.00-13.10: 19 Local teams<br>
+                  (14 NUS teams skip steps a and c)<br>
+                  13.10-13.50: 31 Foreign teams<br>
+                  (Foreign teams who stay in Sheares Hall skip step b)</i>
+                  </td>
+                  <td>NUS LT15 Foyer</td>
+                </tr>
+                <tr class="bisque">
+                  <td>14.00-15.30</td>
+                  <td><b>Opening Ceremony</b><br>
+                  <i>
+                  a. MC Intro (Colin, 5m),<br>
+                  b. RCD (Steven) welcome speech (10m),<br>
+                  c. SoC Head of Department (Prof Tan Kian Lee) speech (10m),<br>
+                  d. Donor speeches:<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;Diamond: Indeed Singapore (<a href="https://sg.linkedin.com/in/jordandeamattson" target="_blank">Jordan Dea-Mattson</a>, 16m),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;Diamond: Seagroup (<a href="https://www.linkedin.com/in/santitarn-sathirathai-04205011" target="_blank">Santitarn Sathirathai</a>, 16m),<br>
+                  <!-- &nbsp;&nbsp;&nbsp;&nbsp;Bronze: Jump Trading (4m),<br> absent with apologies -->
+                  &nbsp;&nbsp;&nbsp;&nbsp;Bronze: DRW (<a href="https://www.linkedin.com/in/jzwinck" target="_blank">John Zwinck</a>, 4m),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;CP-book donor: Tezos Southeast Asia (Caleb Kow, 4m),<br>
+                  e. Team introduction (Colin+Prof Tan Sun Teck, 25m)</i>
+                  </td>
+                  <td>NUS LT15</td>
+                </tr>
+                <tr class="bisque">
+                  <td>15.30-18.00</td>
+                  <td><b>Practice Session</b><br>
+                  <i>
+                  a. Up to 30m briefing by Head of Scientific Committee<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;(Prof Ken),<br>
+                  b. 1.5-hours Practice Session,<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;NUS Student Ambassadors practice balloon+printout delivery,<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;(PIC: Adi Yoga, Vincentius, Felix, Suhendry),<br>
+                  c. Up to 30m clarifications of issues by Scientific/Technical Team,<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;(Prof Ken/others),<br>
+                  d. Teams leave 25-pages reference/dictionary/mascot on table,<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;(PIC: Felix, Suhendry)<br></i>
+                  </td>
+                  <td>NUS SoC COM1 SR1</td>
+                </tr>
+                <tr class="bisque">
+                  <td>18.00-end</td>
+                  <td><b>Calm period before contest day</b><br>
+                  </td>
+                  <td>Free and Easy</td>
+                </tr>
+
+                <tr class="beige">
+                  <td colspan="3" align="center"><b>Thursday, 13 December 2018</b></td>
+                </tr>
+                <tr class="beige">
+                  <td>07.30-08.00</td>
+                  <td>Travel to NUS SoC COM1<br>
+                  <i>(NUS Student Ambassadors will escort your team<br>
+                  COM1 is less than 10 minutes walking distance from Sheares Hall<br>
+                  However, teams who stay at hotels outside NUS need to arrive<br>
+                  at COM1 on-time by yourself)</i>
+                  </td>
+                  <td>NUS Sheares Hall/your chosen hotel<br>
+                </tr>
+                <tr class="beige">
+                  <td>08.00-08.30</td>
+                  <td><span class="red">Big</span> Breakfast<br>
+                  <i>(for all with badges)</i>
+                  </td>
+                  <td>NUS SoC COM1 SR2 Foyer<br>
+                </tr>
+                <tr class="beige">
+                  <td>08.30-09.00</td>
+                  <td>Contestants enter contest room<br>
+                  <i>(NUS Student Ambassadors will ensure that you enter contest room<br>
+                  on time as we strive to start the contest strictly on time)</i>
+                  </td>
+                  <td>NUS SoC COM1 SR1<br>
+                  </td>
+                </tr>
+                <tr class="beige">
+                  <td>09.00-14.00</td>
+                  <td><b>ICPC Asia Singapore Regional Contest 2018</b><br>
+                  <i>(Teams have to wear ICPC Singapore site T-shirts,<br>
+                  <a href="https://asiasg18.kattis.com/standings" target="_blank">Link to the scoreboard @ asiasg18.kattis.com</a>,<br>
+                  Snacks are provided for contestants,<br>
+                  NUS Student Ambassadors invigilate the contest,<br>
+                  Sharing session for onsite coaches at coach room,<br>
+                  Solution sketches for a few easier contest problems,<br>
+                  General public can join the <a href="https://open.kattis.com/contests/asiasg18open" target="_blank">Open Contest</a>.</i><br>
+                  </td>
+                  <td>NUS SoC COM1 SR1</td>
+                </tr>
+                <tr class="beige">
+                  <td>13.00-14.00</td>
+                  <td>Lunch<br>
+                  <i>(for staffs, coaches, and NUS Student Ambassadors,<br>
+                  during scoreboard freeze)</i></td>
+                  <td>NUS SoC COM1 SR2 Foyer<br>
+                </tr>
+                <tr class="beige">
+                  <td>14.00-15.00</td>
+                  <td>Late Lunch<br>
+                  <i>(for contestants, post contest)</i>
+                  </td>
+                  <td>NUS SoC COM1 SR2 Foyer<br>
+                </tr>
+                <tr class="beige">
+                  <td>15.00-17.30</td>
+                  <td><b>Campus Tour</b><br>
+                  <i>(NUS Student Ambassadors will escort you to explore NUS,<br>
+                  you can use your <a href="https://nuscoop.nus.edu.sg/" target="_blank">NUS co-op vouchers</a>)</i>
+                  </td>
+                  <td>Various NUS (SoC) facilities</td>
+                </tr>
+                <tr class="beige">
+                  <td>17.30-18.00</td>
+                  <td>Return to LT15<br>
+                  <i>(NUS Student Ambassadors will ensure that you arrive on time)<br>
+                  You can re-visit donor desks while waiting for closing ceremony</i>
+                  </td>
+                  <td>NUS LT15 Foyer</td>
+                </tr>
+                <tr class="beige">
+                  <td>18.00-20.00</td>
+                  <td><b>Closing and Prize Giving Ceremony</b><br>
+                  <i>a. MC Intro (Colin, 5m),<br>
+                  b. SoC Vice Dean (Prof Sanjay) speech (5m),<br>
+                  c. Contest Debrief by Head of Scientific Committee + judges<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;(focusing on the easy and medium problems, max until 19:00),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;(Prof Ken/Felix/Suhendry),<br>
+                  d. Prize Giving Ceremony with <a href="https://icpc.baylor.edu/icpctools/" target="_blank">ICPC Resolver</a> (Jonathan),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;First to solve a problem award by Head of Scientific Committee,<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;First to solve problem [A/.../L] awards (up to 4th hour) by judges,<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;5th hour first (+last) to solve awards will be called appropriately,<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;4th place by Tezos Southeast Asia representative (Caleb Kow),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;Photo taking of team(s) in between 4th-3rd place winners (if any),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;3rd place by DRW representative (<a href="https://www.linkedin.com/in/jzwinck" target="_blank">John Zwinck</a>),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;Photo taking of team(s) in between 3rd-2nd place winners (if any),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;2nd place by Seagroup representative (<a href="https://www.linkedin.com/in/qunfeng-ye-39b07354/" target="_blank">Ye Qunfeng</a>),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;Photo taking of team(s) in between 2nd-1st place winners (if any),<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;1st place by Indeed representative (<a href="https://sg.linkedin.com/in/jordandeamattson" target="_blank">Jordan Dea-Mattson</a>),<br>
+                  e. Group Photo Taking (Colin),<br>
+                  f. Briefing of excursion by Excursion IC (Suhendry)
+                  </i>
+                  </td>
+                  <td>NUS LT15</td>
+                </tr>
+                <tr class="beige">
+                  <td>20.00-end</td>
+                  <td>Buffet Dinner and Live Entertainment<br>
+                  <i>(for all with badges)<br>
+                  (winners claim their actual SGD cash prizes with Ying Ling/Kenneth)</i>
+                  </td>
+                  <td>NUS SoC COM1 SR2 Foyer<br>
+                </tr>
+
+                <tr class="bisque">
+                  <td colspan="3" align="center"><b>Friday, 14 December 2018</b></td>
+                </tr>
+                <tr class="bisque">
+                  <td>09.30-end</td>
+                  <td><b>Excursion Day</b><br>
+                      <i>Two buses (40+40) will depart around 09.15-09.30 from Sheares Hall<br>
+                      (those who stay at Sheares Hall should check out around this time,<br>
+                      you can leave your belongings at hall office until you fly home)<br>
+                      (those who stay outside should go directly to Sentosa, free and easy)<br>
+                      Information about Friday prayer options around Sentosa island<br>
+                      for Muslim participants can be found <a href="https://musollahsg.weebly.com/sentosa.html" target='_blank'>here</a></i>
+                  </td>
+                  <td><a href="https://www.sentosa.com.sg/" target="_blank">Sentosa</a>
+                  </td>
+                </tr>
+                <tr class="beige">
+                  <td>Post Event</td>
+                  <td>Travel to Changi Airport<br>
+                  <i>(teams can use public transport to Singapore Changi airport;<br>
+                  traveling time from Sheares Hall to Changi airport is approximately<br>
+                  30 minutes with taxi of 90 minutes with bus+MRT)</i>
+                  </td>
+                  <td>NUS Sheares Hall/your chosen hotel<br>
+                  &rightarrow; Singapore Changi Airport</td>
+                </tr>
+                </tbody>
+                </table>
+              </center>
+
+              <br>
+
+              <p>Guests may use the <b>free</b> NUS internal shuttle busses to commute within the campus.<br>
+              </p>
+            </div>
+
+            <div role="tabpanel" class="tab-pane" id="reg-registration">
+              <ul>
+                <li>37 teams that qualify from the online <a href="#preliminary" target="_blank">Preliminary Contest</a> and have declared commitment to join the onsite Regional Contest have been advanced to the onsite Regional Contest.</li>
+                <li>13 teams who did not join/did not qualify from the Preliminary Contest were accepted on case by case basis by the RCD. Coaches of these wildcard slot teams have to register their new teams at <a href="https://icpc.baylor.edu/regionals/finder/asia-singapore-2018" target="_blank">ICPC site</a>.</li>
+                <li>The registration fee to join the onsite Regional Contest is a flat 300 SGD per foreign team. This fee <b>is inclusive of</b> <a href="https://store.sentosa.com.sg/main/packages/sentosa-fun-pass-55-tokens/318#!/" target="_blank">Sentosa Fun Pass: 55 Tokens</a> for 3 (adult) contestants + 1 (adult) coach (worth 4*51 = 204 SGD). This fun pass can be used to play <a href="https://www.sentosa.com.sg/state-specials/sentosa-fun-pass" target="_blank">various attractions in Sentosa</a> (estimated worth half day of fun). Teams have to buy their own extra tickets at Sentosa ticketing kiosks if they want more. Note that there is <b>no</b> option to reduce registration fee by opting out the third excursion day.</li>
+                <li>The registration fee to join the onsite Regional Contest is a flat 150 SGD per local team. This fee <b>does NOT include</b> the excursion fee.</li>
+                <li>Foreign teams from the same University who want to stay in NUS campus (Sheares Hall, <b>no air con</b>) during the contest have to pay additional <a href="https://uci.nus.edu.sg/ohs/conference/" target="_blank">3 * (n1*34 + n2*52) SGD</a> where n1 is the number of contestants and n2 is the number of coaches. The standard check-in time is Tuesday, 11 December 2018 after 2pm and the standard check-out on Friday, 14 December 2018 before 11.00am (3 nights). To minimize administrative issues, teams who want to come earlier or depart later than these standard check-in/check-out timings are advised to find hotel outside NUS. There is <b>no</b> option to reduce in-campus accommodation fee by opting out the first and/or last night.</li>
+                <li>The commitment is final when the payment is received. Afterwards, the RCD will change your team's Pending status to Accepted.</li>
+                <li>Illustrations:
+                  <ol>
+                    <li>University <b>A</b> (non Singapore University) has 2 coaches who bring 2 teams to Singapore site 2018. All of them want to stay in NUS campus. University <b>A</b> has to pay: 2*300 + 3 * (6*34 + 2*52) = 600+924 = 1,524 SGD.</li>
+                    <li>University <b>B</b> (non Singapore University) has 1 coach who brings 3 teams to Singapore site 2018. All of them want to stay in hotel outside NUS campus. University <b>B</b> has to pay: 3*300 = 900 SGD (but has to find separate hotel booking).</li>
+                    <li>University <b>C</b> (Singapore University) has 2 coaches who brings 3 teams to Singapore site 2018. None of them need to stay in NUS campus. University <b>C</b> has to pay: 3*150 = 450 SGD.</li>
+                  </ol>
+                </li>
+                <li>Payment details (we only accept SGD):<br>
+<pre>
+1) Payment by Telegraphic Transfer (for overseas teams)
+For payment in Singapore Dollars :
+Beneficiary's Name : National University of Singapore
+Beneficiary's Account No. : 032-000313-3
+Beneficiary's Bank : DBS Bank Ltd, Singapore
+Bank Address : 6 Shenton Way, DBS Building, Singapore 068809
+SWIFT Code : DBSSSGSG
+ 
+2) Payment By Interbank GIRO (for payment in Singapore Dollars and for Singapore Teams Only)
+Credit your payment to the same bank account as above (7171 is DBS Bank code):
+National University of Singapore,
+DBS Account No. : 7171-032-0320003133
+</pre>
+                </li>
+                <li>The payment deadline is Friday, 02 November 2018, 05.30PM SGT (GMT+9), a few days after the Saturday, 27 October 2018, 23.59PM SGT (GMT+9) registration deadline for all teams.<br>
+                <b>We absorb the <a href="https://www.iras.gov.sg/IRASHome/GST/GST-registered-businesses/Learning-the-basics/Goods-and-Services-Tax--GST---What-It-Is-and-How-It-Works/" target="_blank">7% Goods and Services Tax (GST)</a> imposed by Singapore government and any minor transfer charges from your remitting and/or our receiving (DBS) banks</b>.</li>
+                <li>If you have any issue with payment, please contact the RCD directly to settle the issue on case by case basis.</li>
+              </ul>
+
+              <h3><font color="blue">UPDATE 16/11/2018: The registration period is over.</font></h3>
+    
+              <p><a class="btn btn-primary" href="https://icpc.baylor.edu/regionals/finder/asia-singapore-2018/teams" target="_blank">List of Accepted Teams</a>
+              </p>
+            </div>
+
+            <div role="tabpanel" class="tab-pane" id="reg-logistics">
+              <ul>
+                <li>Travel
+                  <ul>
+                    <li>As Singapore is a major port, there are <a href="http://www.changiairport.com/flight-info/flight-status/passenger-arrivals" target="_blank">many available flights to Singapore, from various Asian countries/regions</a>. Guests are recommended to fly in to Singapore on the evening <b>before the first day of the Regional Contest</b>, i.e. <a id="showschedule" href="#regional" onclick="$('#tab-regional li:eq(3) a').tab('show');">Tuesday, 11 December 2018, PM/evening</a>.</li>
+
+                    <li>Most Asian-country passport holders <a href="https://www.ica.gov.sg/page.aspx?pageid=96" target="_blank">do not require a visa to enter Singapore</a>.</li>
+
+                    <li><a href="http://www.visitsingapore.com/en/" target="_blank">Singapore</a> has lots of tourist attractions. We welcome all Regional Contest guests to extend their stay in Singapore after the contest.</li>
+                  </ul>
+                </li>
+
+                <li>Accommodation
+                  <ul>
+                    <li>Campus Accommodation (see the publicly displayed rates <a href="https://uci.nus.edu.sg/ohs/conference/" target="_blank">here</a>)
+                      <ul>
+                        <li><a href="http://sheares.nus.edu.sg/" target="_blank">Campus hostel accommodation @ Sheares Hall</a> are available for all foreign contestants at S$34 (2018 rate) per night, per single-room.</li>
+                        <li>The same accommodation is available to one coach per team at S$52 (2018 rate) per night, per single-room.</li>
+                        <li>We absorb the 7% Goods and Services Tax (GST), so S$34 (contestant) and S$52 (coach) rate per night above are nett.</li>
+                        <li>There is no double room available in Sheares Hall.</li>
+                        <li>These single rooms are limited and available on First Come First Serve basis.</li>
+                        <li>There is fan but no Air-Conditioning unit in Sheares Hall rooms.</li>
+                        <li>This campus accommodation is strictly only available for 3-nights block booking (check in by Tuesday, 11 Dec 2018 after 2pm and check out by Friday, 14 Dec 2018, before 11.59am).</li>
+                      </ul>
+                    </li>
+
+                    <li>Hotels
+                      <ul>
+                        <li>There are several <a href="https://sg.hotels.com/de10630625/hotel-rooms-near-west-coast-park-singapore-singapore/" target="_blank">hotels</a> within walking distance of NUS.</li>
+                        <li>There are also many other hotels in the city centre and it is generally easy to commute to NUS Kent Ridge campus (or anywhere in Singapore) via <a href="http://www.mytransport.sg/content/mytransport/home.html" target="_blank">MRT, bus, and taxi</a>.</li>
+                      </ul>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <div role="tabpanel" class="tab-pane disabled" id="reg-contest">
+              <ul>
+                <li>Computing Environment:
+                  <ul>
+                    <li>Acer Nitro 5</li>
+                    <li>CPU: i7-8740H</li>
+                    <li>Laptop screen size: 15.6 inch (Full HD, 1920x1080 pixels) (<b>NO</b> external monitor is supplied by default)<br>
+                    <li>RAM: 32 GB</li><!-- (add 16+16GB instead)-->
+                    <li>Harddisk: 512 GB SSD</li> <!-- 256GB SSD (upgrading to 512GB SSD)-->
+                    <li>GPU: GTX 1050 (4 GB)</li>
+                    <li>Keyboard: Standard laptop keyboard (<b>NO</b> external keyboard is supplied by default and we do <b>NOT</b> allow contestants to bring your own keyboard)</li>
+                    <li>Standard mouse is supplied by default (touchpad is <b>NOT</b> used)</li>
+                    <li>You can see the pictures of the laptop, its keyboard layout, and all other features, by clicking this <a href="https://www.acer.com/ac/en/US/content/series/nitro5" target="_blank">link</a></li>
+                  </ul>
+                </li>
+
+                <li>Software Installed:
+                  <ul>
+                    <li>We use Ubuntu 16.</li>
+                    <li>Web browser (only to access ICPC Asia SG contest page @ Kattis):
+                      <ol>
+                        <li>Google Chrome</li>
+                        <li>Mozilla Firefox</li>
+                      </ol>
+                    </li>
+                    <li>We have installed the following standard devtools that are available in typical Ubuntu 16 LTS installation:
+                      <ol>
+                        <li>Geany</li>
+                        <li>Code::Blocks</li>
+                        <li>Emacs</li>
+                        <li>gVim</li>
+                        <!-- <li>Lazarus</li> --> <!-- for Pascal, not used -->
+                        <li>SciTE</li>
+                      </ol>
+                    </li>
+                    <li>JetBrains, ICPC Global Programming Tools sponsor have kindly provided the following tools:
+                      <ol>
+                        <li><a href="https://www.jetbrains.com/clion/" target="_blank">CLion (CPP, ICPC license)</a>,</li>
+                        <li><a href="https://www.jetbrains.com/idea/" target="_blank">IntelliJ IDEA (Java)</a>, and</li>
+                        <li><a href="https://www.jetbrains.com/pycharm/" target="_blank">PyCharm (Python)</a>.</li>
+                      </ol>
+                    </li>
+                    <li>Latest <b>OFFLINE</b> copy of:
+                      <ol>
+                        <li><a href="https://en.cppreference.com/w/File:html_book_20181028.zip" target="_blank">https://en.cppreference.com (html_book_20181028.zip)</a> (Kattis uses gcc version g++ (Ubuntu 7.3.0-27ubuntu1~18.04) 7.3.0),</li>
+                        <li><a href="https://www.oracle.com/technetwork/java/javase/documentation/jdk8-doc-downloads-2133158.html" target="_blank">Java SE Development Kit 8u191 Documentation</a> (Kattis uses OpenJDK version javac 1.8.0_181, identical with the one installed in the laptop), and</li>
+                        <li><a href="https://docs.python.org/3/archives/python-3.7.1-docs-html.zip" target="_blank">Python 3.7.1 Documentation</a> (Kattis uses CPython version Python 3.6.6 (for Python 3), the one installed in the laptop is version 3.5.2).</li>
+                      </ol>
+                    </li>
+                  </ul>
+                </li>
+
+                <li>Judging System
+                  <ul>
+                    <li><a href="https://www.kattis.com" target="_blank">Kattis</a> (special URL for Asia Singapore).</li>
+                  </ul>
+                </li>
+
+                <li>Contest T-Shirt
+                  <ul>
+                    <li>Each participant will get a polo tee that is color coded according to the participant's role:
+                      <ul>
+                        <li>Staff (Ash Grey/White print),</li>
+                        <li>Ambassador (Golden Yellow/Navy print),</li>
+                        <li>Contestant (Peach/Navy print),</li>
+                        <li>Coach (LT Blue/Navy print).</li>
+                      </ul>
+                      <img src="https://www.comp.nus.edu.sg/~acmicpc/images/tshirt_color.png">
+                    </li>
+                    <li>The 2018 T-shirt design with two diamond sponsor logos can be seen below.<br>
+                      <img src="https://www.comp.nus.edu.sg/~acmicpc/images/apparel2018.png" width="100%"><br>
+                    </li>
+                    <li>T-Shirt size details can be seen in the table below (unit: inch).</li>
+                    <img src="https://www.comp.nus.edu.sg/~acmicpc/images/polosizechartunisex.jpg">
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <div role="tabpanel" class="tab-pane disabled" id="reg-scoreboard">
+              <p>The links to the Regional Contest scoreboard that includes the problemset and the ability to join the actual (open) contest impromptu (for coaches and the more technically gifted spectators) are as follows:
+              </p>
+              <ol>
+                <li>The <a href="https://asiasg18.kattis.com/standings" target="_blank">Official Scoreboard</a> (public can only watch)</li>
+                <li>The <a href="https://open.kattis.com/contests/asiasg18open/standings" target="_blank">Open Contest Scoreboard</a> (public can join impromptu)</li>
+              </ol>
+            </div>
+
+            <div role="tabpanel" class="tab-pane disabled" id="reg-rcdreport">
+              <h2>2018 Version</h2>
+
+              <p>Videos, writeups, and other memories about this Regional Contest will be added as they are known:
+              </p>
+
+              <p>Please notify the RCD if you or any of your team member has written another writeup (in any language).</p>
+
+              <ol>
+                <li>Proper RCDReport by Dr Steven Halim that includes everthing about this contest (link TBA).</li>
+                <li><a href="http://news.nus.edu.sg/highlights/computing-teams-shine-regional-competition" target="_blank">Computing teams shine at regional competition - NUS News</a>.</li>
+                <li><a href="https://www.comp.nus.edu.sg/news/2829-2018-icpc-sg/" target="_blank">NUS Computing students dominate at the ICPC Singapore Regional contest - NUS Computing News</a>.</li>
+                <li><a href="https://www.youtube.com/user/jonathanirvings/live" target="_blank">https://www.youtube.com/user/jonathanirvings/live</a>, recording of the live stream from Jonathan, Wiwit, and Luqman.</li>
+                <li><a href="https://www.comp.nus.edu.sg/~acmicpc/ICPC2018_ans.pptx" target="_blank">Solution debrief by the Head of Scientific Committee: Prof Ken Sung for the first five easiest problems: freefood, sgcoin, nonprimefactors, hoppers, largesttriangle</a> during the Closing and Prize Giving ceremony.</li>
+                <li><a href="https://www.comp.nus.edu.sg/~acmicpc/icpcsg18-analysis_FH.pdf" target="_blank">Solution debrief by Scientific Committee: Dr Felix Halim for the two medium problems: bitwise, conveyorbelts</a> during the Closing and Prize Giving ceremony.</li>
+                <li><a href="https://www.comp.nus.edu.sg/~acmicpc/icpcsg18-analysis_SHU.pdf" target="_blank">Solution debrief by Scientific Committee: Dr Suhendry Effendy for the two hard problems: prolongedpassword, magicalstring</a> during the Closing and Prize Giving ceremony.</li>
+                <li>Solution writeup by Scientific Committee: Nguyen Thanh Trung for the two medium-hard problems: <a href="https://www.comp.nus.edu.sg/~acmicpc/wiknow.pdf" target="_blank">wiknow</a>, <a href="https://www.comp.nus.edu.sg/~acmicpc/slidingblocks.pdf" target="_blank">slidingblocks</a> that were not discussed during the Closing and Prize Giving ceremony.</li>
+                <li><a href="https://www.comp.nus.edu.sg/~acmicpc/SendBobsToAlice-SG18-Report.pdf" target="_blank">Short contest writeup by team Send Bobs to Alice, NUS best performing team in this contest</a></li>
+                <li><a href="http://ayazdzulfikar.blogspot.com/2018/12/icpc-regional-singapore-2018.html" target="_blank">(Open) contest writeup by Muhammad Ayaz Dzulfikar, from Universitas Indonesia, who participated in the online contest by himself</a></li>
+                <li><a href="https://knightsaber77.wordpress.com/2018/12/13/icpc-regional-singapore-day-3-1/" target="_blank">Contest writeup by Josua Aditya Mustiko, team member of Sayata Kid Prim's Sieve (Gadjah Mada University)</a></li>
+              </ol>
+
+              <p>Contest photos can be found in the following URLs:</p>
+
+              <ol>
+                <!-- <li>Official <a href="https://www.facebook.com/media/set/?set=a.10153854768598885.1073741886.196079168884" target="_blank">public Facebook album</a> from NUS School of Computing</li> -->
+                <li>Official <a href="https://photos.google.com/share/AF1QipMSwud7p2HTSSGsy6kkzaAQJWYjejNueK1ER4SanUtFvDXir2ms6mztnWR2v4w1uA?key=SHJOb2pRWExZVVQ3NUFPZk9GRGRuYVducjNFUVZR" target="_blank">public album</a> from NUS School of Computing Audio Visual Team</li>
+                <li>Official <a href="https://photos.google.com/share/AF1QipMXo5FhwBtzazOG7z53-L7szEffkhLeeQ9k6rLjcl8PUeH2d8yMRIyRylnyAeeF9A?key=Z0ZtZGNmM0hFdlBCWDFiM1RJMDh4NUV1R1hzbzVB" target="_blank">group photo</a> from NUS School of Computing Audio Visual Team</li>
+                <!-- <li>RCD's <a href="https://www.facebook.com/steven.halim.fb/media_set?set=a.10153239051682304.1073741833.725577303" target="_blank">public Facebook album</a>, containing photos from other angles</li>
+                <li><a href="https://drive.google.com/folderview?id=0B14PSHPFcZ-KaHBmV0lUb05acnc&amp;usp=sharing" target="_blank">Photos by Auzi Asfarian, coach of Institut Pertanian Bogor, Indonesia</a></li> -->
+              </ol>
+
+              <p>Click <a href="https://www.comp.nus.edu.sg/~acmicpc/asiasg18-award-ceremony.zip" target="_blank">here</a> (237mb, including official photos of each team) to download the Resolver - Animated reveal of final contest results of the 2018 ICPC Asia Singapore Regional Contest, run <code>resolver.bat ../asiasg18-cdp/ --singleStep 3</code>.<br>
+              <!-- Run batch file "resolver-singapore.bat" to execute the animation and re-live the revelation moments. --></p>
+
+              <h2>2015 Version</h2>
+
+              <p>Videos, writeups, and other memories about this Regional Contest:
+              </p>
+
+              <ol>
+                <li><a href="https://www.youtube.com/watch?v=o7z0IZMvpaQ" target="_blank">https://www.youtube.com/watch?v=o7z0IZMvpaQ</a> (the recorded live commentary from the previously live stream <a href="https://www.youtube.com/user/jonathanirvings/live" target="_blank">https://www.youtube.com/user/jonathanirvings/live</a>, contains solutions for the first five easiest problems)</li>
+                <li><a href="https://www.comp.nus.edu.sg/~acmicpc/ACM2015_ans.pdf" target="_blank">Solution debrief by the Head of Scientific Committee for the last six hardest problems</a> during the Closing and Prize Giving ceremony</li>
+                <li><a href="http://blog.myungwoo.kr/95" target="_blank">Solution + Code by the team leader of the champion team Opportunity (Korea University): Myungwoo Chun</a> describing their various solutions and near in-contest solution of problem B - cool2 (in Korean, use Google Translate to read the text in (broken) English)</li>
+                <li><a href="https://hackmd.io/s/VybzMErHe" target="_blank">Blog of the entire journey with contest writeup by the team member of the runner up team bcw0x1bd2 from National Taiwan University: Chiang Cheng-Min</a> describing how they solved their 9 ACs in just 180 minutes (3 hours, actually faster than team Opportunity but with larger total penalty time) and spent their last 2 hours hacking problem K - cameramakers <a href="https://open.kattis.com/problems/cameramakers/statistics" target="_blank">which they solved post-contest</a> (in Chinese, use Google Translate to read the text in (broken) English)</li>
+                <li><a href="https://www.facebook.com/notes/thanh-trung-nguyen/t%C3%B3m-t%E1%BA%AFt-acm-regional-singapore-2015/1060858740593988" target="_blank">Contest writeup by the team leader of second runner-up team RRwatameda (National University of Singapore): Nguyen Thanh Trung</a> describing the contest from their point of view (in Vietnamese, use Google Translate to read the text in (broken) English)</li>
+                <li><a href="https://www.facebook.com/notes/nguyen-nguyen/singapore-regional-15/1509178882429780" target="_blank">Contest writeup by another member of second runner-up team RRwatameda (National University of Singapore): Nguyen Tan Sy Nguyen</a> (in English :)</li>
+                <li><a href="https://gist.github.com/zeulb/7e69aaa82f09e5720c58" target="_blank">Contest writeup by Stefano Chiesa Suryanto, team member of best team not in top 3: Team HalimArmyPlatoon1</a></li>
+                <li><a href="http://ayazdzulfikar.blogspot.sg/2015/12/acm-icpc-regional-singapore-daily-logs_11.html" target="_blank">Contest writeup by one of the team member of team Terharu :') (Universitas Indonesia, sixth place): Muhammad Ayaz Dzulfikar</a> (in Indonesian, use Google Translate to read the text in (broken) English; PS: Ayaz has blogged the entire event from his point of view and is the winner of "best blog" awarded by the RCD)</li>
+                <li><a href="https://kisekitech.wordpress.com/2015/12/12/icpc-regionals-singapore-2015-review/" target="_blank">Contest writeup by one of the team member of team JustBrowsing (National University of Singapore, first to solve problem C): Qua Zi Xian</a> (in English :)</li>
+                <li>Two blogs from team MasterMinds of International Islamic University Malaysia: <a href="http://saya.asdacap.com/2015/12/acm-icpc-singapore-regional-2015/" target="_blank">blog 1</a> and <a href="http://iiumamjad.blogspot.my/" target="_blank">blog 2</a> (in English)</li>
+                <li><a href="https://knightsaber77.wordpress.com/2015/12/10/acm-icpc-singapore-part-2/" target="_blank">Contest writeup by one of the team member of JaKaL Km 3 (Gadjah Mada University): Josua Aditya Mustiko</a> (in Indonesian, use Google Translate to read the text in (broken) English)</li>
+                <li><a href="https://twitter.com/hashtag/ICPCSG?f=tweets" target="_blank">https://twitter.com/hashtag/ICPCSG</a></li>
+              </ol>
+
+              <p>Contest photos can be found in the following URLs:</p>
+
+              <ol>
+                <li>Official <a href="https://www.facebook.com/media/set/?set=a.10153854768598885.1073741886.196079168884" target="_blank">public Facebook album</a> from NUS School of Computing</li>
+                <li>Official <a href="https://av.comp.nus.edu.sg/coppermine/albums/ACMICPC2015/index.html" target="_blank">public album</a> from NUS School of Computing Audio Visual Team</li>
+                <li>RCD's <a href="https://www.facebook.com/steven.halim.fb/media_set?set=a.10153239051682304.1073741833.725577303" target="_blank">public Facebook album</a>, containing photos from other angles</li>
+                <li><a href="https://drive.google.com/folderview?id=0B14PSHPFcZ-KaHBmV0lUb05acnc&amp;usp=sharing" target="_blank">Photos by Auzi Asfarian, coach of Institut Pertanian Bogor, Indonesia</a></li>
+              </ol>
+
+              <p>Click <a href="https://www.comp.nus.edu.sg/~acmicpc/resolver-1.0.1.zip" target="_blank">here</a> to download the Resolver - Animated reveal of final contest results of the 2015 ICPC Asia Singapore Regional Contest.<br>
+              Run batch file "resolver-singapore.bat" to execute the animation and re-live the revelation moments.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="committees" class="row comm">
+        <center>
+          <h3>Organizing Committees</h3>
+        </center>
+
+        <dl class="dl-horizontal">
+          <dt>Asia Director</dt>
+          <dd><a href="http://blog.sina.com.cn/cjhwang" target="_blank">Professor C Jinshong Hwang</a></dd>
+
+          <dt>Regional Contest Director (RCD), Donations, Webmaster, and Secretariat</dt>
+          <dd><a href="https://www.comp.nus.edu.sg/~stevenha" target="_blank">Dr Steven Halim</a> (<a href="mailto:stevenha@comp.nus.edu.sg">email: stevenha@comp.nus.edu.sg</a>, Telephone: +65 6516 7361)<br>
+          Dr Halim is the main point of contact for the 2018 ICPC Asia Singapore Regional Contest<br>
+          </dd>
+
+          <dd id="me"><button id="comm" class="btn btn-primary" onclick="$('#me').hide(); $('#members').fadeIn();">Show All Members</button></dd>
+
+          <div id="members" style="display: none;">
+            <dt>Deputy RCD</dt>
+            <dd><a href="https://www.comp.nus.edu.sg/~tanst" target="_blank">Associate Professor Tan Sun Teck</a> (<a href="mailto:tanst@comp.nus.edu.sg">email</a>)</dd>
+
+            <dt>Registration and Payment</dt>
+            <dd>Phan Ying Ling,<br>
+                Jennifer (SoC Finance),<br>
+                Kenneth Lim.</dd>
+
+            <dt>Scientific Committee<br>(<span title="In alphabetical order">Problem Authors</span>)</dt>
+            <dd><a href="https://open.kattis.com/users/nowa-allac" target="_blank">Sean Pek Yu Xuan</a> (NUS, SGP, <a href="https://open.kattis.com/problem-sources/ICPC%20SG%20Preliminary%20Contest%202018?order=problem_difficulty" target="_blank">prelim tasks only</a>),<br>
+                <hr>
+                <a href="http://www.shafaetsplanet.com/" target="_blank">Shafaet Ashraf</a> (Traveloka, SGP),<br>
+                <a href="http://uhunt.onlinejudge.org/" target="_blank">Dr Felix Halim</a> (Google, USA; ICPC World Finalist 2007),<br>
+                <a href="http://stats.ioinformatics.org/people/2076" target="_blank">Raymond Kang Seng Ing</a> (Google, USA; 2x ICPC World Finalist 2015, 2018),<br>
+                <a href="http://stats.ioinformatics.org/people/938" target="_blank">Hubert Teo Hua Kian</a> (Stanford University, USA; 2x ICPC World Finalist 2016, 2018),<br>
+                <a href="http://stats.ioinformatics.org/people/2615" target="_blank">Chin Zhan Xiong</a> (Nuro, USA; 2x ICPC World Finalist 2017, 2018),<br>
+                <a href="http://stats.ioinformatics.org/people/2226" target="_blank">Nguyen Tan Sy Nguyen</a> (Anduin Transactions, VNM; 2x ICPC World Finalist 2013, 2016),<br>
+                Kyle See (Augmented Intelligence Pros, Philippines, World Finalist 2016),<br>
+                <a href="https://www.topcoder.com/members/dolphinigle" target="_blank">Irvan Jahja</a> (NUS, SGP, 2x ICPC World Finalist 2012, 2013),<br>
+                <a href="http://www.suhendry.net/blog/" target="_blank">Dr Suhendry Effendy</a> (NUS, SGP, ICPC Asia Jakarta Head Judge 2010-2016),<br>
+                <a href="https://www.comp.nus.edu.sg/~stevenha" target="_blank">Dr Steven Halim</a> (NUS, SGP, 6x ICPC World Finalist (Coach 3x/RCD 2x/Attendee 1x) 2010, 2012, 2014, 2015, 2016, 2018).<br>
+                <!--
+                <hr>
+                <a href="http://codeforces.com/profile/kevinsogo" target="_blank">Kevin Charles Atienza</a> (ICPC Asia Manila Head Judge 2016, 2017) and his Asia Manila judging team,<br>
+                Payton Yao.<br>
+                -->
+            </dd>
+
+            <dt>Scientific Committee<br>(<span title="In alphabetical order">Testers</span>)</dt>
+            <dd><a href="http://www.suhendry.net/blog/" target="_blank">Dr Suhendry Effendy</a> (NUS, SGP, ICPC Asia Jakarta Head Judge 2010-2016),<br>
+                <a href="http://uhunt.onlinejudge.org/" target="_blank">Dr Felix Halim</a> (Google, USA; ICPC World Finalist 2007),<br>
+                <a href="https://www.comp.nus.edu.sg/~stevenha" target="_blank">Dr Steven Halim</a> (NUS, SGP, 6x ICPC World Finalist (Coach) 2010, 2012, 2014-16, 2018),<br>
+                <a href="http://stats.ioinformatics.org/people/475" target="_blank">Shen Chuanqi</a> (Google, USA; ICPC World Finalist 2015),<br>
+                <a href="https://www.comp.nus.edu.sg/news/1440-2016acmicpcworldfinals/" target="_blank">Nguyen Thanh Trung</a> (Google, SGP; ICPC World Finalist 2012, 2016).<br>
+            </dd>
+
+            <dt>Scientific Committee<br>(SoC Academic Staffs)</dt>
+            <dd><a href="https://www.comp.nus.edu.sg/~ksung/" target="_blank">Professor Sung Wing Kin, Ken</a> (chair, <a href="mailto:ksung@comp.nus.edu.sg">email</a>),<br>
+                <a href="https://open.kattis.com/users/stevenhalim" target="_blank">Dr Steven Halim</a>.<br>
+            </dd>
+
+            <dt>Scientific Committee<br>(Honorary Judges from Kattis Team)</dt>
+            <dd><a href="https://www.linkedin.com/in/niemela" target="_blank">Dr Fredrik Niemelä</a>,<br>
+                <a href="https://cs.baylor.edu/~hamerly/" target="_blank">Associate Professor Greg Hamerly</a>.
+            </dd>
+
+            <!-- 
+            <dt>Scientific Committee<br>(SoC Academic Staffs)</dt>
+            <dd><a href="http://www.comp.nus.edu.sg/~changec/" target="_blank">Associate Professor Chang Ee-Chien</a>,<br>
+                <a href="http://www.comp.nus.edu.sg/~hugh/" target="_blank">Associate Professor Hugh Anderson</a>,<br>
+                <a href="http://www.comp.nus.edu.sg/~gilbert/" target="_blank">Dr Seth Lewis Gilbert</a>,<br>
+                <a href="http://www.comp.nus.edu.sg/~fstephan/" target="_blank">Professor Frank Christian Stephan</a>,<br>
+                <a href="http://www.comp.nus.edu.sg/~leonghw/" target="_blank">Associate Professor Leong Hon Wai</a>
+            </dd>
+            -->
+
+            <dt>Balloon and Printout Runner</dt>
+            <dd><a href="https://www.comp.nus.edu.sg/~adi-yoga/" target="_blank">Adi Yoga Sidi Prabawa</a> (chair),<br>
+                Vincentius Madya Putra Indramawan (ICPC World Finalist 2014).
+            </dd>
+
+            <dt>Technical Committee</dt>
+            <dd><a href="https://www.comp.nus.edu.sg/~hugh/" target="_blank">Associate Professor Hugh Anderson</a> (chair),<br>
+                Musa Bin Hashim (SoC IT Unit),<br>
+                <a href="http://codeforces.com/profile/jonathanirvings" target="_blank">Jonathan Irvin Gunawan</a> (ICPC World Finalist 2014, 2015),<br>
+                Lai Zit Seng,<br>
+                Ho See Chung.<br>
+                <!-- Other members from SoC IT Unit -->
+            </dd>
+
+            <dt>Master of Ceremony (Opening/Closing)</dt>
+            <dd><a href="https://www.comp.nus.edu.sg/~ctank/" target="_blank">Dr Colin Tan Keng Yan</a></dd>
+
+            <dt>Excursion</dt>
+            <dd>Ho Siew Foong (SoC Dean's Office),<br>
+                <a href="http://www.net.osiuhendry/blog/" target="_blank">Dr Suhendry Effendy</a>.<br>
+            </dd>
+
+            <dt>Accommodation</dt>
+            <dd>NUS <a href="https://www.nus.edu.sg/ohs/" target="_blank">Office of Housing Services</a> Staffs</dd>
+
+            <dt>Publicity &amp; Admin<br>(SoC Corporate Relations)</dt>
+            <dd>Toh Tien-Yi (chair, <a href="mailto:tien@nus.edu.sg">email</a>),<br>
+                Wati,<br>
+                Christine Wu,<br>
+                Amas Goh
+          </div>
+        </dl>
+      </div>
+    </div>
+
+    
+    
+
+    
+  </body>
+</html>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   id="svg1"
+   sodipodi:docname="dart.svg"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1"><radialGradient
+   id="SVGID_1_"
+   cx="96"
+   cy="96"
+   r="76"
+   gradientUnits="userSpaceOnUse"
+   gradientTransform="matrix(0.16666667,0,0,0.16666667,15.13896,-104.53389)">
+		<stop
+   offset="0"
+   style="stop-color:#FFFFFF;stop-opacity:0.1"
+   id="stop6" />
+
+		<stop
+   offset="1"
+   style="stop-color:#FFFFFF;stop-opacity:0"
+   id="stop7" />
+
+	</radialGradient>
+	<radialGradient
+   id="radialGradient2"
+   cx="96"
+   cy="96"
+   r="76"
+   gradientUnits="userSpaceOnUse">
+		<stop
+   offset="0"
+   style="stop-color:#FFFFFF;stop-opacity:0.1"
+   id="stop1" />
+
+		<stop
+   offset="1"
+   style="stop-color:#FFFFFF;stop-opacity:0"
+   id="stop2" />
+
+	</radialGradient>
+</defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="7.5962945"
+     inkscape:cx="25.20966"
+     inkscape:cy="-44.956129"
+     inkscape:window-width="3822"
+     inkscape:window-height="2119"
+     inkscape:window-x="6"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <g
+     id="g1"
+     transform="matrix(1.2631579,0,0,1.2631579,-23.333424,127.83229)">
+    <path
+       fill="#01579b"
+       d="m 23.63896,-81.03389 -4.333333,-4.333333 c -0.513333,-0.528333 -0.833333,-1.271667 -0.833333,-2 0,-0.336667 0.19,-0.863333 0.333333,-1.166667 l 4,-8.333333 z"
+       id="path1"
+       style="stroke-width:0.166667" />
+    <path
+       fill="#40c4ff"
+       d="m 38.472294,-96.03389 -4.333334,-4.33333 c -0.378333,-0.38 -1.166666,-0.83334 -1.833333,-0.83334 -0.573333,0 -1.135,0.115 -1.5,0.33334 l -8,3.999997 z"
+       id="path2"
+       style="stroke-width:0.166667" />
+    <polygon
+       fill="#40c4ff"
+       points="82,172 145,172 145,145 98,130 55,145 "
+       id="polygon2"
+       transform="matrix(0.16666667,0,0,0.16666667,15.13896,-104.53389)" />
+    <path
+       fill="#29b6f6"
+       d="m 22.805627,-83.367223 c 0,1.336667 0.168333,1.665 0.833333,2.333333 l 0.666667,0.666667 h 15 l -7.333333,-8.333333 -9.166667,-8.166667 z"
+       id="path3"
+       style="stroke-width:0.166667" />
+    <path
+       fill="#01579b"
+       d="M 36.13896,-96.867223 H 22.805627 l 16.5,16.5 h 4.5 v -10.333333 l -5.333333,-5.333334 c -0.748334,-0.751667 -1.415,-0.833333 -2.333334,-0.833333 z"
+       id="path4"
+       style="stroke-width:0.166667" />
+    <path
+       opacity="0.2"
+       fill="#ffffff"
+       d="m 23.805627,-80.867223 c -0.666667,-0.67 -0.833333,-1.328333 -0.833333,-2.5 v -13.333334 l -0.166667,-0.166666 v 13.5 c 0,1.171667 0,1.496667 1,2.5 l 0.5,0.5 v 0 z"
+       id="path5"
+       style="stroke-width:0.166667" />
+    <polygon
+       opacity="0.2"
+       fill="#263238"
+       points="145,145 172,145 172,83 171,82 171,144 144,144 "
+       id="polygon5"
+       transform="matrix(0.16666667,0,0,0.16666667,15.13896,-104.53389)" />
+    <path
+       opacity="0.2"
+       fill="#ffffff"
+       d="m 38.472294,-96.03389 c -0.826667,-0.826667 -1.503334,-0.833333 -2.5,-0.833333 H 22.805627 l 0.166667,0.166666 h 13 c 0.498333,0 1.753333,-0.08333 2.5,0.666667 z"
+       id="path6"
+       style="stroke-width:0.166667" />
+    <path
+       opacity="0.2"
+       fill="url(#SVGID_1_)"
+       d="m 43.638961,-90.867223 -5.166667,-5.166667 -4.333334,-4.33333 c -0.378333,-0.38 -1.166666,-0.83334 -1.833333,-0.83334 -0.573333,0 -1.135,0.115 -1.5,0.33334 l -8,3.999997 -4,8.333333 c -0.143333,0.303334 -0.333333,0.83 -0.333333,1.166667 0,0.728333 0.32,1.471667 0.833333,2 l 3.993333,3.965 c 0.095,0.116667 0.208334,0.236667 0.34,0.368333 l 0.166667,0.166667 0.5,0.5 4.333333,4.333334 0.166667,0.166666 h 10.333333 0.166667 v -4.5 h 4.5 v -0.01167 -10.321666 z"
+       id="path7"
+       style="fill:url(#SVGID_1_);stroke-width:0.166667" />
+  </g>
+</svg>

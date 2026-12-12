@@ -1,0 +1,18 @@
+BODY { color: #000000; background: #FFFFFF; font-family: Courier New; font-size: 16pt;}
+P { color: #000000; font-family: Courier New; font-size: 16pt;}
+TD { color: #000000; font-family: Courier New; font-size: 16pt;}
+H1 {font-size: 24pt; font-weight: bold;}
+H2 {font-size: 16pt; font-weight: bold;}
+A {font-family: Courier New; font-weight: bold;}
+.BIGFONT { font-weight: bold; font-size: 20pt;}
+.GREEN {color: green;}
+.RED {font-size: 16pt; font-weight: bold; color: #FF0000;}
+.BLUE {color: blue;}
+.TOP {vertical-align: top}
+.BOLD {font-weight: bold}
+A.biglink {font-size: 20pt; text-decoration: none;}
+A:link {color: #FF0000;}
+A:visited {color: #A00000;}
+A:active {color: #D00000;}
+A:hover {color: #000000;}
+

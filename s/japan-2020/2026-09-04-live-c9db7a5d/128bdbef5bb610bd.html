@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://icpc.jp/2020/domestic/rules/">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon shortcut" href="https://icpc.jp/images/favicon.png" sizes="32x32" />
+<link rel="icon" href="https://icpc.jp/images/favicon.png" type="image/png" sizes="32x32" />
+<title>2020 国内予選 特別競技ルール – ICPC 2020 Yokohama</title>
+  <meta name="description" content="国内予選における競技ルールを以下に示します．
+※ 10月31日現在で議論されている特別競技ルールです．実行委員会内の以後の議論で変更の可能性があります．何かお気づきの点がありましたら，お寄せ下さい．
+※ このルールは2020 国内予選に向け特別に制定したもので，2021年3月の横浜大会以降の競技ルールの先例にはなりません．
+※ 事前準備に関する質問を多数もらいましたので，考え方を示しました．
+【履歴】
+10/12 公開しました．
+10/14 一部変更しました．大きな変更としては，モニターの制限をはずし，Python2 関連の項目を削除したことです．
+10/20 自チームの定義を記載しました．QAを追加しました．
+10/22 （仮）を外しました．事前準備の考え方へのリンクをつくりました．
+10/23 QAを追加しました．
+10/31 事前準備に関する制限を大幅に変更しました．QAを追加しました．
+11/04 QAを追加しました．
+ 
+ 
+使用できるプログラミング言語
+競技参加者が使用できるプログラミング言語は C, C&#43;&#43;, Java, Kotlin, Python3 のいずれかのみです．
+利用するプログラミング言語で標準で提供されている機能，ライブラリは利用して構いません．
+開発環境(Eclipse, Visual Studio 等)は使用して構いません．
+プログラム内において他言語によるプログラム(perlなど)を起動しているプログラムは解答とは認められません． 競技中に参照できる情報
+競技者が競技実施中に参照して良い情報は，手書きのメモ，印刷物（参考書，辞書，アルゴリズムのメモやプログラムをプリントアウトしたものを含む）と，プログラミング言語や開発環境に関する標準的な電子化された仕様書やマニュアル (OSやプログラム言語処理系と一緒に標準的にインストールされる man、info 等），また，プログラミング言語や開発環境の仕様文書や標準的マニュアルを事前にWebから入手してダウンロードしておいたもの（Java API document, http://en.cppreference.com/w/File:html_book_20151129.zip 等）に限られます．これら以外のサンプルプログラムやアルゴリズム記述等の情報を競技に使用するマシンに前もって設置、準備してはなりません．ローカルにある全てのファイルを参照することを認めます． 自チームの選手以外の者との相談の禁止
+競技中，競技者は自チームの選手以外の者と相談してはなりません． コーチとの相談も禁止されています． ただし，システムやネットワークのトラブルへの対応法を相談することは許されます． ネットワークアクセスの禁止
+所定のWWWサイトにおける問題の閲覧，解答の提出， 順位の確認以外の目的で Web ページにアクセスすることは許されません．ただし，自チームの者と相談するためのみにSNS等へアクセスすることは許されます．
+審判団に連絡する必要が生じた場合，実行委員会へ電話をください．そのための電話番号は競技中に問題の閲覧や解答の提出を行うWebページに掲載されます(事前には公開されません)．
+使用する計算機は 一人 1 台まで
+1 チームには 3 名の競技者がいますが，競技には一人 1 台まで計算機を使用できます．AWSなどのクラウドは利用出来ません． プログラム自動生成ツールの使用禁止
+yacc や lex といったプログラムの自動生成が可能なツールの 使用は禁止します． ネットワークやマシントラブル等
+競技時間内にてネットワークやマシンのトラブル等でコーディングができないなどのトラブルがあっても個別に競技時間を延長することはありません．予備の通信手段（携帯電話機によるテザリングなど）の準備を推奨します． 問題開示の禁止
+競技終了までは問題を自チームの選手以外に開示することは許されません． 【競技ルール FAQ】" /><link rel="canonical" href="128bdbef5bb610bd.html" itemprop="url" />
+
+<meta property="og:title" content="2020 国内予選 特別競技ルール" />
+<meta property="og:description" content="国内予選における競技ルールを以下に示します．
+※ 10月31日現在で議論されている特別競技ルールです．実行委員会内の以後の議論で変更の可能性があります．何かお気づきの点がありましたら，お寄せ下さい．
+※ このルールは2020 国内予選に向け特別に制定したもので，2021年3月の横浜大会以降の競技ルールの先例にはなりません．
+※ 事前準備に関する質問を多数もらいましたので，考え方を示しました．
+
+【履歴】
+10/12 公開しました．
+10/14 一部変更しました．大きな変更としては，モニターの制限をはずし，Python2 関連の項目を削除したことです．
+10/20 自チームの定義を記載しました．QAを追加しました．
+10/22 （仮）を外しました．事前準備の考え方へのリンクをつくりました．
+10/23 QAを追加しました．
+10/31 事前準備に関する制限を大幅に変更しました．QAを追加しました．
+11/04 QAを追加しました．
+
+&nbsp;
+&nbsp;
+
+使用できるプログラミング言語
+競技参加者が使用できるプログラミング言語は C, C&#43;&#43;, Java, Kotlin, Python3 のいずれかのみです．
+利用するプログラミング言語で標準で提供されている機能，ライブラリは利用して構いません．
+開発環境(Eclipse, Visual Studio 等)は使用して構いません．
+プログラム内において他言語によるプログラム(perlなど)を起動しているプログラムは解答とは認められません．
+競技中に参照できる情報
+競技者が競技実施中に参照して良い情報は，手書きのメモ，印刷物（参考書，辞書，アルゴリズムのメモやプログラムをプリントアウトしたものを含む）と，プログラミング言語や開発環境に関する標準的な電子化された仕様書やマニュアル (OSやプログラム言語処理系と一緒に標準的にインストールされる man、info 等），また，プログラミング言語や開発環境の仕様文書や標準的マニュアルを事前にWebから入手してダウンロードしておいたもの（Java API document, http://en.cppreference.com/w/File:html_book_20151129.zip 等）に限られます．これら以外のサンプルプログラムやアルゴリズム記述等の情報を競技に使用するマシンに前もって設置、準備してはなりません．ローカルにある全てのファイルを参照することを認めます．
+自チームの選手以外の者との相談の禁止
+競技中，競技者は自チームの選手以外の者と相談してはなりません． コーチとの相談も禁止されています． ただし，システムやネットワークのトラブルへの対応法を相談することは許されます．
+ネットワークアクセスの禁止
+所定のWWWサイトにおける問題の閲覧，解答の提出， 順位の確認以外の目的で Web ページにアクセスすることは許されません．ただし，自チームの者と相談するためのみにSNS等へアクセスすることは許されます．
+審判団に連絡する必要が生じた場合，実行委員会へ電話をください．そのための電話番号は競技中に問題の閲覧や解答の提出を行うWebページに掲載されます(事前には公開されません)．
+
+使用する計算機は 一人 1 台まで
+1 チームには 3 名の競技者がいますが，競技には一人 1 台まで計算機を使用できます．AWSなどのクラウドは利用出来ません．
+プログラム自動生成ツールの使用禁止
+yacc や lex といったプログラムの自動生成が可能なツールの 使用は禁止します．
+ネットワークやマシントラブル等
+競技時間内にてネットワークやマシンのトラブル等でコーディングができないなどのトラブルがあっても個別に競技時間を延長することはありません．予備の通信手段（携帯電話機によるテザリングなど）の準備を推奨します．
+問題開示の禁止
+競技終了までは問題を自チームの選手以外に開示することは許されません．
+
+
+【競技ルール FAQ】" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://icpc.jp/2020/domestic/rules/" /><meta property="og:image" content="https://icpc.jp/images/icpc-logo-2025-white.png"/><meta property="article:section" content="2020" />
+
+
+
+  <meta itemprop="name" content="2020 国内予選 特別競技ルール">
+  <meta itemprop="description" content="国内予選における競技ルールを以下に示します．
+※ 10月31日現在で議論されている特別競技ルールです．実行委員会内の以後の議論で変更の可能性があります．何かお気づきの点がありましたら，お寄せ下さい．
+※ このルールは2020 国内予選に向け特別に制定したもので，2021年3月の横浜大会以降の競技ルールの先例にはなりません．
+※ 事前準備に関する質問を多数もらいましたので，考え方を示しました．
+【履歴】
+10/12 公開しました．
+10/14 一部変更しました．大きな変更としては，モニターの制限をはずし，Python2 関連の項目を削除したことです．
+10/20 自チームの定義を記載しました．QAを追加しました．
+10/22 （仮）を外しました．事前準備の考え方へのリンクをつくりました．
+10/23 QAを追加しました．
+10/31 事前準備に関する制限を大幅に変更しました．QAを追加しました．
+11/04 QAを追加しました．
+ 
+ 
+使用できるプログラミング言語
+競技参加者が使用できるプログラミング言語は C, C&#43;&#43;, Java, Kotlin, Python3 のいずれかのみです．
+利用するプログラミング言語で標準で提供されている機能，ライブラリは利用して構いません．
+開発環境(Eclipse, Visual Studio 等)は使用して構いません．
+プログラム内において他言語によるプログラム(perlなど)を起動しているプログラムは解答とは認められません． 競技中に参照できる情報
+競技者が競技実施中に参照して良い情報は，手書きのメモ，印刷物（参考書，辞書，アルゴリズムのメモやプログラムをプリントアウトしたものを含む）と，プログラミング言語や開発環境に関する標準的な電子化された仕様書やマニュアル (OSやプログラム言語処理系と一緒に標準的にインストールされる man、info 等），また，プログラミング言語や開発環境の仕様文書や標準的マニュアルを事前にWebから入手してダウンロードしておいたもの（Java API document, http://en.cppreference.com/w/File:html_book_20151129.zip 等）に限られます．これら以外のサンプルプログラムやアルゴリズム記述等の情報を競技に使用するマシンに前もって設置、準備してはなりません．ローカルにある全てのファイルを参照することを認めます． 自チームの選手以外の者との相談の禁止
+競技中，競技者は自チームの選手以外の者と相談してはなりません． コーチとの相談も禁止されています． ただし，システムやネットワークのトラブルへの対応法を相談することは許されます． ネットワークアクセスの禁止
+所定のWWWサイトにおける問題の閲覧，解答の提出， 順位の確認以外の目的で Web ページにアクセスすることは許されません．ただし，自チームの者と相談するためのみにSNS等へアクセスすることは許されます．
+審判団に連絡する必要が生じた場合，実行委員会へ電話をください．そのための電話番号は競技中に問題の閲覧や解答の提出を行うWebページに掲載されます(事前には公開されません)．
+使用する計算機は 一人 1 台まで
+1 チームには 3 名の競技者がいますが，競技には一人 1 台まで計算機を使用できます．AWSなどのクラウドは利用出来ません． プログラム自動生成ツールの使用禁止
+yacc や lex といったプログラムの自動生成が可能なツールの 使用は禁止します． ネットワークやマシントラブル等
+競技時間内にてネットワークやマシンのトラブル等でコーディングができないなどのトラブルがあっても個別に競技時間を延長することはありません．予備の通信手段（携帯電話機によるテザリングなど）の準備を推奨します． 問題開示の禁止
+競技終了までは問題を自チームの選手以外に開示することは許されません． 【競技ルール FAQ】">
+  <meta itemprop="wordCount" content="208">
+  <meta itemprop="image" content="https://icpc.jp/images/icpc-logo-2025-white.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://icpc.jp/images/icpc-logo-2025-white.png">
+  <meta name="twitter:title" content="2020 国内予選 特別競技ルール">
+  <meta name="twitter:description" content="国内予選における競技ルールを以下に示します．
+※ 10月31日現在で議論されている特別競技ルールです．実行委員会内の以後の議論で変更の可能性があります．何かお気づきの点がありましたら，お寄せ下さい．
+※ このルールは2020 国内予選に向け特別に制定したもので，2021年3月の横浜大会以降の競技ルールの先例にはなりません．
+※ 事前準備に関する質問を多数もらいましたので，考え方を示しました．
+【履歴】
+10/12 公開しました．
+10/14 一部変更しました．大きな変更としては，モニターの制限をはずし，Python2 関連の項目を削除したことです．
+10/20 自チームの定義を記載しました．QAを追加しました．
+10/22 （仮）を外しました．事前準備の考え方へのリンクをつくりました．
+10/23 QAを追加しました．
+10/31 事前準備に関する制限を大幅に変更しました．QAを追加しました．
+11/04 QAを追加しました．
+ 
+ 
+使用できるプログラミング言語
+競技参加者が使用できるプログラミング言語は C, C&#43;&#43;, Java, Kotlin, Python3 のいずれかのみです．
+利用するプログラミング言語で標準で提供されている機能，ライブラリは利用して構いません．
+開発環境(Eclipse, Visual Studio 等)は使用して構いません．
+プログラム内において他言語によるプログラム(perlなど)を起動しているプログラムは解答とは認められません． 競技中に参照できる情報
+競技者が競技実施中に参照して良い情報は，手書きのメモ，印刷物（参考書，辞書，アルゴリズムのメモやプログラムをプリントアウトしたものを含む）と，プログラミング言語や開発環境に関する標準的な電子化された仕様書やマニュアル (OSやプログラム言語処理系と一緒に標準的にインストールされる man、info 等），また，プログラミング言語や開発環境の仕様文書や標準的マニュアルを事前にWebから入手してダウンロードしておいたもの（Java API document, http://en.cppreference.com/w/File:html_book_20151129.zip 等）に限られます．これら以外のサンプルプログラムやアルゴリズム記述等の情報を競技に使用するマシンに前もって設置、準備してはなりません．ローカルにある全てのファイルを参照することを認めます． 自チームの選手以外の者との相談の禁止
+競技中，競技者は自チームの選手以外の者と相談してはなりません． コーチとの相談も禁止されています． ただし，システムやネットワークのトラブルへの対応法を相談することは許されます． ネットワークアクセスの禁止
+所定のWWWサイトにおける問題の閲覧，解答の提出， 順位の確認以外の目的で Web ページにアクセスすることは許されません．ただし，自チームの者と相談するためのみにSNS等へアクセスすることは許されます．
+審判団に連絡する必要が生じた場合，実行委員会へ電話をください．そのための電話番号は競技中に問題の閲覧や解答の提出を行うWebページに掲載されます(事前には公開されません)．
+使用する計算機は 一人 1 台まで
+1 チームには 3 名の競技者がいますが，競技には一人 1 台まで計算機を使用できます．AWSなどのクラウドは利用出来ません． プログラム自動生成ツールの使用禁止
+yacc や lex といったプログラムの自動生成が可能なツールの 使用は禁止します． ネットワークやマシントラブル等
+競技時間内にてネットワークやマシンのトラブル等でコーディングができないなどのトラブルがあっても個別に競技時間を延長することはありません．予備の通信手段（携帯電話機によるテザリングなど）の準備を推奨します． 問題開示の禁止
+競技終了までは問題を自チームの選手以外に開示することは許されません． 【競技ルール FAQ】">
+
+
+
+  
+    
+    
+      
+        
+          <link rel="stylesheet" href="https://icpc.jp/css/styles.e2cf8854bc2f326aa4f57db9ff7a655f4748f6896252824e3b3c663d25e420b6.css" integrity="sha256-4s&#43;IVLwvMmqk9X25/3plX0dI9oliUoJOOzxmPSXkILY=" crossorigin="anonymous">
+        
+      
+    
+  
+
+
+
+  
+  </head>
+<body dir="ltr">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://icpc.jp/2020/domestic/rules/">https://icpc.jp/2020/domestic/rules/</a> (live crawl 2026-09-03; website copy, 32 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/japan-2020.html">japan-2020</a> &middot; <a href="https://web.archive.org/web/*/https://icpc.jp/2020/domestic/rules/">wayback</a> &middot; <a href="https://icpc.jp/2020/domestic/rules/">live</a></div>
+<div class="nav-container hx:sticky hx:top-0 hx:z-20 hx:w-full hx:bg-transparent hx:print:hidden">
+  <div class="nav-container-blur hx:pointer-events-none hx:absolute hx:z-[-1] hx:h-full hx:w-full hx:bg-white hx:dark:bg-dark hx:shadow-[0_2px_4px_rgba(0,0,0,.02),0_1px_0_rgba(0,0,0,.06)] hx:contrast-more:shadow-[0_0_0_1px_#000] hx:dark:shadow-[0_-1px_0_rgba(255,255,255,.1)_inset] hx:contrast-more:dark:shadow-[0_0_0_1px_#fff]"></div>
+
+  <nav class="hx:mx-auto hx:flex hx:items-center hx:justify-end hx:gap-2 hx:h-16 hx:px-6 hx:max-w-screen-xl">
+    <a class="hx:flex hx:items-center hx:hover:opacity-75 hx:ltr:mr-auto hx:rtl:ml-auto" href="5589baf00b175506.html">
+        <span class="hx:mr-2 hx:font-extrabold hx:inline hx:select-none" title="ICPC 2020 Yokohama">ICPC 2020 Yokohama</span>
+    </a><button type="button" aria-label="Menu" class="hamburger-menu hx:cursor-pointer hx:-mr-2 hx:rounded-sm hx:p-2 hx:active:bg-gray-400/20 hx:md:hidden"><svg height=24 fill="none" viewBox="0 0 24 24" stroke="currentColor"><g><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8H20"></path></g><g><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16H20"></path></g></svg></button>
+  </nav>
+</div>
+<div class="hx:mx-auto hx:max-w-screen-xl hx:my-2">
+	<img class="hx:w-full" src="https://icpc.jp/images/headers/2020.png" width="1950" height="361">
+</div>
+
+  <div class='hx:mx-auto hx:flex hx:max-w-screen-xl'>
+    <aside class="sidebar-container hx:flex hx:flex-col hx:print:hidden hx:md:top-16 hx:md:shrink-0 hx:md:w-64 hx:md:self-start hx:max-md:[transform:translate3d(0,-100%,0)] hx:md:sticky">
+  <div class="hextra-scrollbar hx:overflow-y-auto hx:overflow-x-hidden hx:p-4 hx:grow">
+    <ul class="hx:flex hx:flex-col hx:gap-1 hx:md:hidden">
+      
+          <li class=""><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="ab70354cfbb36c17.html"
+    
+  >参加資格
+    </a></li>
+          <li class="open"><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="cff96d4269432c03.html"
+    
+  >国内予選
+        <span class="hextra-sidebar-collapsible-button"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></span>
+    </a><div class="hx:ltr:pr-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="29b2c1851c1e8e6f.html"
+    
+  >登録手順
+        <span class="hextra-sidebar-collapsible-button"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></span>
+    </a>
+              <div class="hx:ltr:pr-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="98887e322b6b28a6.html"
+    
+  >6桁の登録チームID
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="5f275723b78c795d.html"
+    
+  >アカウント登録
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="9c7ce2dda5c064b1.html"
+    
+  >チームに届くメールについて
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="69ee0975987819d8.html"
+    
+  >チームの登録状況
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="dc85b31e9fce37f6.html"
+    
+  >チーム登録
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="b94d19933002a9f5.html"
+    
+  >監督登録
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="7b35b0f7d5bba77a.html"
+    
+  >現在の状況
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="3c1ebb30ffba3d88.html"
+    
+  >参加登録FAQ
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="b3416616ccb6cda8.html"
+    
+  >情報の追加と確認
+    </a>
+              
+            </li></ul>
+      </div>
+            </li><li class="hx:flex hx:flex-col open"><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      sidebar-active-item hx:bg-primary-100 hx:font-semibold hx:text-primary-800 hx:contrast-more:border hx:contrast-more:border-primary-500 hx:dark:bg-primary-400/10 hx:dark:text-primary-600 hx:contrast-more:dark:border-primary-500"
+    href="128bdbef5bb610bd.html"
+    
+  >競技ルール
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="f43fa3d50385520b.html"
+    
+  >成績判定ルール
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="599772b3532620b3.html"
+    
+  >選抜ルール
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="78bf8b6900615a43.html"
+    
+  >事前準備の考え方
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="97d58fd9566f9bc0.html"
+    
+  >予選システム貸し出し
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="7e5735c2e4b6874b.html"
+    
+  >結果
+    </a>
+              
+            </li></ul>
+      </div></li>
+          <li class=""><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="84369b1ad9ce7e2a.html"
+    
+  >Regional Contest
+        <span class="hextra-sidebar-collapsible-button"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></span>
+    </a><div class="hx:ltr:pr-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="05479f3ac2260010.html"
+    
+  >Rules
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="a97aec3f14930f8b.html"
+    
+  >Judge System Environment
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="4e2b4ade01f2b1d7.html"
+    
+  >利用ツール
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="b0a0f9843e066464.html"
+    
+  >Results
+    </a>
+              
+            </li></ul>
+      </div></li>
+          <li class=""><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="d81d1c08af0b1c4f.html"
+    
+  >スポンサーシップ
+        <span class="hextra-sidebar-collapsible-button"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></span>
+    </a><div class="hx:ltr:pr-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="4d301636f4cf92ae.html"
+    
+  >アジア地区大会企業賞結果
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="30d754630ea77cc3.html"
+    
+  >応援メッセージ（アジア地区大会）
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="f22149f9c585a12e.html"
+    
+  >応援メッセージ（国内予選）
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="07fec3e9ac816f68.html"
+    
+  >競プロのお知らせ
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="deb23f2439e8e446.html"
+    
+  >国内予選企業賞
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="edea67b27ae731f8.html"
+    
+  >国内予選企業賞結果
+    </a>
+              
+            </li></ul>
+      </div></li><hr class="hx:my-4">
+<li><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="https://icpc.jp/"
+    
+  >ICPC Japan</a></li>
+<li><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="https://icpc.jp/apac/"
+    
+  >ICPC Asia Pacific</a></li>
+<li><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="https://icpc.global/"
+    target="_blank" rel="noreferrer"
+  >ICPC Global</a></li>
+
+    </ul>
+
+    <ul class="hx:flex hx:flex-col hx:gap-1 hx:max-md:hidden">
+        
+          <li class=""><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="ab70354cfbb36c17.html"
+    
+  >参加資格
+    </a></li>
+          <li class="open"><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="cff96d4269432c03.html"
+    
+  >国内予選
+        <span class="hextra-sidebar-collapsible-button"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></span>
+    </a><div class="hx:ltr:pr-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="29b2c1851c1e8e6f.html"
+    
+  >登録手順
+        <span class="hextra-sidebar-collapsible-button"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></span>
+    </a>
+              <div class="hx:ltr:pr-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="98887e322b6b28a6.html"
+    
+  >6桁の登録チームID
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="5f275723b78c795d.html"
+    
+  >アカウント登録
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="9c7ce2dda5c064b1.html"
+    
+  >チームに届くメールについて
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="69ee0975987819d8.html"
+    
+  >チームの登録状況
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="dc85b31e9fce37f6.html"
+    
+  >チーム登録
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="b94d19933002a9f5.html"
+    
+  >監督登録
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="7b35b0f7d5bba77a.html"
+    
+  >現在の状況
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="3c1ebb30ffba3d88.html"
+    
+  >参加登録FAQ
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="b3416616ccb6cda8.html"
+    
+  >情報の追加と確認
+    </a>
+              
+            </li></ul>
+      </div>
+            </li><li class="hx:flex hx:flex-col open"><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      sidebar-active-item hx:bg-primary-100 hx:font-semibold hx:text-primary-800 hx:contrast-more:border hx:contrast-more:border-primary-500 hx:dark:bg-primary-400/10 hx:dark:text-primary-600 hx:contrast-more:dark:border-primary-500"
+    href="128bdbef5bb610bd.html"
+    
+  >競技ルール
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="f43fa3d50385520b.html"
+    
+  >成績判定ルール
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="599772b3532620b3.html"
+    
+  >選抜ルール
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="78bf8b6900615a43.html"
+    
+  >事前準備の考え方
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="97d58fd9566f9bc0.html"
+    
+  >予選システム貸し出し
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="7e5735c2e4b6874b.html"
+    
+  >結果
+    </a>
+              
+            </li></ul>
+      </div></li>
+          <li class=""><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="84369b1ad9ce7e2a.html"
+    
+  >Regional Contest
+        <span class="hextra-sidebar-collapsible-button"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></span>
+    </a><div class="hx:ltr:pr-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="05479f3ac2260010.html"
+    
+  >Rules
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="a97aec3f14930f8b.html"
+    
+  >Judge System Environment
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="4e2b4ade01f2b1d7.html"
+    
+  >利用ツール
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="b0a0f9843e066464.html"
+    
+  >Results
+    </a>
+              
+            </li></ul>
+      </div></li>
+          <li class=""><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="d81d1c08af0b1c4f.html"
+    
+  >スポンサーシップ
+        <span class="hextra-sidebar-collapsible-button"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" class="hx:h-[18px] hx:min-w-[18px] hx:rounded-xs hx:p-0.5 hx:hover:bg-gray-800/5 hx:dark:hover:bg-gray-100/5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" class="hx:origin-center hx:transition-transform hx:rtl:-rotate-180"></path></svg></span>
+    </a><div class="hx:ltr:pr-0 hx:overflow-hidden">
+        <ul class='hx:relative hx:flex hx:flex-col hx:gap-1 hx:before:absolute hx:before:inset-y-1 hx:before:w-px hx:before:bg-gray-200 hx:before:content-[""] hx:ltr:ml-3 hx:ltr:pl-3 hx:ltr:before:left-0 hx:rtl:mr-3 hx:rtl:pr-3 hx:rtl:before:right-0 hx:dark:before:bg-neutral-800'><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="4d301636f4cf92ae.html"
+    
+  >アジア地区大会企業賞結果
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="30d754630ea77cc3.html"
+    
+  >応援メッセージ（アジア地区大会）
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="f22149f9c585a12e.html"
+    
+  >応援メッセージ（国内予選）
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="07fec3e9ac816f68.html"
+    
+  >競プロのお知らせ
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="deb23f2439e8e446.html"
+    
+  >国内予選企業賞
+    </a>
+              
+            </li><li class="hx:flex hx:flex-col "><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="edea67b27ae731f8.html"
+    
+  >国内予選企業賞結果
+    </a>
+              
+            </li></ul>
+      </div></li>
+        <hr class="hx:my-4">
+<li><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="https://icpc.jp/"
+    
+  >ICPC Japan</a></li>
+<li><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="https://icpc.jp/apac/"
+    
+  >ICPC Asia Pacific</a></li>
+<li><a
+    class="hx:flex hx:items-center hx:justify-between hx:gap-2 hx:cursor-pointer hx:rounded-sm hx:px-2 hx:py-1.5 hx:text-sm hx:transition-colors [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none] [word-break:break-word]
+      hx:text-gray-500 hx:hover:bg-gray-100 hx:hover:text-gray-900 hx:contrast-more:border hx:contrast-more:border-transparent hx:contrast-more:text-gray-900 hx:contrast-more:hover:border-gray-900 hx:dark:text-neutral-400 hx:dark:hover:bg-primary-100/5 hx:dark:hover:text-gray-50 hx:contrast-more:dark:text-gray-50 hx:contrast-more:dark:hover:border-gray-50"
+    href="https://icpc.global/"
+    target="_blank" rel="noreferrer"
+  >ICPC Global</a></li>
+
+      </ul>
+    </div>
+  </aside>
+    
+
+    <article class="hx:w-full hx:break-words hx:flex hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:justify-center hx:pb-8 hx:pr-[calc(env(safe-area-inset-right)-1.5rem)]">
+      <main class="hx:w-full hx:min-w-0 hx:max-w-6xl hx:px-6 hx:pt-4 hx:md:px-12">
+        
+  <div class="hx:mt-1.5 hx:flex hx:items-center hx:gap-1 hx:overflow-hidden hx:text-sm hx:text-gray-500 hx:dark:text-gray-400 hx:contrast-more:text-current">
+        <div class="hx:whitespace-nowrap hx:transition-colors hx:min-w-[24px] hx:overflow-hidden hx:text-ellipsis hx:hover:text-gray-900 hx:dark:hover:text-gray-100">
+          <a href="5589baf00b175506.html">ICPC 2020 Yokohama</a>
+        </div><svg class="hx:w-3.5 hx:shrink-0 hx:rtl:-rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        <div class="hx:whitespace-nowrap hx:transition-colors hx:min-w-[24px] hx:overflow-hidden hx:text-ellipsis hx:hover:text-gray-900 hx:dark:hover:text-gray-100">
+          <a href="cff96d4269432c03.html">国内予選</a>
+        </div><svg class="hx:w-3.5 hx:shrink-0 hx:rtl:-rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg><div class="hx:whitespace-nowrap hx:transition-colors hx:font-medium hx:text-gray-700 hx:contrast-more:font-bold hx:contrast-more:text-current hx:dark:text-gray-100 hx:contrast-more:dark:text-current">競技ルール</div>
+  </div>
+
+        <div class="content">
+          <h1>2020 国内予選 特別競技ルール</h1>
+          <p>国内予選における競技ルールを以下に示します．</p>
+<p>※ 10月31日現在で議論されている特別競技ルールです．実行委員会内の以後の議論で変更の可能性があります．何かお気づきの点がありましたら，お寄せ下さい．</p>
+<p>※ このルールは2020 国内予選に向け特別に制定したもので，2021年3月の横浜大会以降の競技ルールの先例にはなりません．</p>
+<p>※ 事前準備に関する質問を多数もらいましたので，<a href="78bf8b6900615a43.html">考え方</a>を示しました．</p>
+<hr />
+<p>【履歴】</p>
+<p>10/12 公開しました．</p>
+<p>10/14 一部変更しました．大きな変更としては，モニターの制限をはずし，Python2 関連の項目を削除したことです．</p>
+<p>10/20 自チームの定義を記載しました．QAを追加しました．</p>
+<p>10/22 （仮）を外しました．事前準備の考え方へのリンクをつくりました．</p>
+<p>10/23 QAを追加しました．</p>
+<p>10/31 事前準備に関する制限を大幅に変更しました．QAを追加しました．</p>
+<p>11/04 QAを追加しました．</p>
+<hr />
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<ol>
+<li>使用できるプログラミング言語<br />
+競技参加者が使用できるプログラミング言語は <strong>C, C++, Java, Kotlin, Python3</strong> のいずれかのみです．<br />
+<strong>利用するプログラミング言語で標準で提供されている機能，ライブラリは利用して構いません．</strong><br />
+開発環境(Eclipse, Visual Studio 等)は使用して構いません．<br />
+プログラム内において他言語によるプログラム(perlなど)を起動しているプログラムは解答とは認められません．</li>
+<li>競技中に参照できる情報<br />
+競技者が競技実施中に参照して良い情報は，手書きのメモ，印刷物（参考書，辞書，アルゴリズムのメモやプログラムをプリントアウトしたものを含む）と，<del datetime="2020-10-31T12:30:00+09:00">プログラミング言語や開発環境に関する標準的な電子化された仕様書やマニュアル (OSやプログラム言語処理系と一緒に標準的にインストールされる man、info 等），また，プログラミング言語や開発環境の仕様文書や標準的マニュアルを事前にWebから入手してダウンロードしておいたもの（Java API document, <a class="moz-txt-link-freetext" href="http://en.cppreference.com/w/File:html_book_20151129.zip">http://en.cppreference.com/w/File:html_book_20151129.zip</a> 等）に限られます．これら以外のサンプルプログラムやアルゴリズム記述等の情報を競技に使用するマシンに前もって設置、準備してはなりません．</del><strong>ローカルにある全てのファイルを参照することを認めます．</strong></li>
+<li>自チームの選手以外の者との相談の禁止<br />
+競技中，競技者は自チームの選手以外の者と相談してはなりません． コーチとの相談も禁止されています． ただし，システムやネットワークのトラブルへの対応法を相談することは許されます．</li>
+<li>ネットワークアクセスの禁止<br />
+所定のWWWサイトにおける問題の閲覧，解答の提出， 順位の確認以外の目的で Web ページにアクセスすることは許されません．ただし，自チームの者と相談するためのみにSNS等へアクセスすることは許されます．<br />
+<strong>審判団に連絡する必要が生じた場合，実行委員会へ電話をください．そのための電話番号は競技中に問題の閲覧や解答の提出を行うWebページに掲載されます(事前には公開されません)．<br />
+</strong></li>
+<li>使用する計算機は<span style="color: #000000;"> 一人 1 台まで</span><br />
+1 チームには 3 名の競技者がいますが，競技には一人 1 台まで計算機を使用できます．<span style="font-size: 1rem;">AWSなどのクラウドは利用出来ませ</span><span style="font-size: 1rem;">ん．</span></li>
+<li>プログラム自動生成ツールの使用禁止<br />
+yacc や lex といったプログラムの自動生成が可能なツールの 使用は禁止します．</li>
+<li>ネットワークやマシントラブル等<br />
+競技時間内にてネットワークやマシンのトラブル等でコーディングができないなどのトラブルがあっても個別に競技時間を延長することはありません．予備の通信手段（携帯電話機によるテザリングなど）の準備を推奨します．</li>
+<li>問題開示の禁止<br />
+競技終了までは問題を自チームの選手以外に開示することは許されません．</li>
+</ol>
+<hr />
+<p>【競技ルール FAQ】</p>
+<ul>
+<li><strong>Q1.3人一緒に参加する予定です．PCは3人で1台にしなけれなりませんか？</strong><br />
+A1.いいえ．3人一緒だったとしても3台活用してもかまいません．ただし，2人で1台なども認められます．</li>
+<li><strong>Q2. 3人で連絡をとるのはどうしたらよいでしょうか．</strong><br />
+A2.  会議システム（Zoom, Hangout, Skype等）やSNS等を活用してかまいません．</li>
+<li><strong>Q3. 3人で連絡をとらなくても競技に参加できてしまいます．それでもいいでしょうか．</strong><br />
+A3. かまいませんが，同じ問題に一緒に Submit するなどすると，ペナルティがかかりますので不利になります．リアルタイムに連絡をとることを推奨します．</li>
+<li><strong style="font-size: 1rem;">Q4. 競技ルール 1 において使用できるプログラミング言語を定めていますが，これはチームごとに1つの言語のみを使えるということですか、それとも、問題ごと、提出ごとに異なる言語を使ってもよいのですか？<br />
+</strong>A4. 後者です．各チームは、問題ごと，提出ごとに，C, C++, Java, Kotlin, Python3 のいずれかを選んで解答してください．問題ごとにプログラミング言語を変えても構いませんし，ある問題への提出が誤答となった後，別の言語で作りなおして解答を提出しても構いません．ただし，「成績判定ルール」内の「完了の判定・入力データ」にあるように，完了の条件は「同一のプログラムが、まだ解いていない入力データ2つに対し連続で正答を出力することができた」ことであることに注意してください．</li>
+<li><strong>Q5. 言語についてですが，どの標準規格の使用が認められているかが<wbr />ルールに記載されていないですが，任意の規格が認められているのですか？<br />
+</strong>A5. リストにあるプログラミング言語（C, C++, Java, Kotlin, Python3）であれば，バージョンは問いません．</li>
+<li><del datetime="2020-10-31T12:30:00+09:00"><strong>Q6. 競技ルール2 に競技中に参照可能な電子マニュアルとして，「<a href="http://en.cppreference.com/w/File:html_book_20151129.zip" target="_blank" rel="noopener" data-saferedirecturl="https://www.google.com/url?hl=ja&amp;q=http://en.cppreference.com/w/File:html_book_20151129.zip&amp;source=gmail&amp;ust=1529378662420000&amp;usg=AFQjCNFxNivvIfD0BFESK9yt17AeGBj90w">http://en.cppreference.com/w/<wbr />File:html_book_20151129.zip</a>」 が挙げられていますが，</strong></del>
+<div><del datetime="2020-10-31T12:30:00+09:00"><strong>このサイトの日本語版 「<a href="http://ja.cppreference.com/book/" target="_blank" rel="noopener" data-saferedirecturl="https://www.google.com/url?hl=ja&amp;q=http://ja.cppreference.com/book/&amp;source=gmail&amp;ust=1529378662420000&amp;usg=AFQjCNFUZP877IcB3Nc_M7B1I-NeDc2fSg">http://ja.cppreference.com/<wbr />book/</a>」 を電子マニュアルとすることは許されていますでしょうか？</strong><br />
+A6. はい，認められます．Webから入手し，事前にダウンロードしておいてください．</del></div>
+</li>
+<li>
+<div><strong>Q7. 事前準備として，プロジェクトやコンパイル用のシェル，空のファイルをつくっておいても良いですか？</strong><br />
+A7. <del datetime="2020-10-31T12:30:00+09:00">いいえ，認められません．事前の電子的な準備は全て認められません．なお，必要な項目を列挙したメモ紙を用意し，本番その紙を見ながらファイルを作成することは認められています．</del><strong>認められます．</strong></div>
+</li>
+<li><strong style="font-size: 1rem;">Q8</strong><strong style="font-size: 1rem;">.Python の threading, C++11のstd::thread などの言語標準機能で使用できるマルチスレッドは使用しても構わないですか？<br />
+</strong><span style="font-size: 1rem;">A8.はい，認められます．標準機能の利用は問題ありません．</span></li>
+<li><strong>Q9.</strong><strong>PCの立ち上げも事前の電子的準備に含まれますか<br />
+</strong>A9.PCやソフトウェアの起動は問題ありません．ここでの電子的準備とは，事前のライブラリ等の入力を指します．</li>
+<li><strong>Q10.事前準備はどこまで許されますか？　例えば，ICPC競技用フォルダを作っても良いですか？</strong><br />
+A10. <del datetime="2020-10-31T12:30:00+09:00">認められません</del><strong>認められます</strong>．</li>
+<li><strong>Q11.競技が開始してから記述したプログラムを、slackなどを通して端末間で共有することは許されますか？</strong><br />
+A11.はい，同じチーム内であれば認められます．</li>
+<li><strong>Q12.自宅のPCには，競技で禁止されているプログラムがたくさん格納されています．全て削除する必要がありますか？</strong><br />
+A12.削除する必要はありませんが，競技中に<del datetime="2020-10-31T12:30:00+09:00">閲覧，使用</del><strong>実行</strong>しないで下さい．</li>
+<li><strong>Q13. PCにプリンターがたくさんつながっているのですが，プリンター一台という制限はありますか？</strong><br />
+A13. いいえ，ありません．プリンターの台数制限はありません．</li>
+<li><strong>Q14. コーチが代理で問題を印刷してもよいでしょうか？</strong><br />
+A14. いいえ，認められません．「8. 問題開示の禁止」に抵触します．</li>
+<li><strong>Q15. 他のチームが本当に不正をしていないかどうか，不安です．</strong><br />
+A15. 競技の実施にあたっては参加チームを信頼し，ルールの遵守を期待することを基本においています．<br />
+今年度はコロナの影響によって所属校に集まっての参加が難しいチームが少なくないことから，ルールにさまざまな修正を施さざるをえなかったのですが，そのことにさまざまな不安を抱えられていることと思います．監督者不在による公平性への懸念など，様々な観点に関して運営側でも議論を重ねてきました．その結論として，参加チームを信頼する以外に競技を成立させる方法はないと判断し，上記のようにルールを設定いたしました．なお当然ですが，不正が発覚した場合には厳正に対処いたします．</li>
+<li><strong>Q16. 同時に３人が３台を用いて並列に異なる問題を同時にコーディングしてよいということですか？</strong><br />
+A16. はい，その通りです．</li>
+<li><strong>Q17. チームメンバーと連絡を取る，具体的にはテキストチャット，通話，ビデオ通話，写真を撮影して共有，といったことを行うために，スマートフォンやタブレット端末を使用した場合，計算機 1 人 1 台のルールに反しますか？</strong><br />
+A17. チームメンバーとの連絡やネットワークの問題が生じたときのみ利用を認めます．<strong>ただし，その端末上でプログラムを実行することは認められませんので，ご注意下さい．</strong></li>
+<li><strong>Q18. コンテスト中にオンラインのリファレンスを参照・ダウンロードすることは許可されますか？</strong><br />
+A18. いいえ，認められません．必要な場合は，事前にダウンロードしておいて下さい．</li>
+<li><strong>Q19. チケットシステムを使用することは認められますか？</strong><br />
+A19. チームメンバーとの連絡にのみ使用を認めます．</li>
+<li><strong>Q20. Google Colaboratoryを使用することは認められますか？</strong><br />
+A20. いいえ，オンラインの開発環境は認められません．競技ルール4, 5に抵触します．</li>
+<li><strong>Q21. 事前に準備したファイルの内容をコピーして貼り付けることは認められますか？</strong><br />
+A21. はい，認められます．</li>
+<li><strong>Q22.コーディング環境においてライブラリ/スニペット等を自動で挿入する設定は許容されますか？</strong><br />
+A22.そのような環境も許容されます．ただし、挿入される内容が競技中 インターネット越しに動的にダウンロードされたりすることの無いようにご注意下さい．</li>
+<li><strong>Q23. Google スプレッドシートやGoogle Docsを使用することは認められますか？</strong><br />
+A23. チームメンバーとの連絡にのみ使用を認めます．</li>
+<li><strong>Q24. Visual Studio Live Shareなどの機能によってプログラムを同期する行為は認められますか？</strong><br />
+A24. チームメンバーとの連絡にのみ使用を認めます．</li>
+<li><strong>Q25. 提出するプログラムのサイズに上限はありますか？</strong><br />
+A25. ファイルサイズの上限は512KBです．</li>
+</ul>
+<p>&nbsp;</p>
+
+        </div>
+        <div class="hx:mt-16"></div>
+        <div class="hx:mb-8 hx:flex hx:items-center hx:border-t hx:pt-8 hx:border-gray-200 hx:dark:border-neutral-800 hx:contrast-more:border-neutral-400 hx:dark:contrast-more:border-neutral-400 hx:print:hidden"><a
+        href="f43fa3d50385520b.html"
+        title="成績判定ルール"
+        class="hx:flex hx:max-w-[50%] hx:items-center hx:gap-1 hx:py-4 hx:text-base hx:font-medium hx:text-gray-600 hx:transition-colors [word-break:break-word] hx:hover:text-primary-600 hx:dark:text-gray-300 hx:md:text-lg hx:ltr:ml-auto hx:ltr:pl-4 hx:ltr:text-right hx:rtl:mr-auto hx:rtl:pr-4 hx:rtl:text-left"
+      >成績判定ルール<svg class="hx:inline hx:h-5 hx:shrink-0 hx:rtl:-rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a></div>
+        
+      </main>
+    </article>
+  </div>
+
+      <footer class="hextra-footer hx:bg-gray-100 hx:pb-[env(safe-area-inset-bottom)] hx:dark:bg-neutral-900 hx:print:bg-transparent"><div
+      class="hextra-custom-footer hx:max-w-screen-xl hx:mx-auto hx:pl-[max(env(safe-area-inset-left),1.5rem)] hx:pr-[max(env(safe-area-inset-right),1.5rem)] hx:text-gray-600 hx:dark:text-gray-400"
+    ></div></footer>
+    
+    
+
+  
+</body>
+</html>

@@ -1,0 +1,350 @@
+body
+{
+   width: 760px;
+   margin: auto; /* Pour centrer notre page */
+   margin-top: 0px; /* Pour �viter de coller avec le haut de la fen�tre du navigateur. Essayez d'enlever pour voir ! */
+   margin-bottom: 20px;    /* Idem pour le bas du navigateur */ 
+   background-color: #F1F1F2;
+   background-image:  url("https://web.archive.org/web/20140727080941im_/https://cic.univ-lome.tg/images/interieur.png") ;
+   font-size: 12px;
+   font-family: "arial";
+}
+
+body h5
+{
+   display: inline;
+   font-family: "arial";
+   font-size: 11px;
+}
+
+#tout
+{
+	border: solid 1px #a3c9c9;
+	-moz-border-radius-topleft: 20px;
+	-moz-border-radius-topright: 20px;
+
+}
+
+/* L'en-t�te */
+
+#en_tete
+{
+   width: 760px;
+   height: 100px;
+   background-image: url("https://web.archive.org/web/20140727080941im_/https://cic.univ-lome.tg/images/banniere0.png"); 
+   background-repeat: no-repeat;
+   margin-bottom: 0px;
+   margin-top: 10px;
+}
+
+#menu_haut
+{
+   padding-left: 2px; 
+   padding-right: 2px;
+   background-color: #78b3b3;
+   
+}
+
+#menu_haut a
+{
+   text-decoration: none;
+   color: white;
+   font-family: "arial";
+}
+
+#menu_haut a:hover /* Quand on pointe sur un lien du menu */
+{
+   background-color: #F1F1F2;
+   color: black;
+}
+
+#menh
+{
+   padding-left: 100px;
+   height:20px;
+   background-color: #bddbdb;
+}
+
+
+#menu_corps
+{  
+   width: 760px;
+   margin: 0px;
+   background-color:white;
+   padding: 10px;
+   float:left;
+}
+
+#menu2
+{
+   float: left; /* Le menu flottera � gauche */
+   width: 152px; /* Tr�s important : donner une taille au menu */
+
+}
+
+#menu2 a
+{
+   text-decoration: none;
+}
+
+#menu3
+{
+   float: right; /* Le menu flottera � gauche */
+   width: 170px; /* Tr�s important : donner une taille au menu */
+ 
+}
+
+#menu3 a
+{
+   text-decoration: none;
+}
+
+
+.element_menu
+{
+   background-color: #F1F1F2;  
+  
+}
+
+.element_menu h5 /* Tous les titres de menus */
+{    
+   color: white;
+}
+
+.element_menu ul /* Toutes les listes � puces se trouvant dans un menu */
+{
+   
+   padding: 0px; /* Tous les c�t�s ont une marge int�rieure de 0 pixels */
+   padding-left: 25px; /* ... mais on modifie ensuite la marge de gauche, donc celle-l� fera finalement 30 pixels */
+   margin: 0px; /* Idem pour margin, �a nous �vite d'avoir � en �crire 4 (margin-left, margin-right...) */
+   margin-bottom: 5px; /* M�me chose que tout � l'heure, on modifie ensuite juste margin-bottom, mais tous les autres sont � 0px */
+}
+
+.element_menu a:hover /* Quand on pointe sur un lien du menu */
+{
+   background-color: ;
+   color: black;
+   font-size: 13px;
+   #B3B3B3
+}
+
+.menu_tete
+{
+  width = '132';
+  background-color: #449961;
+  background-image: url("https://web.archive.org/web/20140727080941im_/https://cic.univ-lome.tg/images/titre.png"); 
+  padding-left: 5px;
+  text-align: center;
+  -moz-border-radius-topleft: 20px;
+}
+
+.menu_tete :hover /* Quand on pointe sur un lien de rubrique */
+{
+   background-color: #449961;
+   
+}
+
+#corps
+{
+   margin-left: 160px; /* Une marge � gauche pour pousser le corps, afin qu'il ne passe plus sous le menu */ 
+   padding: 0px; 
+   background-image: url("https://web.archive.org/web/20140727080941im_/https://cic.univ-lome.tg/squelettes/images/motif.png");   
+   background-color: white;
+   width: 573px;
+   padding-bottom: 20px;
+   
+}
+#corps a
+{
+text-decoration: none;
+}
+
+#corpsR
+{
+   margin-left: 154px; /* Une marge � gauche pour pousser le corps, afin qu'il ne passe plus sous le menu */ 
+   padding: 4px; 
+   background-image: url("https://web.archive.org/web/20140727080941im_/https://cic.univ-lome.tg/squelettes/images/motif.png");   
+   background-color:white;
+   width: 400px;
+   padding-bottom: 20px;
+   
+}
+#corpsR a
+{
+text-decoration: none;
+}
+
+
+
+#pied_de_page
+{
+   padding: 5px;
+   text-align: center;
+   color: red;
+   float:left;
+   width:750px;
+   background-color:#a2cbcb ;
+   background-image: url("https://web.archive.org/web/20140727080941im_/https://cic.univ-lome.tg/images/pied.png"); 
+   height:100px;
+}
+
+
+
+.scroll 
+{
+	
+    width: 250px;
+	
+	scrollbar-face-color: ;
+	scrollbar-arrow-color: ;
+	scrollbar-track-color: ;
+	scrollbar-3dlight-color: ;
+	scrollbar-darkshadow-color: ;
+}
+
+.scroll ul
+{
+   padding-left: 18px;
+   margin: 0px;
+}
+
+.cadre_corps1 
+{
+	background-color: white;
+	float: left;
+	width: 270px;
+	padding-right:13px;
+}
+
+.cadre_corps2
+{
+	background-color: white;	
+	float: right;
+	width: 270px;
+	
+}
+.corps_titre 
+{
+	background-color:  #d8eaea ;
+	height:px;
+	text-align: center;
+	color: black;
+	border: solid 1px #a3c9c9;
+	-moz-border-radius-topleft: 20px;
+	-moz-border-radius-topright: 20px;
+
+}
+.rubrique_plan 
+{
+	text-align: center;
+	color: black;
+	border: solid 1px #a3c9c9;
+	-moz-border-radius-topleft: 20px;
+	-moz-border-radius-topright: 20px;
+}
+.corps_titre  a
+{   
+	color: black;
+}
+
+#rech
+{
+	padding-top:2px;
+	background-image: url("https://web.archive.org/web/20140727080941im_/https://cic.univ-lome.tg/images/fond.png"); 
+	background-color: white;
+	padding-left:5px;
+	height:23px;
+	width:755px;
+	float:left;
+}
+
+
+#plan h4
+{
+   margin:0px;
+   font-family: "arial";
+   display: inline;
+   font-size: 15px;
+}
+.element_plan ul /* Toutes les listes � puces se trouvant dans un menu */
+{  
+   
+   padding: 0px; /* Tous les c�t�s ont une marge int�rieure de 0 pixels */
+   padding-left: 30px; /* ... mais on modifie ensuite la marge de gauche, donc celle-l� fera finalement 30 pixels */
+   margin: 0px; /* Idem pour margin, �a nous �vite d'avoir � en �crire 4 (margin-left, margin-right...) */
+   margin-bottom: 5px; /* M�me chose que tout � l'heure, on modifie ensuite juste margin-bottom, mais tous les autres sont � 0px */
+}
+
+#titre_page
+{
+	padding-left: 60px;
+}
+
+table.spip 
+{ 
+	font-size:.9em; 
+	margin:.5em auto; 
+	border: 1px solid #999999;
+	border-collapse:collapse; 
+}
+
+table.spip caption
+{ 
+	caption-side: top; 
+	/* bottom pas pris en compte par IE */ 
+	text-align: center; 
+	margin-left: auto; 
+	margin-right: auto; 
+	padding: 3px; 
+	font-weight: bold; 
+	font-size : 70%; 
+}
+
+table.spip tr.row_first { background-color:#78b3b3; color: white;}
+table.spip tr.row_odd { background-color:#d6e8e8 ; #dcdcdc}
+table.spip tr.row_even { background-color: #f2f2f2; }
+table.spip td 
+{ 
+	padding: 3px; 
+	text-align: left; 
+	vertical-align: middle; 
+}
+
+.art
+{
+	float:left;
+}
+
+.imart
+{
+	margin-right:5px;
+}
+.menu
+{
+	margin-top: 10px;
+	border: solid 1px #a3c9c9;
+	padding:5px;
+	margin-bottom:0px;
+	-moz-border-radius: 20px;
+
+}
+.menu_articles
+{
+	border: solid 1px #a3c9c9;
+	padding:10px;
+	margin-bottom:0px;
+	-moz-border-radius: 20px;
+}
+
+#contenu
+{
+	border: solid 1px #a3c9c9;
+	padding:10px;
+	margin-bottom:0px;
+	-moz-border-radius: 20px;
+
+}
+#fil
+{
+	background-color: #d8e9e9;
+}

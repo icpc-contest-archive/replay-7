@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vietnam-national18.kattis.com/problems/keepthemseparated">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Keep Them Separated &ndash; Kattis, 2018 ICPC Vietnam National Programming Contest</title>
+
+    <link href="https://web.archive.org/web/20201028235250/https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/base/jquery-ui.min.css" rel="stylesheet">
+
+    
+    
+
+    <!-- Fonts/Icons -->
+    <link href="https://web.archive.org/web/20201028235250/https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <link href="https://web.archive.org/web/20201028235250/https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,800,700italic,800italic%7CMerriweather:400,400italic,700" rel="stylesheet" type="text/css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://web.archive.org/web/20201028235250/https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap datetimepicker CSS-->
+    <link href="https://web.archive.org/web/20201028235250/https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datetimepicker/4.17.47/css/bootstrap-datetimepicker.min.css" rel="stylesheet">
+
+    <!-- DateRangePicker CSS -->
+    <link href="https://web.archive.org/web/20201028235250/https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" rel="stylesheet">
+
+    <!-- Editable and Select2 -->
+    <link href="https://web.archive.org/web/20201028235250/https://cdnjs.cloudflare.com/ajax/libs/select2/3.5.4/select2.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="../../_assets/ca/cab195e4614fb17b85996f5e9772a024270facd29fed48d56676a2dc984d9721.ico" />
+
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="../../_assets/db/db6a5efc7740474d29a7ad4879e01fc5e9201d0c6e7712be0bfed1b8f8eea6af.css">
+    <style type="text/css">
+          .header {
+         background-color: #9a9a9a;
+     }
+     .header .main-nav > ul > li.current:before {
+         border-bottom-color: #9a9a9a;
+     }
+
+         </style>
+
+    
+
+    
+    
+
+    
+    <meta name="robots" content="noindex">
+    
+
+
+
+
+
+    
+
+    
+    <style type="text/css">
+        .header { margin-bottom: 0; }
+        .page-content.single { padding: 0; }
+        .problem-headline h1 { margin-top: 0; }
+    </style>
+
+</head>
+
+<body class="page-master-layout page-problem page-problem-layout page-contest">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://vietnam-national18.kattis.com/problems/keepthemseparated">https://vietnam-national18.kattis.com/problems/keepthemseparated (2020-10-28 23:52)</a> (Wayback snapshot 2020-10-28 23:52; website copy, 143 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/vietnam-national-2018.html">vietnam-national-2018</a> &middot; <a href="https://web.archive.org/web/20201028235250/https://vietnam-national18.kattis.com/problems/keepthemseparated">wayback</a> &middot; <a href="https://vietnam-national18.kattis.com/problems/keepthemseparated">live</a></div>
+
+
+
+<div id="wrapper">
+    <header class="header">
+    <div class="background">
+        
+        <div class="wrap">
+            <div class="fl">
+                                    <a href="f0bf591711732b41.html"><img class="logo" src="../../_assets/67/67ad70d4e26732c522c22808e1eb0c774dfbc51cd74ffd21f8edb57550e0a958.png" alt="" /></a>
+                                <div class="title-wrapper">
+                    <div class="header-title">2018 ICPC Vietnam National Programming Contest</div>
+                    <nav class="main-nav">
+                        <ul>
+                                                                                            
+                                <li class=""><a href="706916df454cf716.html">Standings</a></li>
+                                                                                            
+                                <li class=""><a href="e2807848419e4334.html">Problems</a></li>
+                                                                                            
+                                <li class=""><a href="2826a9dc2eaab92b.html">Documentation</a></li>
+                            
+                                                    </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="user-side fr">
+
+                <nav class="user-nav">
+                    <ul class="user-nav-ul">
+                        
+                                                                                    <li><a class="btn dark-bg" href="5cbd1b76011dfca6.html">Log in</a></li>
+                                                                        </ul>
+
+                </nav>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!--[if IE]>    <div class="alert alert-warning" role="alert">
+        <strong>You are using an outdated browser!</strong> Some features might not look or work like expected. Kattis supports the last two versions of major browsers. Please consider upgrading to a recent version!    </div>
+    <![endif]-->
+
+    
+    
+            <div class="wrap">
+                
+
+
+
+
+
+                </div>
+    
+    
+
+    <div class="container" style="width: 1170px!important">
+        
+    
+    
+
+
+        
+                            <div class="page-content boxed clearfix contest-header">
+                    <section class="box clearfix main-content">
+                            <div id="contest_time" data-props="{&quot;has_start&quot;:true,&quot;elapsed_seconds&quot;:62635970,&quot;total_seconds&quot;:&quot;18000&quot;,&quot;refresh_at_start&quot;:true}">
+    <div class="contest-progress session-finished">
+            <div class="info upper">
+                <div class="col-md-3 text-left no-pad">
+                    <h4>Start</h4>
+                                2018-11-03 17:00 AKDT
+                </div>
+                <div class="col-md-6 text-center">
+                    <h2 class="title">2018 ICPC Vietnam National Programming Contest</h2>
+                </div>
+                <div class="col-md-3 text-right no-pad">
+                    <h4>End</h4>
+                                2018-11-03 22:00 AKDT
+                </div>
+            </div>
+            <div class="progress">
+                                                                    <div class="progress-bar" style="width: 100.00%">
+                <div class="nearend">
+                    The end is near!                </div>
+
+                <div class="finished">
+                    Contest is over.                </div>
+
+                <div class="nostart">
+                    Not yet started.                </div>
+
+                <div class="notstarted">
+                    Contest                    is starting in                    <span class="countdown">-724 days 22:52:50</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="info only_in_contest">
+            <div class="fl">
+                <h4>Time elapsed</h4>
+                <span class="count_elapsed">5:00:00</span>
+            </div>
+
+            <div class="fr">
+                <h4>Time remaining</h4>
+                <span class="count_remaining">0:00:00</span>
+            </div>
+        </div>
+    </div>
+
+    </div>
+                    </section>
+                </div>
+                    
+
+        
+        <div class="col-xs-9" style="padding: 0">
+            <div class="page-content single clearfix">
+                <section class="box clearfix main-content">
+                    
+                    
+
+<div class="problem-wrapper" data-copied-to-clipboard-text="Copied!">
+
+    <div class="problem-headline clearfix">
+        <div class="headline-wrapper"><h1>Problem K<br/>Keep Them Separated</h1></div>
+    </div>
+
+            
+  <div class="problembody">
+    <p>Team Socket was defeated by Bash — the Pokenom trainer — and
+    Bash’s best Pokenom Chikapu for the <span style="width:" class=
+    "mbox"><span class="tex2jax_process">$10^9 +
+    7$</span>-th</span> time. Team Socket realized that Bash and
+    Chikapu were simply too strong together. Now team Socket is
+    devising an evil plan to keep Bash and Chikapu separated! Team
+    Socket has built an evil machine, which can instantly build a
+    rectangular wall or instantly remove a rectangular wall.</p>
+    <p>Given the locations where Team Socket is going to build and
+    remove walls, can you help Team Socket check whether Bash and
+    Chikapu are separated?</p>
+    <p>You are given <span class="tex2jax_process">$Q$</span>
+    queries, numbered from <span class="tex2jax_process">$1$</span>
+    to <span class="tex2jax_process">$Q$</span>. The <span class=
+    "tex2jax_process">$i$</span>-th query can be one of the
+    following <span class="tex2jax_process">$3$</span> types:</p>
+    <ul class="itemize">
+      <li>
+        <p><span class="tex2jax_process">$1 \, x_1 \, y_1 \, x_2 \,
+        y_2$</span>: Team Socket builds a rectangular wall, with
+        sides parallel to the axes, and <span class=
+        "tex2jax_process">$2$</span> opposite corners at
+        <span class="tex2jax_process">$(x_1, y_1)$</span> and
+        <span class="tex2jax_process">$(x_2, y_2)$</span>
+        <span class="tex2jax_process">$(x_1 \ne x_2, y_1 \ne
+        y_2)$</span>.</p>
+      </li>
+      <li>
+        <p><span class="tex2jax_process">$2 \, j$</span>: Team
+        Socket removes the rectangular wall built in the
+        <span class="tex2jax_process">$j$</span>-th query. It is
+        guaranteed that <span class="tex2jax_process">$j$</span>-th
+        query is of the <span class="tex2jax_process">$1$</span>st
+        type, the wall was built before this query (i.e.
+        <span class="tex2jax_process">$j &lt; i$</span>), and the
+        wall was not removed previously.</p>
+      </li>
+      <li>
+        <p><span class="tex2jax_process">$3 \, x_1 \, y_1 \, x_2 \,
+        y_2$</span>: Bash is standing at <span class=
+        "tex2jax_process">$(x_1, y_1)$</span>, and Chikapu is
+        standing at <span class="tex2jax_process">$(x_2,
+        y_2)$</span>. Please let Team Socket know if there is a
+        path from Bash to Chikapu. Of course, both Bash and Chikapu
+        cannot walk through any walls.</p>
+      </li>
+    </ul>
+    <h2>Input</h2>
+    <p>The first line of input contains exactly one integer
+    <span class="tex2jax_process">$Q$</span> — the number of
+    queries <span class="tex2jax_process">$(1 \le Q \le
+    10^5)$</span>.</p>
+    <p>Then <span class="tex2jax_process">$Q$</span> lines follow,
+    the <span class="tex2jax_process">$i$</span>-th line is one of
+    3 types:</p>
+    <ul class="itemize">
+      <li>
+        <p><span class="tex2jax_process">$1 \, x_1 \, y_1 \, x_2 \,
+        y_2$</span></p>
+      </li>
+      <li>
+        <p><span class="tex2jax_process">$2 \, j$</span></p>
+      </li>
+      <li>
+        <p><span class="tex2jax_process">$3 \, x_1 \, y_1 \, x_2 \,
+        y_2$</span></p>
+      </li>
+    </ul>
+    <p>All coordinates in the input file are integers from
+    <span class="tex2jax_process">$1$</span> to <span class=
+    "tex2jax_process">$5\, 000$</span>, inclusive. It is guaranteed
+    that:</p>
+    <ul class="itemize">
+      <li>
+        <p>After each query, no 2 walls have a common point.</p>
+      </li>
+      <li>
+        <p>In all queries of 1st type, <span class=
+        "tex2jax_process">$x_1, y_1, x_2, y_2$</span> are odd
+        numbers.</p>
+      </li>
+      <li>
+        <p>In all queries of 3rd type, <span class=
+        "tex2jax_process">$x_1, y_1, x_2, y_2$</span> are even
+        numbers.</p>
+      </li>
+    </ul>
+    <h2>Output</h2>
+    <p>For each query of third type, print a character ‘Y’ if there
+    is a path from Bash to Chikapu. Otherwise, print a character
+    ‘N’. Please note that this problem uses case-sensitive
+    checker.</p>
+    <h2>Sample clarification</h2>
+    <center>
+      <img src=
+      "https://web.archive.org/web/20201028235250/https://vietnam-national18.kattis.com/problems/keepthemseparated/file/statement/en/img-0001.png"
+      alt="\includegraphics[width=0.9\textwidth ]{example59.png}"
+      style="width:90.00%">
+    </center>
+    <table class="sample" summary="sample data">
+      <tr>
+        <th>Sample Input 1</th>
+        <th>Sample Output 1</th>
+      </tr>
+      <tr>
+        <td>
+          <pre>9
+3 2 2 8 8
+1 1 1 7 7
+3 2 2 8 8
+3 2 2 6 6
+1 3 3 5 5
+3 4 4 8 8
+2 2
+3 2 2 8 8
+3 4 4 8 8
+</pre>
+        </td>
+        <td>
+          <pre>YNYNYN
+</pre>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+    
+</div>
+
+
+                </section>
+            </div>
+        </div>
+        <div class="col-xs-3" style="padding-right: 0; width: 285px!important">
+            
+<div class="page-content single clearfix">
+    <section class="box clearfix main-content" style="padding: 15px">
+        <div class="problem-sidebar sidebar-info"><div class="alt-buttons"><a style="width: 242px"href="https://web.archive.org/web/20201028235250/https://vietnam-national18.kattis.com/problems/keepthemseparated/submit"class="kat-button kat-primary small"data-toggle="tooltip"data-placement="top"title="Submit"><i class="fa fa-upload"></i> Submit</a></div><div class="sidebar-info"><div class="problem-button-wrap"><div class="btn-group btn-group-sm btn-group-justified"></div></div></div><div class="sidebar-info"><p><strong>Problem ID: </strong> keepthemseparated</p><p><strong>CPU Time limit: </strong> 1 second</p><p><strong>Memory limit: </strong> 1024 MB</p><div class="problem-download"><p><strong>Download: </strong><br><a href="https://web.archive.org/web/20201028235250/https://vietnam-national18.kattis.com/problems/keepthemseparated/file/statement/samples.zip"download="keepthemseparated.zip"}>Sample data files</a><br></p></div></div></div>
+    </section>
+</div>
+
+<div class="page-content single clearfix" style="margin-top: -15px">
+    <section class="box clearfix main-content problem-sidebar" style="padding: 5px 15px">
+        <div class="sidebar-info">
+            
+                            <p>
+                    <strong>Source:</strong>
+                                            The 2018 ICPC Vietnam National Programming Contest
+                                    </p>
+            
+                            <p>
+                    <strong>License:</strong>
+                                            <a rel="license" href="https://web.archive.org/web/20201028235250/https://creativecommons.org/licenses/by-sa/3.0/" style="vertical-align: middle;">
+                                                                <img class="problem-license" alt="Creative Commons License (cc by-sa)" src="https://web.archive.org/web/20201028235250/https://licensebuttons.net/l/by-sa/3.0/80x15.png" />
+                                                                </a>
+                                    </p>
+            
+            
+            
+                    </div>
+    </section>
+</div>
+
+
+        </div>
+    </div>
+
+
+</div>
+
+
+<div id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-info col-md-2 ">
+                
+                            </div>
+            <div class="footer-powered col-md-8">
+                <h4>
+                                    Powered by&nbsp;Kattis                                  </h4>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
